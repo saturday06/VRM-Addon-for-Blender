@@ -10,12 +10,12 @@ description: "VRM Add-on for Blenderのインストール手順を解説しま�
 Blenderのバージョンやダウンロード元にあわせて手順が変わります。次の方式から選択してください。
 {#installation-methods}
 
-- [Blender 4.2以上で、Blenderの設定画面からダウンロードする場合](#installation-4.2-or-later-online)
-- [Blender 4.2以上で、Webブラウザからダウンロードする場合](#installation-4.2-or-later-offline)
-- [Blender 2.93から4.1の場合](#installation-2.93-to-4.1)
+- [Blender 4.2以上で、Blenderの設定画面からダウンロードする場合](#installation-4-2-or-later-online)
+- [Blender 4.2以上で、Webブラウザからダウンロードする場合](#installation-4-2-or-later-offline)
+- [Blender 2.93から4.1の場合](#installation-2-93-to-4-1)
 - [PyPIのPythonパッケージ（bpy-vrm-format）](https://pypi.org/project/bpy-vrm-format/)
 
-## Blender 4.2以上で、Blenderの設定画面からダウンロードする場合 <a id="installation-4.2-or-later-online"/> {#installation-4.2-or-later-online}
+## Blender 4.2以上で、Blenderの設定画面からダウンロードする場合 <a id="installation-4-2-or-later-online"/> {#installation-4-2-or-later-online}
 
 Blender
 4.2以降では、Blenderの設定画面からダウンロードとインストールを行うことができます。また、アドオンのアップデートが公開された場合、設定画面でボタンを押すだけでアップデートが実行できるようになります。
@@ -34,7 +34,7 @@ Blender
 
 > [!TIP]
 > 「オンラインアクセスを許可」ボタンを押すと、Blenderがインターネットとの通信を行うことができるようになります。
-> もしそれを行いたくない場合は、[Blender 4.2以降をご利用かつ、Webブラウザからダウンロードする場合](#installation-4.2-or-later-offline)の手順でインストールしてください。
+> もしそれを行いたくない場合は、[Blender 4.2以降をご利用かつ、Webブラウザからダウンロードする場合](#installation-4-2-or-later-offline)の手順でインストールしてください。
 
 しばらくすると「利用可能」一覧が表示されるので「VRM
 format」の項目を探してください。項目が多すぎて探すのが大変な場合は、上側にある検索ボックスに
@@ -55,7 +55,7 @@ format」の項目を探してください。項目が多すぎて探すのが�
 それでも一覧に何も出ない場合は、インターネットアクセスを確認してください。また、Blenderのオンラインサービスが止まっている可能性もあります。
 https://status.blender.org/status/public から、 稼働状況を確認できます。
 
-## Blender 4.2以上で、Webブラウザからダウンロードする場合 <a id="installation-4.2-or-later-offline"/> {#installation-4.2-or-later-offline}
+## Blender 4.2以上で、Webブラウザからダウンロードする場合 <a id="installation-4-2-or-later-offline"/> {#installation-4-2-or-later-offline}
 
 Blenderのオンラインアクセスを不許可にしたままにしたい場合は、Webブラウザからアドオンファイルをダウンロードし、それを設定画面から追加する方式になります。
 まずは[Blender Extensions Platform](https://extensions.blender.org/add-ons/vrm/)を開いてください。
@@ -104,7 +104,7 @@ Blenderのオンラインアクセスを不許可にしたままにしたい場�
 - ダウンロードしたアドオンファイルはzipファイルですが、<u>展開せずそのまま</u>にしていること
 - 選択したアドオンファイル名の末尾が `.zip` になっていること
 
-## Blender 2.93から4.1をご利用の方 <a id="installation-2.93-to-4.1"/> {#installation-2.93-to-4.1}
+## Blender 2.93から4.1をご利用の方 <a id="installation-2-93-to-4-1"/> {#installation-2-93-to-4-1}
 
 はじめに <DownloadLinkJa /> から最新版のアドオンファイルをダウンロードします。
 

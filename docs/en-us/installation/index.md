@@ -10,12 +10,12 @@ This tutorial explains how to install VRM Add-on for Blender.
 The steps vary depending on your Blender version and where you download from.
 Choose one of the following methods. {#installation-methods}
 
-- [Blender 4.2 or later, download from Blender Preferences](#installation-4.2-or-later-online)
-- [Blender 4.2 or later, download from a web browser](#installation-4.2-or-later-offline)
-- [Blender 2.93 to 4.1](#installation-2.93-to-4.1)
+- [Blender 4.2 or later, download from Blender Preferences](#installation-4-2-or-later-online)
+- [Blender 4.2 or later, download from a web browser](#installation-4-2-or-later-offline)
+- [Blender 2.93 to 4.1](#installation-2-93-to-4-1)
 - [Python package on PyPI (bpy-vrm-format)](https://pypi.org/project/bpy-vrm-format/)
 
-## Blender 4.2 or later, download from Blender Preferences <a id="installation-4.2-or-later-online"/> {#installation-4.2-or-later-online}
+## Blender 4.2 or later, download from Blender Preferences <a id="installation-4-2-or-later-online"/> {#installation-4-2-or-later-online}
 
 In Blender 4.2 and later, you can download and install from the Preferences
 window. When updates are available, you can also update by clicking a button in
@@ -35,7 +35,7 @@ requires internet access, click `Allow Online Access`.
 > [!TIP]
 > Clicking `Allow Online Access` lets Blender communicate with the internet. If
 > you do not want to allow this, install via
-> [Blender 4.2 or later, download from a web browser](#installation-4.2-or-later-offline).
+> [Blender 4.2 or later, download from a web browser](#installation-4-2-or-later-offline).
 
 After a moment, the "Available" list appears. Find the `VRM format` entry. If
 the list is long, you can filter it by typing `VRM` into the search box at the
@@ -57,7 +57,7 @@ If it still does not appear, check your internet access. Blender’s online
 services might also be down. You can check the status at
 https://status.blender.org/status/public.
 
-## Blender 4.2 or later, download from a web browser <a id="installation-4.2-or-later-offline"/> {#installation-4.2-or-later-offline}
+## Blender 4.2 or later, download from a web browser <a id="installation-4-2-or-later-offline"/> {#installation-4-2-or-later-offline}
 
 If you want to keep Blender’s online access disabled, download the add-on file
 in a web browser and add it from the Preferences window. First, open the
@@ -105,7 +105,7 @@ If `VRM format` is not added to the list, confirm the following:
 - The add-on file you downloaded is a ZIP file, but <u>you did not unzip it</u>.
 - The selected add-on filename ends with `.zip`.
 
-## Blender 2.93 to 4.1 <a id="installation-2.93-to-4.1"/> {#installation-2.93-to-4.1}
+## Blender 2.93 to 4.1 <a id="installation-2-93-to-4-1"/> {#installation-2-93-to-4-1}
 
 Download latest add-on file from <DownloadLink />
 
