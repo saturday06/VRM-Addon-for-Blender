@@ -2090,11 +2090,22 @@ class Vrm1PropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        meta: Vrm1MetaPropertyGroup  # type: ignore[no-redef]
-        humanoid: Vrm1HumanoidPropertyGroup  # type: ignore[no-redef]
-        first_person: Vrm1FirstPersonPropertyGroup  # type: ignore[no-redef]
-        look_at: Vrm1LookAtPropertyGroup  # type: ignore[no-redef]
-        expressions: Vrm1ExpressionsPropertyGroup  # type: ignore[no-redef]
+        @property
+        def meta(self) -> Vrm1MetaPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def humanoid(self) -> Vrm1HumanoidPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def first_person(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1FirstPersonPropertyGroup: ...
+        @property
+        def look_at(self) -> Vrm1LookAtPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def expressions(self) -> Vrm1ExpressionsPropertyGroup:  # type: ignore[no-redef]
+            ...
 
 
 def clear_global_variables() -> None:

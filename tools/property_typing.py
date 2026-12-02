@@ -30,6 +30,7 @@ def _write_property_typing(
     arg_call_line = None
     arg_type = None
     arg_default: object = None
+    readonly_type = None
 
     _logger.info("  ==> prop=%s", property_name)
     ruff_line_len = 88
@@ -97,6 +98,7 @@ def _write_property_typing(
             target_name = f"Optional[{target_type.__name__}]"
         else:
             target_name = target_type.__name__
+            readonly_type = target_name
         line = f"        {property_name}: {target_name}{comment}"
         if len(line) > ruff_line_len:
             line = (
@@ -118,6 +120,7 @@ def _write_property_typing(
             + f"            {target_name}\n"
             + "        ]"
         )
+        readonly_type = f"CollectionPropertyProtocol[{target_name}]"
         arg_type = "Optional[Sequence[Mapping[str, Union[str, int, float, bool]]]]"
         arg_default = None
         arg_call_line = (
@@ -125,6 +128,21 @@ def _write_property_typing(
         )
     else:
         line = f"        # TODO: {property_name} {property_type}"
+
+    if readonly_type is not None:
+        line = (
+            "        @property\n"
+            f"        def {property_name}(self) -> {readonly_type}:{comment}\n"
+            "            ..."
+        )
+        if len(line.splitlines()[1]) > ruff_line_len:
+            line = (
+                "        @property\n"
+                f"        def {property_name}({comment}\n"
+                "            self,\n"
+                f"        ) -> {readonly_type}:\n"
+                "            ..."
+            )
 
     line += "\n"
 

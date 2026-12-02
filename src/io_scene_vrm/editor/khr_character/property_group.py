@@ -22,6 +22,7 @@ class KhrCharacterPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_xmp_json_ld_packet: (  # type: ignore[no-redef]
-            KhrXmpJsonLdKhrCharacterPacketPropertyGroup
-        )
+        @property
+        def khr_xmp_json_ld_packet(  # type: ignore[no-redef]
+            self,
+        ) -> KhrXmpJsonLdKhrCharacterPacketPropertyGroup: ...

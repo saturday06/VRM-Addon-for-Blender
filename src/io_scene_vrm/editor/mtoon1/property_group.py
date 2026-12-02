@@ -1172,9 +1172,10 @@ class Mtoon1TextureInfoExtensionsPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1KhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1KhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1BaseColorTextureInfoExtensionsPropertyGroup(

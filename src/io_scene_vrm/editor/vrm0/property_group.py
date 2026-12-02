@@ -1804,13 +1804,24 @@ class Vrm0PropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        meta: Vrm0MetaPropertyGroup  # type: ignore[no-redef]
-        humanoid: Vrm0HumanoidPropertyGroup  # type: ignore[no-redef]
-        first_person: Vrm0FirstPersonPropertyGroup  # type: ignore[no-redef]
-        blend_shape_master: Vrm0BlendShapeMasterPropertyGroup  # type: ignore[no-redef]
-        secondary_animation: (  # type: ignore[no-redef]
-            Vrm0SecondaryAnimationPropertyGroup
-        )
+        @property
+        def meta(self) -> Vrm0MetaPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def humanoid(self) -> Vrm0HumanoidPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def first_person(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm0FirstPersonPropertyGroup: ...
+        @property
+        def blend_shape_master(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm0BlendShapeMasterPropertyGroup: ...
+        @property
+        def secondary_animation(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm0SecondaryAnimationPropertyGroup: ...
 
 
 def clear_global_variables() -> None:

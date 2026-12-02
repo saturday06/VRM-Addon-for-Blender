@@ -1207,9 +1207,12 @@ class WM_OT_vrm_validator(Operator):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         show_successful_message: bool  # type: ignore[no-redef]
-        errors: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            VrmValidationError
-        ]
+
+        @property
+        def errors(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[VrmValidationError]: ...
+
         armature_object_name: str  # type: ignore[no-redef]
 
 

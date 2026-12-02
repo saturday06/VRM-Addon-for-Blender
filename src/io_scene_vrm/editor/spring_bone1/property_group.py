@@ -1438,15 +1438,19 @@ class SpringBone1SpringBonePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        colliders: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            SpringBone1ColliderPropertyGroup
-        ]
-        collider_groups: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            SpringBone1ColliderGroupPropertyGroup
-        ]
-        springs: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            SpringBone1SpringPropertyGroup
-        ]
+        @property
+        def colliders(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[SpringBone1ColliderPropertyGroup]: ...
+        @property
+        def collider_groups(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[SpringBone1ColliderGroupPropertyGroup]: ...
+        @property
+        def springs(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[SpringBone1SpringPropertyGroup]: ...
+
         enable_animation: bool  # type: ignore[no-redef]
         initial_automatic_spring_bone_assignment: bool  # type: ignore[no-redef]
         show_expanded_colliders: bool  # type: ignore[no-redef]

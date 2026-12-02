@@ -62,19 +62,26 @@ class KhrXmpJsonLdKhrCharacterPacketPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         dc_title: str  # type: ignore[no-redef]
-        dc_creator: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
-        dc_license: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+
+        @property
+        def dc_creator(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+        @property
+        def dc_license(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+
         dc_created: str  # type: ignore[no-redef]
         dc_rights: str  # type: ignore[no-redef]
         dc_publisher: str  # type: ignore[no-redef]
         dc_description: str  # type: ignore[no-redef]
-        dc_subject: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+
+        @property
+        def dc_subject(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+
         dc_source: str  # type: ignore[no-redef]
         khr_version: str  # type: ignore[no-redef]
         khr_thumbnail_image: Optional[Image]  # type: ignore[no-redef]

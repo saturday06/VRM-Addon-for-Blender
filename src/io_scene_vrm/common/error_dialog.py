@@ -268,7 +268,10 @@ class WM_OT_vrm_error_dialog(Operator):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         title: str  # type: ignore[no-redef]
-        lines: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            VrmErrorDialogMessageLine
-        ]
+
+        @property
+        def lines(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[VrmErrorDialogMessageLine]: ...
+
         active_line_index: int  # type: ignore[no-redef]
