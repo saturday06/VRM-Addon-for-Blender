@@ -1188,9 +1188,10 @@ class Mtoon1BaseColorTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1BaseColorKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1BaseColorKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1ShadeMultiplyTextureInfoExtensionsPropertyGroup(
@@ -1203,9 +1204,10 @@ class Mtoon1ShadeMultiplyTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1ShadeMultiplyKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadeMultiplyKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1NormalTextureInfoExtensionsPropertyGroup(
@@ -1218,9 +1220,10 @@ class Mtoon1NormalTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1NormalKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1NormalKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1ShadingShiftTextureInfoExtensionsPropertyGroup(
@@ -1233,9 +1236,10 @@ class Mtoon1ShadingShiftTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1ShadingShiftKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadingShiftKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1EmissiveTextureInfoExtensionsPropertyGroup(
@@ -1248,9 +1252,10 @@ class Mtoon1EmissiveTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1EmissiveKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1EmissiveKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1RimMultiplyTextureInfoExtensionsPropertyGroup(
@@ -1263,9 +1268,10 @@ class Mtoon1RimMultiplyTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1RimMultiplyKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1RimMultiplyKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1MatcapTextureInfoExtensionsPropertyGroup(
@@ -1278,9 +1284,10 @@ class Mtoon1MatcapTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1MatcapKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1MatcapKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1OutlineWidthMultiplyTextureInfoExtensionsPropertyGroup(
@@ -1293,9 +1300,10 @@ class Mtoon1OutlineWidthMultiplyTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1OutlineWidthMultiplyKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1OutlineWidthMultiplyKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1UvAnimationMaskTextureInfoExtensionsPropertyGroup(
@@ -1308,9 +1316,10 @@ class Mtoon1UvAnimationMaskTextureInfoExtensionsPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        khr_texture_transform: (  # type: ignore[no-redef]
-            Mtoon1UvAnimationMaskKhrTextureTransformPropertyGroup
-        )
+        @property
+        def khr_texture_transform(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1UvAnimationMaskKhrTextureTransformPropertyGroup: ...
 
 
 class Mtoon1SamplerPropertyGroup(TextureTraceablePropertyGroup):
@@ -1644,7 +1653,10 @@ class Mtoon1TexturePropertyGroup(TextureTraceablePropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         source: Optional[Image]  # type: ignore[no-redef]
         source_for_desynced_node_tree: Optional[Image]  # type: ignore[no-redef]
-        sampler: Mtoon1SamplerPropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def sampler(self) -> Mtoon1SamplerPropertyGroup:  # type: ignore[no-redef]
+            ...
 
 
 class Mtoon1BaseColorTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1671,7 +1683,10 @@ class Mtoon1BaseColorTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1BaseColorSamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1BaseColorSamplerPropertyGroup: ...
 
 
 class Mtoon1ShadeMultiplyTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1686,7 +1701,10 @@ class Mtoon1ShadeMultiplyTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1ShadeMultiplySamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadeMultiplySamplerPropertyGroup: ...
 
 
 class Mtoon1NormalTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1701,7 +1719,9 @@ class Mtoon1NormalTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1NormalSamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(self) -> Mtoon1NormalSamplerPropertyGroup:  # type: ignore[no-redef]
+            ...
 
 
 class Mtoon1ShadingShiftTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1716,7 +1736,10 @@ class Mtoon1ShadingShiftTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1ShadingShiftSamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadingShiftSamplerPropertyGroup: ...
 
 
 class Mtoon1EmissiveTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1731,7 +1754,10 @@ class Mtoon1EmissiveTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1EmissiveSamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1EmissiveSamplerPropertyGroup: ...
 
 
 class Mtoon1RimMultiplyTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1746,7 +1772,10 @@ class Mtoon1RimMultiplyTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1RimMultiplySamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1RimMultiplySamplerPropertyGroup: ...
 
 
 class Mtoon1MatcapTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1761,7 +1790,9 @@ class Mtoon1MatcapTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1MatcapSamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(self) -> Mtoon1MatcapSamplerPropertyGroup:  # type: ignore[no-redef]
+            ...
 
 
 class Mtoon1OutlineWidthMultiplyTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1781,9 +1812,10 @@ class Mtoon1OutlineWidthMultiplyTexturePropertyGroup(Mtoon1TexturePropertyGroup)
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: (  # type: ignore[no-redef]
-            Mtoon1OutlineWidthMultiplySamplerPropertyGroup
-        )
+        @property
+        def sampler(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1OutlineWidthMultiplySamplerPropertyGroup: ...
 
 
 class Mtoon1UvAnimationMaskTexturePropertyGroup(Mtoon1TexturePropertyGroup):
@@ -1798,7 +1830,10 @@ class Mtoon1UvAnimationMaskTexturePropertyGroup(Mtoon1TexturePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sampler: Mtoon1UvAnimationMaskSamplerPropertyGroup  # type: ignore[no-redef]
+        @property
+        def sampler(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1UvAnimationMaskSamplerPropertyGroup: ...
 
 
 class Mtoon1TextureInfoPropertyGroup(MaterialTraceablePropertyGroup):
@@ -1993,8 +2028,14 @@ class Mtoon1TextureInfoPropertyGroup(MaterialTraceablePropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1TexturePropertyGroup  # type: ignore[no-redef]
-        extensions: Mtoon1TextureInfoExtensionsPropertyGroup  # type: ignore[no-redef]
+        @property
+        def index(self) -> Mtoon1TexturePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1TextureInfoExtensionsPropertyGroup: ...
+
         show_expanded: bool  # type: ignore[no-redef]
 
 
@@ -2028,10 +2069,14 @@ class Mtoon1BaseColorTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1BaseColorTexturePropertyGroup  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1BaseColorTextureInfoExtensionsPropertyGroup
-        )
+        @property
+        def index(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1BaseColorTexturePropertyGroup: ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1BaseColorTextureInfoExtensionsPropertyGroup: ...
 
 
 class Mtoon1ShadeMultiplyTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
@@ -2054,10 +2099,14 @@ class Mtoon1ShadeMultiplyTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1ShadeMultiplyTexturePropertyGroup  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1ShadeMultiplyTextureInfoExtensionsPropertyGroup
-        )
+        @property
+        def index(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadeMultiplyTexturePropertyGroup: ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadeMultiplyTextureInfoExtensionsPropertyGroup: ...
 
 
 # https://github.com/KhronosGroup/glTF/blob/1ab49ec412e638f2e5af0289e9fbb60c7271e457/specification/2.0/schema/material.normalTextureInfo.schema.json
@@ -2118,11 +2167,16 @@ class Mtoon1NormalTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1NormalTexturePropertyGroup  # type: ignore[no-redef]
+        @property
+        def index(self) -> Mtoon1NormalTexturePropertyGroup:  # type: ignore[no-redef]
+            ...
+
         scale: float  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1NormalTextureInfoExtensionsPropertyGroup
-        )
+
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1NormalTextureInfoExtensionsPropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/c5d1afdc4d59c292cb4fd6d54cad1dc0c4d19c60/specification/VRMC_materials_mtoon-1.0/schema/mtoon.shadingShiftTexture.schema.json
@@ -2168,11 +2222,17 @@ class Mtoon1ShadingShiftTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup)
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1ShadingShiftTexturePropertyGroup  # type: ignore[no-redef]
+        @property
+        def index(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadingShiftTexturePropertyGroup: ...
+
         scale: float  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1ShadingShiftTextureInfoExtensionsPropertyGroup
-        )
+
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadingShiftTextureInfoExtensionsPropertyGroup: ...
 
 
 # https://github.com/KhronosGroup/glTF/blob/1ab49ec412e638f2e5af0289e9fbb60c7271e457/specification/2.0/schema/textureInfo.schema.json
@@ -2200,10 +2260,13 @@ class Mtoon1EmissiveTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1EmissiveTexturePropertyGroup  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1EmissiveTextureInfoExtensionsPropertyGroup
-        )
+        @property
+        def index(self) -> Mtoon1EmissiveTexturePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1EmissiveTextureInfoExtensionsPropertyGroup: ...
 
 
 class Mtoon1RimMultiplyTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
@@ -2226,10 +2289,14 @@ class Mtoon1RimMultiplyTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1RimMultiplyTexturePropertyGroup  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1RimMultiplyTextureInfoExtensionsPropertyGroup
-        )
+        @property
+        def index(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1RimMultiplyTexturePropertyGroup: ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1RimMultiplyTextureInfoExtensionsPropertyGroup: ...
 
 
 class Mtoon1MatcapTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
@@ -2252,10 +2319,13 @@ class Mtoon1MatcapTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1MatcapTexturePropertyGroup  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1MatcapTextureInfoExtensionsPropertyGroup
-        )
+        @property
+        def index(self) -> Mtoon1MatcapTexturePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1MatcapTextureInfoExtensionsPropertyGroup: ...
 
 
 class Mtoon1OutlineWidthMultiplyTextureInfoPropertyGroup(
@@ -2280,10 +2350,14 @@ class Mtoon1OutlineWidthMultiplyTextureInfoPropertyGroup(
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1OutlineWidthMultiplyTexturePropertyGroup  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1OutlineWidthMultiplyTextureInfoExtensionsPropertyGroup
-        )
+        @property
+        def index(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1OutlineWidthMultiplyTexturePropertyGroup: ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1OutlineWidthMultiplyTextureInfoExtensionsPropertyGroup: ...
 
 
 class Mtoon1UvAnimationMaskTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGroup):
@@ -2306,10 +2380,14 @@ class Mtoon1UvAnimationMaskTextureInfoPropertyGroup(Mtoon1TextureInfoPropertyGro
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        index: Mtoon1UvAnimationMaskTexturePropertyGroup  # type: ignore[no-redef]
-        extensions: (  # type: ignore[no-redef]
-            Mtoon1UvAnimationMaskTextureInfoExtensionsPropertyGroup
-        )
+        @property
+        def index(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1UvAnimationMaskTexturePropertyGroup: ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1UvAnimationMaskTextureInfoExtensionsPropertyGroup: ...
 
 
 class Mtoon0SamplerPropertyGroup(PropertyGroup):
@@ -2366,7 +2444,11 @@ class Mtoon0TexturePropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         source: Optional[Image]  # type: ignore[no-redef]
-        sampler: Mtoon0SamplerPropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def sampler(self) -> Mtoon0SamplerPropertyGroup:  # type: ignore[no-redef]
+            ...
+
         show_expanded: bool  # type: ignore[no-redef]
 
 
@@ -2453,9 +2535,11 @@ class Mtoon1PbrMetallicRoughnessPropertyGroup(MaterialTraceablePropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         base_color_factor: Sequence[float]  # type: ignore[no-redef]
-        base_color_texture: (  # type: ignore[no-redef]
-            Mtoon1BaseColorTextureInfoPropertyGroup
-        )
+
+        @property
+        def base_color_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1BaseColorTextureInfoPropertyGroup: ...
 
 
 class Mtoon1VrmcMaterialsMtoonPropertyGroup(MaterialTraceablePropertyGroup):
@@ -2975,36 +3059,56 @@ class Mtoon1VrmcMaterialsMtoonPropertyGroup(MaterialTraceablePropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         transparent_with_z_write: bool  # type: ignore[no-redef]
         render_queue_offset_number: int  # type: ignore[no-redef]
-        shade_multiply_texture: (  # type: ignore[no-redef]
-            Mtoon1ShadeMultiplyTextureInfoPropertyGroup
-        )
+
+        @property
+        def shade_multiply_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadeMultiplyTextureInfoPropertyGroup: ...
+
         shade_color_factor: Sequence[float]  # type: ignore[no-redef]
-        shading_shift_texture: (  # type: ignore[no-redef]
-            Mtoon1ShadingShiftTextureInfoPropertyGroup
-        )
+
+        @property
+        def shading_shift_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1ShadingShiftTextureInfoPropertyGroup: ...
+
         shading_shift_factor: float  # type: ignore[no-redef]
         shading_toony_factor: float  # type: ignore[no-redef]
         gi_equalization_factor: float  # type: ignore[no-redef]
         matcap_factor: Sequence[float]  # type: ignore[no-redef]
-        matcap_texture: Mtoon1MatcapTextureInfoPropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def matcap_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1MatcapTextureInfoPropertyGroup: ...
+
         parametric_rim_color_factor: Sequence[float]  # type: ignore[no-redef]
-        rim_multiply_texture: (  # type: ignore[no-redef]
-            Mtoon1RimMultiplyTextureInfoPropertyGroup
-        )
+
+        @property
+        def rim_multiply_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1RimMultiplyTextureInfoPropertyGroup: ...
+
         rim_lighting_mix_factor: float  # type: ignore[no-redef]
         parametric_rim_fresnel_power_factor: float  # type: ignore[no-redef]
         parametric_rim_lift_factor: float  # type: ignore[no-redef]
         outline_width_mode: str  # type: ignore[no-redef]
         outline_width_factor: float  # type: ignore[no-redef]
-        outline_width_multiply_texture: (  # type: ignore[no-redef]
-            Mtoon1OutlineWidthMultiplyTextureInfoPropertyGroup
-        )
+
+        @property
+        def outline_width_multiply_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1OutlineWidthMultiplyTextureInfoPropertyGroup: ...
+
         outline_color_factor: Sequence[float]  # type: ignore[no-redef]
         outline_lighting_mix_factor: float  # type: ignore[no-redef]
         enable_outline_preview: bool  # type: ignore[no-redef]
-        uv_animation_mask_texture: (  # type: ignore[no-redef]
-            Mtoon1UvAnimationMaskTextureInfoPropertyGroup
-        )
+
+        @property
+        def uv_animation_mask_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1UvAnimationMaskTextureInfoPropertyGroup: ...
+
         uv_animation_scroll_x_speed_factor: float  # type: ignore[no-redef]
         uv_animation_scroll_y_speed_factor: float  # type: ignore[no-redef]
         uv_animation_rotation_speed_factor: float  # type: ignore[no-redef]
@@ -3080,12 +3184,14 @@ class Mtoon1MaterialExtensionsPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        vrmc_materials_mtoon: (  # type: ignore[no-redef]
-            Mtoon1VrmcMaterialsMtoonPropertyGroup
-        )
-        khr_materials_emissive_strength: (  # type: ignore[no-redef]
-            Mtoon1KhrMaterialsEmissiveStrengthPropertyGroup
-        )
+        @property
+        def vrmc_materials_mtoon(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1VrmcMaterialsMtoonPropertyGroup: ...
+        @property
+        def khr_materials_emissive_strength(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1KhrMaterialsEmissiveStrengthPropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/8dc51ec7241be27ee95f159cefc0190a0e41967b/specification/VRMC_materials_mtoon-1.0-beta/schema/VRMC_materials_mtoon.schema.json
@@ -3698,19 +3804,33 @@ class Mtoon1MaterialPropertyGroup(MaterialTraceablePropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         addon_version: Sequence[int]  # type: ignore[no-redef]
-        pbr_metallic_roughness: (  # type: ignore[no-redef]
-            Mtoon1PbrMetallicRoughnessPropertyGroup
-        )
+
+        @property
+        def pbr_metallic_roughness(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1PbrMetallicRoughnessPropertyGroup: ...
+
         alpha_mode_blend_method_hashed: bool  # type: ignore[no-redef]
         alpha_mode: str  # type: ignore[no-redef]
         double_sided: bool  # type: ignore[no-redef]
         alpha_cutoff: float  # type: ignore[no-redef]
-        normal_texture: Mtoon1NormalTextureInfoPropertyGroup  # type: ignore[no-redef]
-        emissive_texture: (  # type: ignore[no-redef]
-            Mtoon1EmissiveTextureInfoPropertyGroup
-        )
+
+        @property
+        def normal_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1NormalTextureInfoPropertyGroup: ...
+        @property
+        def emissive_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1EmissiveTextureInfoPropertyGroup: ...
+
         emissive_factor: Sequence[float]  # type: ignore[no-redef]
-        extensions: Mtoon1MaterialExtensionsPropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon1MaterialExtensionsPropertyGroup: ...
+
         enabled: bool  # type: ignore[no-redef]
         export_shape_key_normals: bool  # type: ignore[no-redef]
         is_outline_material: bool  # type: ignore[no-redef]
@@ -3719,13 +3839,19 @@ class Mtoon1MaterialPropertyGroup(MaterialTraceablePropertyGroup):
         mtoon0_front_cull_mode: bool  # type: ignore[no-redef]
         mtoon0_outline_scaled_max_distance: float  # type: ignore[no-redef]
         mtoon0_light_color_attenuation: float  # type: ignore[no-redef]
-        mtoon0_receive_shadow_texture: (  # type: ignore[no-redef]
-            Mtoon0ReceiveShadowTexturePropertyGroup
-        )
+
+        @property
+        def mtoon0_receive_shadow_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon0ReceiveShadowTexturePropertyGroup: ...
+
         mtoon0_receive_shadow_rate: float  # type: ignore[no-redef]
-        mtoon0_shading_grade_texture: (  # type: ignore[no-redef]
-            Mtoon0ShadingGradeTexturePropertyGroup
-        )
+
+        @property
+        def mtoon0_shading_grade_texture(  # type: ignore[no-redef]
+            self,
+        ) -> Mtoon0ShadingGradeTexturePropertyGroup: ...
+
         mtoon0_shading_grade_rate: float  # type: ignore[no-redef]
         mtoon0_rim_lighting_mix: float  # type: ignore[no-redef]
         mtoon0_render_queue_and_clamp: int  # type: ignore[no-redef]

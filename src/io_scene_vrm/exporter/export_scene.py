@@ -236,9 +236,12 @@ class EXPORT_SCENE_OT_vrm(Operator, ExportHelper):
         export_lights: bool  # type: ignore[no-redef]
         export_gltf_animations: bool  # type: ignore[no-redef]
         export_try_sparse_sk: bool  # type: ignore[no-redef]
-        errors: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            VrmValidationError
-        ]
+
+        @property
+        def errors(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[VrmValidationError]: ...
+
         armature_object_name: str  # type: ignore[no-redef]
         ignore_warning: bool  # type: ignore[no-redef]
 
@@ -704,9 +707,11 @@ class WM_OT_vrm_export_confirmation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        errors: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            VrmValidationError
-        ]
+        @property
+        def errors(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[VrmValidationError]: ...
+
         armature_object_name: str  # type: ignore[no-redef]
         export_anyway: bool  # type: ignore[no-redef]
 
@@ -771,9 +776,11 @@ class WM_OT_vrm_export_armature_selection(Operator):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         armature_object_name: str  # type: ignore[no-redef]
-        armature_object_name_candidates: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+
+        @property
+        def armature_object_name_candidates(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
 
 class WM_OT_vrma_export_prerequisite(Operator):
@@ -882,9 +889,11 @@ class WM_OT_vrma_export_prerequisite(Operator):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         armature_object_name: str  # type: ignore[no-redef]
-        armature_object_name_candidates: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+
+        @property
+        def armature_object_name_candidates(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
 
 def _draw_help_message(layout: UILayout) -> None:

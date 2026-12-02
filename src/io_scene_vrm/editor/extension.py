@@ -82,12 +82,14 @@ class VrmAddonSceneExtensionPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        vrm0_material_gltf_property_names: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
-        vrm0_material_mtoon0_property_names: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+        @property
+        def vrm0_material_gltf_property_names(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+        @property
+        def vrm0_material_mtoon0_property_names(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
 
 class VrmAddonBoneExtensionPropertyGroup(PropertyGroup):
@@ -392,13 +394,25 @@ class VrmAddonArmatureExtensionPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         addon_version: Sequence[int]  # type: ignore[no-redef]
-        vrm0: Vrm0PropertyGroup  # type: ignore[no-redef]
-        vrm1: Vrm1PropertyGroup  # type: ignore[no-redef]
-        spring_bone1: SpringBone1SpringBonePropertyGroup  # type: ignore[no-redef]
-        node_constraint1: (  # type: ignore[no-redef]
-            NodeConstraint1NodeConstraintPropertyGroup
-        )
-        khr_character: KhrCharacterPropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def vrm0(self) -> Vrm0PropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def vrm1(self) -> Vrm1PropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def spring_bone1(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1SpringBonePropertyGroup: ...
+        @property
+        def node_constraint1(  # type: ignore[no-redef]
+            self,
+        ) -> NodeConstraint1NodeConstraintPropertyGroup: ...
+        @property
+        def khr_character(self) -> KhrCharacterPropertyGroup:  # type: ignore[no-redef]
+            ...
+
         spec_version: str  # type: ignore[no-redef]
 
 
@@ -409,7 +423,9 @@ class VrmAddonMaterialExtensionPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        mtoon1: Mtoon1MaterialPropertyGroup  # type: ignore[no-redef]
+        @property
+        def mtoon1(self) -> Mtoon1MaterialPropertyGroup:  # type: ignore[no-redef]
+            ...
 
 
 class VrmAddonNodeTreeExtensionPropertyGroup(PropertyGroup):

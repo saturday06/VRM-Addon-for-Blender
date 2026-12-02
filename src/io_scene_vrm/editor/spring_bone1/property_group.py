@@ -572,8 +572,14 @@ class SpringBone1ColliderShapePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sphere: SpringBone1ColliderShapeSpherePropertyGroup  # type: ignore[no-redef]
-        capsule: SpringBone1ColliderShapeCapsulePropertyGroup  # type: ignore[no-redef]
+        @property
+        def sphere(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ColliderShapeSpherePropertyGroup: ...
+        @property
+        def capsule(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ColliderShapeCapsulePropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/9e8c886a2043639a3c166eb7cc93526be6313147/specification/VRMC_springBone_extended_collider-1.0/schema/VRMC_springBone_extended_collider.shape.schema.json
@@ -591,15 +597,18 @@ class SpringBone1ExtendedColliderShapePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        sphere: (  # type: ignore[no-redef]
-            SpringBone1ExtendedColliderShapeSpherePropertyGroup
-        )
-        capsule: (  # type: ignore[no-redef]
-            SpringBone1ExtendedColliderShapeCapsulePropertyGroup
-        )
-        plane: (  # type: ignore[no-redef]
-            SpringBone1ExtendedColliderShapePlanePropertyGroup
-        )
+        @property
+        def sphere(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ExtendedColliderShapeSpherePropertyGroup: ...
+        @property
+        def capsule(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ExtendedColliderShapeCapsulePropertyGroup: ...
+        @property
+        def plane(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ExtendedColliderShapePlanePropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/9e8c886a2043639a3c166eb7cc93526be6313147/specification/VRMC_springBone_extended_collider-1.0/schema/VRMC_springBone_extended_collider.schema.json
@@ -651,7 +660,12 @@ class SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup(PropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         enabled: bool  # type: ignore[no-redef]
         automatic_fallback_generation: bool  # type: ignore[no-redef]
-        shape: SpringBone1ExtendedColliderShapePropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def shape(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ExtendedColliderShapePropertyGroup: ...
+
         shape_type: str  # type: ignore[no-redef]
 
 
@@ -663,9 +677,10 @@ class SpringBone1ColliderExtensionsPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        vrmc_spring_bone_extended_collider: (  # type: ignore[no-redef]
-            SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup
-        )
+        @property
+        def vrmc_spring_bone_extended_collider(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.collider.schema.json
@@ -890,9 +905,18 @@ class SpringBone1ColliderPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        node: BonePropertyGroup  # type: ignore[no-redef]
-        shape: SpringBone1ColliderShapePropertyGroup  # type: ignore[no-redef]
-        extensions: SpringBone1ColliderExtensionsPropertyGroup  # type: ignore[no-redef]
+        @property
+        def node(self) -> BonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def shape(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ColliderShapePropertyGroup: ...
+        @property
+        def extensions(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1ColliderExtensionsPropertyGroup: ...
+
         show_expanded: bool  # type: ignore[no-redef]
         shape_type: str  # type: ignore[no-redef]
         ui_collider_type: str  # type: ignore[no-redef]
@@ -996,9 +1020,12 @@ class SpringBone1ColliderGroupPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         vrm_name: str  # type: ignore[no-redef]
-        colliders: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            SpringBone1ColliderReferencePropertyGroup
-        ]
+
+        @property
+        def colliders(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[SpringBone1ColliderReferencePropertyGroup]: ...
+
         show_expanded: bool  # type: ignore[no-redef]
         active_collider_index: int  # type: ignore[no-redef]
         uuid: str  # type: ignore[no-redef]
@@ -1105,6 +1132,8 @@ class SpringBone1VrmcSpringBoneLimitPropertyGroup(PropertyGroup):
         return rotation
 
     if TYPE_CHECKING:
+        # This code is auto generated.
+        # To regenerate, run the `uv run tools/property_typing.py` command.
         limit_type: str  # type: ignore[no-redef]
         cone_angle: float  # type: ignore[no-redef]
         hinge_angle: float  # type: ignore[no-redef]
@@ -1180,18 +1209,25 @@ class SpringBone1JointPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        node: BonePropertyGroup  # type: ignore[no-redef]
+        @property
+        def node(self) -> BonePropertyGroup:  # type: ignore[no-redef]
+            ...
+
         hit_radius: float  # type: ignore[no-redef]
         stiffness: float  # type: ignore[no-redef]
         gravity_power: float  # type: ignore[no-redef]
         gravity_dir: Sequence[float]  # type: ignore[no-redef]
         drag_force: float  # type: ignore[no-redef]
-        animation_state: (  # type: ignore[no-redef]
-            SpringBone1JointAnimationStatePropertyGroup
-        )
-        vrmc_spring_bone_limit: (  # type: ignore[no-redef]
-            SpringBone1VrmcSpringBoneLimitPropertyGroup
-        )
+
+        @property
+        def animation_state(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1JointAnimationStatePropertyGroup: ...
+        @property
+        def vrmc_spring_bone_limit(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1VrmcSpringBoneLimitPropertyGroup: ...
+
         show_expanded: bool  # type: ignore[no-redef]
 
 
@@ -1313,21 +1349,31 @@ class SpringBone1SpringPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         vrm_name: str  # type: ignore[no-redef]
-        joints: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            SpringBone1JointPropertyGroup
-        ]
-        collider_groups: CollectionPropertyProtocol[  # type: ignore[no-redef]
+
+        @property
+        def joints(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[SpringBone1JointPropertyGroup]: ...
+        @property
+        def collider_groups(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[
             SpringBone1ColliderGroupReferencePropertyGroup
-        ]
-        center: BonePropertyGroup  # type: ignore[no-redef]
+        ]: ...
+        @property
+        def center(self) -> BonePropertyGroup:  # type: ignore[no-redef]
+            ...
+
         show_expanded: bool  # type: ignore[no-redef]
         show_expanded_bones: bool  # type: ignore[no-redef]
         show_expanded_collider_groups: bool  # type: ignore[no-redef]
         active_joint_index: int  # type: ignore[no-redef]
         active_collider_group_index: int  # type: ignore[no-redef]
-        animation_state: (  # type: ignore[no-redef]
-            SpringBone1SpringAnimationStatePropertyGroup
-        )
+
+        @property
+        def animation_state(  # type: ignore[no-redef]
+            self,
+        ) -> SpringBone1SpringAnimationStatePropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.schema.json

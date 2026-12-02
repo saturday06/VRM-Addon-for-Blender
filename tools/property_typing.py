@@ -194,7 +194,8 @@ def _update_property_typing(
     _logger.info("%s -> %s", input_path, output_path)
 
     # Find the definition location of the corresponding class
-    lines = input_path.read_text(encoding="UTF-8").splitlines()
+    source_path = output_path if output_path.exists() else input_path
+    lines = source_path.read_text(encoding="UTF-8").splitlines()
     # Skip to the definition of the corresponding class
 
     class_def_index: Optional[int] = None

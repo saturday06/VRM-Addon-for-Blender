@@ -214,9 +214,11 @@ class VRM_OT_save_error_dialog_message(Operator, ExportHelper):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         filter_glob: str  # type: ignore[no-redef]
         title: str  # type: ignore[no-redef]
-        lines: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            VrmErrorDialogMessageLine
-        ]
+
+        @property
+        def lines(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[VrmErrorDialogMessageLine]: ...
 
 
 class WM_OT_vrm_error_dialog(Operator):

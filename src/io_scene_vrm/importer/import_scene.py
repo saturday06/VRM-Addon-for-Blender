@@ -364,9 +364,12 @@ class WM_OT_vrm_license_confirmation(Operator):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         filepath: str  # type: ignore[no-redef]
-        license_confirmations: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            LicenseConfirmation
-        ]
+
+        @property
+        def license_confirmations(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[LicenseConfirmation]: ...
+
         import_anyway: bool  # type: ignore[no-redef]
         thumbnail_image_name: str  # type: ignore[no-redef]
         extract_textures_into_folder: bool  # type: ignore[no-redef]
@@ -591,9 +594,11 @@ class WM_OT_vrma_import_prerequisite(Operator):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         armature_object_name: str  # type: ignore[no-redef]
-        armature_object_name_candidates: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+
+        @property
+        def armature_object_name_candidates(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
 
 class VRM_OT_import_vrm_via_file_handler(Operator):

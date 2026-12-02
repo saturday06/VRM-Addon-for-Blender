@@ -94,7 +94,9 @@ class Vrm1HumanBonePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        node: Vrm1HumanBoneNodePropertyGroup  # type: ignore[no-redef]
+        @property
+        def node(self) -> Vrm1HumanBoneNodePropertyGroup:  # type: ignore[no-redef]
+            ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.humanoid.humanBones.schema.json
@@ -503,61 +505,211 @@ class Vrm1HumanBonesPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        hips: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        spine: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        chest: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        upper_chest: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        neck: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        head: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_eye: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_eye: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        jaw: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_upper_leg: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_lower_leg: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_foot: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_toes: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_upper_leg: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_lower_leg: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_foot: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_toes: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_shoulder: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_upper_arm: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_lower_arm: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_hand: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_shoulder: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_upper_arm: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_lower_arm: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_hand: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_thumb_metacarpal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_thumb_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_thumb_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_index_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_index_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_index_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_middle_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_middle_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_middle_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_ring_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_ring_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_ring_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_little_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_little_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        left_little_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_thumb_metacarpal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_thumb_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_thumb_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_index_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_index_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_index_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_middle_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_middle_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_middle_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_ring_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_ring_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_ring_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_little_proximal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_little_intermediate: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
-        right_little_distal: Vrm1HumanBonePropertyGroup  # type: ignore[no-redef]
+        @property
+        def hips(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def spine(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def chest(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def upper_chest(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def neck(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def head(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def left_eye(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def right_eye(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def jaw(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def left_upper_leg(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_lower_leg(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_foot(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def left_toes(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def right_upper_leg(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_lower_leg(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_foot(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def right_toes(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def left_shoulder(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def left_upper_arm(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_lower_arm(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_hand(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def right_shoulder(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_upper_arm(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_lower_arm(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_hand(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def left_thumb_metacarpal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_thumb_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_thumb_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_index_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_index_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_index_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_middle_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_middle_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_middle_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_ring_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_ring_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_ring_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_little_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_little_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def left_little_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_thumb_metacarpal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_thumb_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_thumb_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_index_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_index_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_index_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_middle_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_middle_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_middle_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_ring_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_ring_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_ring_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_little_proximal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_little_intermediate(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+        @property
+        def right_little_distal(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1HumanBonePropertyGroup: ...
+
         initial_automatic_bone_assignment: bool  # type: ignore[no-redef]
         filter_by_human_bone_hierarchy: bool  # type: ignore[no-redef]
         allow_non_humanoid_rig: bool  # type: ignore[no-redef]
@@ -626,7 +778,10 @@ class Vrm1HumanoidPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        human_bones: Vrm1HumanBonesPropertyGroup  # type: ignore[no-redef]
+        @property
+        def human_bones(self) -> Vrm1HumanBonesPropertyGroup:  # type: ignore[no-redef]
+            ...
+
         pose: str  # type: ignore[no-redef]
         pose_library: Optional[Action]  # type: ignore[no-redef]
         pose_marker_name: str  # type: ignore[no-redef]
@@ -988,16 +1143,24 @@ class Vrm1LookAtPropertyGroup(PropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         offset_from_head_bone: Sequence[float]  # type: ignore[no-redef]
         type: str  # type: ignore[no-redef]
-        range_map_horizontal_inner: (  # type: ignore[no-redef]
-            Vrm1LookAtRangeMapPropertyGroup
-        )
-        range_map_horizontal_outer: (  # type: ignore[no-redef]
-            Vrm1LookAtRangeMapPropertyGroup
-        )
-        range_map_vertical_down: (  # type: ignore[no-redef]
-            Vrm1LookAtRangeMapPropertyGroup
-        )
-        range_map_vertical_up: Vrm1LookAtRangeMapPropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def range_map_horizontal_inner(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+        @property
+        def range_map_horizontal_outer(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+        @property
+        def range_map_vertical_down(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+        @property
+        def range_map_vertical_up(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+
         enable_preview: bool  # type: ignore[no-redef]
         preview_target_bpy_object: Optional[Object]  # type: ignore[no-redef]
         previous_preview_matrix: Sequence[float]  # type: ignore[no-redef]
@@ -1022,7 +1185,10 @@ class Vrm1MeshAnnotationPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        node: MeshObjectPropertyGroup  # type: ignore[no-redef]
+        @property
+        def node(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
+            ...
+
         type: str  # type: ignore[no-redef]
 
 
@@ -1039,9 +1205,11 @@ class Vrm1FirstPersonPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        mesh_annotations: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm1MeshAnnotationPropertyGroup
-        ]
+        @property
+        def mesh_annotations(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm1MeshAnnotationPropertyGroup]: ...
+
         active_mesh_annotation_index: int  # type: ignore[no-redef]
 
 
@@ -1075,7 +1243,10 @@ class Vrm1MorphTargetBindPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        node: MeshObjectPropertyGroup  # type: ignore[no-redef]
+        @property
+        def node(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
+            ...
+
         index: str  # type: ignore[no-redef]
         weight: float  # type: ignore[no-redef]
 
@@ -1645,18 +1816,23 @@ class Vrm1ExpressionPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        morph_target_binds: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm1MorphTargetBindPropertyGroup
-        ]
-        material_color_binds: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm1MaterialColorBindPropertyGroup
-        ]
-        texture_transform_binds: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm1TextureTransformBindPropertyGroup
-        ]
-        materials_to_update: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            MaterialPropertyGroup
-        ]
+        @property
+        def morph_target_binds(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm1MorphTargetBindPropertyGroup]: ...
+        @property
+        def material_color_binds(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm1MaterialColorBindPropertyGroup]: ...
+        @property
+        def texture_transform_binds(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm1TextureTransformBindPropertyGroup]: ...
+        @property
+        def materials_to_update(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[MaterialPropertyGroup]: ...
+
         is_binary: bool  # type: ignore[no-redef]
         override_blink: str  # type: ignore[no-redef]
         override_look_at: str  # type: ignore[no-redef]
@@ -1856,24 +2032,60 @@ class Vrm1ExpressionsPresetPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        happy: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        angry: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        sad: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        relaxed: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        surprised: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        neutral: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        aa: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        ih: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        ou: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        ee: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        oh: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        blink: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        blink_left: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        blink_right: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        look_up: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        look_down: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        look_left: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
-        look_right: Vrm1ExpressionPropertyGroup  # type: ignore[no-redef]
+        @property
+        def happy(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def angry(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def sad(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def relaxed(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def surprised(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def neutral(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def aa(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def ih(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def ou(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def ee(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def oh(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def blink(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def blink_left(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def blink_right(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def look_up(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def look_down(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def look_left(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def look_right(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
+            ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.expressions.schema.json
@@ -1926,13 +2138,19 @@ class Vrm1ExpressionsPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        preset: Vrm1ExpressionsPresetPropertyGroup  # type: ignore[no-redef]
-        custom: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm1CustomExpressionPropertyGroup
-        ]
-        expression_ui_list_elements: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+        @property
+        def preset(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm1ExpressionsPresetPropertyGroup: ...
+        @property
+        def custom(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm1CustomExpressionPropertyGroup]: ...
+        @property
+        def expression_ui_list_elements(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+
         active_expression_ui_list_element_index: int  # type: ignore[no-redef]
         initial_automatic_expression_assignment: bool  # type: ignore[no-redef]
 
@@ -2046,14 +2264,20 @@ class Vrm1MetaPropertyGroup(PropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         vrm_name: str  # type: ignore[no-redef]
         version: str  # type: ignore[no-redef]
-        authors: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+
+        @property
+        def authors(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+
         copyright_information: str  # type: ignore[no-redef]
         contact_information: str  # type: ignore[no-redef]
-        references: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            StringPropertyGroup
-        ]
+
+        @property
+        def references(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+
         third_party_licenses: str  # type: ignore[no-redef]
         thumbnail_image: Optional[Image]  # type: ignore[no-redef]
         avatar_permission: str  # type: ignore[no-redef]

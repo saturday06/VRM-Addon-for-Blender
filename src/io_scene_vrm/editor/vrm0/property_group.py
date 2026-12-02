@@ -133,7 +133,11 @@ class Vrm0HumanoidBonePropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         bone: str  # type: ignore[no-redef]
-        node: Vrm0HumanoidBoneNodePropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def node(self) -> Vrm0HumanoidBoneNodePropertyGroup:  # type: ignore[no-redef]
+            ...
+
         use_default_values: bool  # type: ignore[no-redef]
         min: Sequence[float]  # type: ignore[no-redef]
         max: Sequence[float]  # type: ignore[no-redef]
@@ -398,9 +402,11 @@ class Vrm0HumanoidPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        human_bones: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm0HumanoidBonePropertyGroup
-        ]
+        @property
+        def human_bones(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm0HumanoidBonePropertyGroup]: ...
+
         arm_stretch: float  # type: ignore[no-redef]
         leg_stretch: float  # type: ignore[no-redef]
         upper_arm_twist: float  # type: ignore[no-redef]
@@ -476,7 +482,10 @@ class Vrm0MeshAnnotationPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        mesh: MeshObjectPropertyGroup  # type: ignore[no-redef]
+        @property
+        def mesh(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
+            ...
+
         first_person_flag: str  # type: ignore[no-redef]
 
 
@@ -539,16 +548,36 @@ class Vrm0FirstPersonPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        first_person_bone: BonePropertyGroup  # type: ignore[no-redef]
+        @property
+        def first_person_bone(self) -> BonePropertyGroup:  # type: ignore[no-redef]
+            ...
+
         first_person_bone_offset: Sequence[float]  # type: ignore[no-redef]
-        mesh_annotations: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm0MeshAnnotationPropertyGroup
-        ]
+
+        @property
+        def mesh_annotations(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm0MeshAnnotationPropertyGroup]: ...
+
         look_at_type_name: str  # type: ignore[no-redef]
-        look_at_horizontal_inner: Vrm0DegreeMapPropertyGroup  # type: ignore[no-redef]
-        look_at_horizontal_outer: Vrm0DegreeMapPropertyGroup  # type: ignore[no-redef]
-        look_at_vertical_down: Vrm0DegreeMapPropertyGroup  # type: ignore[no-redef]
-        look_at_vertical_up: Vrm0DegreeMapPropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def look_at_horizontal_inner(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm0DegreeMapPropertyGroup: ...
+        @property
+        def look_at_horizontal_outer(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm0DegreeMapPropertyGroup: ...
+        @property
+        def look_at_vertical_down(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm0DegreeMapPropertyGroup: ...
+        @property
+        def look_at_vertical_up(  # type: ignore[no-redef]
+            self,
+        ) -> Vrm0DegreeMapPropertyGroup: ...
+
         active_mesh_annotation_index: int  # type: ignore[no-redef]
 
 
@@ -580,7 +609,10 @@ class Vrm0BlendShapeBindPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        mesh: MeshObjectPropertyGroup  # type: ignore[no-redef]
+        @property
+        def mesh(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
+            ...
+
         index: str  # type: ignore[no-redef]
         weight: float  # type: ignore[no-redef]
 
@@ -780,9 +812,12 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         material: Optional[Material]  # type: ignore[no-redef]
         property_name: str  # type: ignore[no-redef]
-        target_value: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            FloatPropertyGroup
-        ]
+
+        @property
+        def target_value(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[FloatPropertyGroup]: ...
+
         target_value_as_rgb: Sequence[float]  # type: ignore[no-redef]
         target_value_as_rgba: Sequence[float]  # type: ignore[no-redef]
         target_value_tiling_s: float  # type: ignore[no-redef]
@@ -1244,12 +1279,16 @@ class Vrm0BlendShapeGroupPropertyGroup(PropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         name: str  # type: ignore[no-redef]
         preset_name: str  # type: ignore[no-redef]
-        binds: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm0BlendShapeBindPropertyGroup
-        ]
-        material_values: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm0MaterialValueBindPropertyGroup
-        ]
+
+        @property
+        def binds(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm0BlendShapeBindPropertyGroup]: ...
+        @property
+        def material_values(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm0MaterialValueBindPropertyGroup]: ...
+
         active_bind_index: int  # type: ignore[no-redef]
         active_material_value_index: int  # type: ignore[no-redef]
         preview: float  # type: ignore[no-redef]
@@ -1391,10 +1430,16 @@ class Vrm0SecondaryAnimationColliderGroupPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        node: BonePropertyGroup  # type: ignore[no-redef]
-        colliders: CollectionPropertyProtocol[  # type: ignore[no-redef]
+        @property
+        def node(self) -> BonePropertyGroup:  # type: ignore[no-redef]
+            ...
+        @property
+        def colliders(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[
             Vrm0SecondaryAnimationColliderPropertyGroup
-        ]
+        ]: ...
+
         show_expanded: bool  # type: ignore[no-redef]
         active_collider_index: int  # type: ignore[no-redef]
         uuid: str  # type: ignore[no-redef]
@@ -1555,14 +1600,24 @@ class Vrm0SecondaryAnimationGroupPropertyGroup(PropertyGroup):
         gravity_power: float  # type: ignore[no-redef]
         gravity_dir: Sequence[float]  # type: ignore[no-redef]
         drag_force: float  # type: ignore[no-redef]
-        center: BonePropertyGroup  # type: ignore[no-redef]
+
+        @property
+        def center(self) -> BonePropertyGroup:  # type: ignore[no-redef]
+            ...
+
         hit_radius: float  # type: ignore[no-redef]
-        bones: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            BonePropertyGroup
-        ]
-        collider_groups: CollectionPropertyProtocol[  # type: ignore[no-redef]
+
+        @property
+        def bones(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[BonePropertyGroup]: ...
+        @property
+        def collider_groups(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[
             Vrm0SecondaryAnimationColliderGroupReferencePropertyGroup
-        ]
+        ]: ...
+
         show_expanded: bool  # type: ignore[no-redef]
         show_expanded_bones: bool  # type: ignore[no-redef]
         show_expanded_collider_groups: bool  # type: ignore[no-redef]
@@ -1715,9 +1770,11 @@ class Vrm0BlendShapeMasterPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        blend_shape_groups: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm0BlendShapeGroupPropertyGroup
-        ]
+        @property
+        def blend_shape_groups(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm0BlendShapeGroupPropertyGroup]: ...
+
         active_blend_shape_group_index: int  # type: ignore[no-redef]
 
 
@@ -1767,12 +1824,17 @@ class Vrm0SecondaryAnimationPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        bone_groups: CollectionPropertyProtocol[  # type: ignore[no-redef]
-            Vrm0SecondaryAnimationGroupPropertyGroup
-        ]
-        collider_groups: CollectionPropertyProtocol[  # type: ignore[no-redef]
+        @property
+        def bone_groups(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[Vrm0SecondaryAnimationGroupPropertyGroup]: ...
+        @property
+        def collider_groups(  # type: ignore[no-redef]
+            self,
+        ) -> CollectionPropertyProtocol[
             Vrm0SecondaryAnimationColliderGroupPropertyGroup
-        ]
+        ]: ...
+
         show_expanded_bone_groups: bool  # type: ignore[no-redef]
         show_expanded_collider_groups: bool  # type: ignore[no-redef]
         active_bone_group_index: int  # type: ignore[no-redef]
