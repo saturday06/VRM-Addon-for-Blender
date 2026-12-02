@@ -29,5 +29,5 @@ for _ in $(seq 5); do
   if uv sync --reinstall-package starry-bpy-typings; then
     break
   fi
-  sleep 10
+  sleep 30
 done

@@ -31,7 +31,7 @@ jobs:
             if uv sync; then
               break
             fi
-            sleep 60
+            sleep 300
           done
       - name: Check source code formatting
         run: |
@@ -70,7 +70,7 @@ jobs:
             if uv sync; then
               break
             fi
-            sleep 60
+            sleep 300
           done
       - name: Run examples
         run: uv run main.py
