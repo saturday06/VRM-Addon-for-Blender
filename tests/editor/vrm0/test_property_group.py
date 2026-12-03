@@ -62,7 +62,7 @@ class TestVrm0HumanoidPropertyGroup(AddonTestCase):
         self.assertEqual(chest_bone.node.bone_name, HumanBoneName.SPINE.value)
         Vrm0HumanoidPropertyGroup.fixup_human_bones(armature)
         self.assertEqual(spine_bone.node.bone_name, HumanBoneName.SPINE.value)
-        self.assertTrue(not chest_bone.node.bone_name)
+        self.assertEqual(chest_bone.node.bone_name, "")
         chest_bone.node.bone_name = HumanBoneName.CHEST.value
         self.assertEqual(
             original, [(str(b.node.bone_name), str(b.bone)) for b in human_bones]

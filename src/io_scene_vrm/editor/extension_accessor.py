@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT OR GPL-3.0-or-later
-from typing import TYPE_CHECKING, TypeVar
+from typing import TYPE_CHECKING, Final, TypeVar
 
 from bpy.types import Armature, Bone, Material, NodeTree, Object, Scene
 
@@ -13,13 +13,15 @@ if TYPE_CHECKING:
         VrmAddonSceneExtensionPropertyGroup,
     )
 
+VRM_ADDON_EXTENSION_PROPERTY_NAME: Final = "vrm_addon_extension"
+
 __Extension = TypeVar("__Extension")
 
 
 def _get_vrm_addon_extension_or_raise(
     obj: object, expected_type: type[__Extension]
 ) -> __Extension:
-    extension = getattr(obj, "vrm_addon_extension", None)
+    extension = getattr(obj, VRM_ADDON_EXTENSION_PROPERTY_NAME, None)
     if isinstance(extension, expected_type):
         return extension
 

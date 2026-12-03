@@ -50,6 +50,7 @@ from .editor import (
     subscription,
     validation,
 )
+from .editor.extension_accessor import VRM_ADDON_EXTENSION_PROPERTY_NAME
 from .editor.khr_character import panel as khr_character_panel
 from .editor.khr_character import property_group as khr_character_property_group
 from .editor.khr_xmp_json_ld import ops as khr_xmp_json_ld_ops
@@ -490,28 +491,40 @@ def register() -> None:
     for cls in CLASSES:
         bpy.utils.register_class(cls)
 
-    NodeTree.vrm_addon_extension = PointerProperty(  # type: ignore[attr-defined, assignment, unused-ignore]
-        type=extension.VrmAddonNodeTreeExtensionPropertyGroup
+    setattr(
+        NodeTree,
+        VRM_ADDON_EXTENSION_PROPERTY_NAME,
+        PointerProperty(type=extension.VrmAddonNodeTreeExtensionPropertyGroup),
     )
 
-    Material.vrm_addon_extension = PointerProperty(  # type: ignore[attr-defined, assignment, unused-ignore]
-        type=extension.VrmAddonMaterialExtensionPropertyGroup
+    setattr(
+        Material,
+        VRM_ADDON_EXTENSION_PROPERTY_NAME,
+        PointerProperty(type=extension.VrmAddonMaterialExtensionPropertyGroup),
     )
 
-    Scene.vrm_addon_extension = PointerProperty(  # type: ignore[attr-defined, assignment, unused-ignore]
-        type=extension.VrmAddonSceneExtensionPropertyGroup
+    setattr(
+        Scene,
+        VRM_ADDON_EXTENSION_PROPERTY_NAME,
+        PointerProperty(type=extension.VrmAddonSceneExtensionPropertyGroup),
     )
 
-    Bone.vrm_addon_extension = PointerProperty(  # type: ignore[attr-defined, assignment, unused-ignore]
-        type=extension.VrmAddonBoneExtensionPropertyGroup
+    setattr(
+        Bone,
+        VRM_ADDON_EXTENSION_PROPERTY_NAME,
+        PointerProperty(type=extension.VrmAddonBoneExtensionPropertyGroup),
     )
 
-    Armature.vrm_addon_extension = PointerProperty(  # type: ignore[attr-defined, assignment, unused-ignore]
-        type=extension.VrmAddonArmatureExtensionPropertyGroup
+    setattr(
+        Armature,
+        VRM_ADDON_EXTENSION_PROPERTY_NAME,
+        PointerProperty(type=extension.VrmAddonArmatureExtensionPropertyGroup),
     )
 
-    Object.vrm_addon_extension = PointerProperty(  # type: ignore[attr-defined, assignment, unused-ignore]
-        type=extension.VrmAddonObjectExtensionPropertyGroup
+    setattr(
+        Object,
+        VRM_ADDON_EXTENSION_PROPERTY_NAME,
+        PointerProperty(type=extension.VrmAddonObjectExtensionPropertyGroup),
     )
 
     TOPBAR_MT_file_import.append(import_scene.menu_import)
@@ -594,23 +607,23 @@ def unregister() -> None:
     TOPBAR_MT_file_export.remove(export_scene.menu_export)
     TOPBAR_MT_file_import.remove(import_scene.menu_import)
 
-    if hasattr(Object, "vrm_addon_extension"):
-        del Object.vrm_addon_extension  # pyright: ignore [reportAttributeAccessIssue]
+    if hasattr(Object, VRM_ADDON_EXTENSION_PROPERTY_NAME):
+        delattr(Object, VRM_ADDON_EXTENSION_PROPERTY_NAME)
 
-    if hasattr(Armature, "vrm_addon_extension"):
-        del Armature.vrm_addon_extension  # pyright: ignore [reportAttributeAccessIssue]
+    if hasattr(Armature, VRM_ADDON_EXTENSION_PROPERTY_NAME):
+        delattr(Armature, VRM_ADDON_EXTENSION_PROPERTY_NAME)
 
-    if hasattr(Bone, "vrm_addon_extension"):
-        del Bone.vrm_addon_extension  # pyright: ignore [reportAttributeAccessIssue]
+    if hasattr(Bone, VRM_ADDON_EXTENSION_PROPERTY_NAME):
+        delattr(Bone, VRM_ADDON_EXTENSION_PROPERTY_NAME)
 
-    if hasattr(Scene, "vrm_addon_extension"):
-        del Scene.vrm_addon_extension  # pyright: ignore [reportAttributeAccessIssue]
+    if hasattr(Scene, VRM_ADDON_EXTENSION_PROPERTY_NAME):
+        delattr(Scene, VRM_ADDON_EXTENSION_PROPERTY_NAME)
 
-    if hasattr(Material, "vrm_addon_extension"):
-        del Material.vrm_addon_extension  # pyright: ignore [reportAttributeAccessIssue]
+    if hasattr(Material, VRM_ADDON_EXTENSION_PROPERTY_NAME):
+        delattr(Material, VRM_ADDON_EXTENSION_PROPERTY_NAME)
 
-    if hasattr(NodeTree, "vrm_addon_extension"):
-        del NodeTree.vrm_addon_extension  # pyright: ignore [reportAttributeAccessIssue]
+    if hasattr(NodeTree, VRM_ADDON_EXTENSION_PROPERTY_NAME):
+        delattr(NodeTree, VRM_ADDON_EXTENSION_PROPERTY_NAME)
 
     for cls in reversed(CLASSES):
         try:

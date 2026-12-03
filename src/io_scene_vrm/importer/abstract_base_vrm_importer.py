@@ -3,7 +3,6 @@
 
 import base64
 import contextlib
-import functools
 import math
 import os
 import re
@@ -545,16 +544,13 @@ class AbstractBaseVrmImporter(ABC):
         # If a mesh node has bone nodes as children,
         # treat that mesh node as a bone too
         bone_node_indices.extend(
-            functools.reduce(
-                lambda left, right: left + right,
-                [
-                    self.find_middle_bone_indices(
-                        node_dicts, bone_node_indices, bone_node_index, []
-                    )
-                    for bone_node_index in bone_node_indices
-                ],
-                list[int](),
-            )
+            [
+                middle_index
+                for bone_node_index in bone_node_indices
+                for middle_index in self.find_middle_bone_indices(
+                    node_dicts, bone_node_indices, bone_node_index, []
+                )
+            ]
         )
 
         return list(dict.fromkeys(bone_node_indices))  # Distinct

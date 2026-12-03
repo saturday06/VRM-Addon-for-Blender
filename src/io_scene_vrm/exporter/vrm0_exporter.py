@@ -3496,7 +3496,7 @@ class Vrm0Exporter(AbstractBaseVrmExporter):
                     "targetNames": morph_target_names,
                 }
 
-        mesh_dict = {
+        mesh_dict: dict[str, Json] = {
             "name": original_mesh_convertible.name,
             "primitives": make_json(primitive_dicts),
         }

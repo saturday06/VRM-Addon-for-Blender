@@ -390,6 +390,7 @@ class AbstractBaseVrmExporter(ABC):
         _context: Context,
         _armature_object: Object,
         _export_objects: Sequence[Object],
+        /,
     ) -> Optional[FlexibleHierarchyBoneSetup]:
         """Build the flexible hierarchy setup when a subclass supports it.
 
