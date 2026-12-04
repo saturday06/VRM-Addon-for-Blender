@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT OR GPL-3.0-or-later
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Final
 from unittest import main
 
 import bpy
@@ -10,6 +10,9 @@ from mathutils import Euler, Matrix, Vector
 from io_scene_vrm.common import ops
 from io_scene_vrm.editor.extension_accessor import get_armature_extension
 from tests.util import AddonTestCase
+
+MMD_TYPE_PROPERTY_NAME: Final = "mmd_type"
+MMD_RIGID_PROPERTY_NAME: Final = "mmd_rigid"
 
 
 class TestMmdRigidPropertyGroup(PropertyGroup):
@@ -25,12 +28,16 @@ class TestMmdAssignment(AddonTestCase):
     def setUp(self) -> None:
         super().setUp()
         bpy.utils.register_class(TestMmdRigidPropertyGroup)
-        Object.mmd_type = StringProperty()  # type: ignore[attr-defined]
-        Object.mmd_rigid = PointerProperty(type=TestMmdRigidPropertyGroup)  # type: ignore[attr-defined]
+        setattr(Object, MMD_TYPE_PROPERTY_NAME, StringProperty())
+        setattr(
+            Object,
+            MMD_RIGID_PROPERTY_NAME,
+            PointerProperty(type=TestMmdRigidPropertyGroup),
+        )
 
     def tearDown(self) -> None:
-        delattr(Object, "mmd_rigid")
-        delattr(Object, "mmd_type")
+        delattr(Object, MMD_RIGID_PROPERTY_NAME)
+        delattr(Object, MMD_TYPE_PROPERTY_NAME)
         bpy.utils.unregister_class(TestMmdRigidPropertyGroup)
         super().tearDown()
 
@@ -80,8 +87,8 @@ class TestMmdAssignment(AddonTestCase):
                 @ Euler((0.7, 0.2, i * 0.8)).to_matrix().to_4x4()
                 @ Matrix.Diagonal((0.6, 0.6, 0.6, 1))
             )
-            obj.mmd_type = "RIGID_BODY"  # type: ignore[attr-defined]
-            rigid = getattr(obj, "mmd_rigid", None)
+            setattr(obj, MMD_TYPE_PROPERTY_NAME, "RIGID_BODY")
+            rigid = getattr(obj, MMD_RIGID_PROPERTY_NAME, None)
             if not isinstance(rigid, TestMmdRigidPropertyGroup):
                 raise TypeError
             rigid.shape = shape
@@ -96,8 +103,8 @@ class TestMmdAssignment(AddonTestCase):
             sources.append(obj)
         dynamic = bpy.data.objects.new("Dynamic", None)
         bpy.context.scene.collection.objects.link(dynamic)
-        dynamic.mmd_type = "RIGID_BODY"  # type: ignore[attr-defined]
-        rigid = getattr(dynamic, "mmd_rigid", None)
+        setattr(dynamic, MMD_TYPE_PROPERTY_NAME, "RIGID_BODY")
+        rigid = getattr(dynamic, MMD_RIGID_PROPERTY_NAME, None)
         if not isinstance(rigid, TestMmdRigidPropertyGroup):
             raise TypeError
         rigid.type = "1"
@@ -122,7 +129,7 @@ class TestMmdAssignment(AddonTestCase):
         for source, collider in zip(sources, spring_bone.colliders):
             if collider.bpy_object is None:
                 raise AssertionError
-            rigid = getattr(source, "mmd_rigid", None)
+            rigid = getattr(source, MMD_RIGID_PROPERTY_NAME, None)
             if not isinstance(rigid, TestMmdRigidPropertyGroup):
                 raise TypeError
             capsule = rigid.shape == "CAPSULE"
