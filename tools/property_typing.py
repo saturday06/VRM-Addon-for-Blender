@@ -272,8 +272,8 @@ def _update_property_typing(
 def generate_property_typing_code(output_folder_path: Path, *, more: bool) -> int:
     ops_folder_path = output_folder_path / "io_scene_vrm" / "common" / "ops"
 
-    classes = list(registration.CLASSES)
-    searching_classes = list(registration.CLASSES)
+    classes: list[type[object]] = list(registration.CLASSES)
+    searching_classes: list[type[object]] = list(registration.CLASSES)
     while searching_classes:
         current_class = searching_classes.pop()
         _logger.info("Searching %s", current_class)

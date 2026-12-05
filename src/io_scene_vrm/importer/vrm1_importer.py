@@ -388,7 +388,10 @@ class Vrm1Importer(AbstractBaseVrmImporter):
         ).enable_mtoon_outline_preview
 
         outline_width_mode = mtoon_dict.get("outlineWidthMode")
-        if outline_width_mode in mtoon.outline_width_mode_enum.identifiers():
+        if (
+            isinstance(outline_width_mode, str)
+            and outline_width_mode in mtoon.outline_width_mode_enum.identifiers()
+        ):
             mtoon.outline_width_mode = outline_width_mode
 
         outline_width_factor = mtoon_dict.get("outlineWidthFactor")
@@ -1137,7 +1140,10 @@ class Vrm1Importer(AbstractBaseVrmImporter):
                 mesh_annotation.node.mesh_object_name = mesh_object_name
 
             type_ = mesh_annotation_dict.get("type")
-            if type_ in mesh_annotation.type_enum.identifiers():
+            if (
+                isinstance(type_, str)
+                and type_ in mesh_annotation.type_enum.identifiers()
+            ):
                 mesh_annotation.type = type_
 
     def load_vrm1_look_at(
@@ -1172,7 +1178,7 @@ class Vrm1Importer(AbstractBaseVrmImporter):
 
         look_at.offset_from_head_bone = offset_from_head_bone
         type_ = look_at_dict.get("type")
-        if type_ in look_at.type_enum.identifiers():
+        if isinstance(type_, str) and type_ in look_at.type_enum.identifiers():
             look_at.type = type_
 
         for range_map, range_map_dict in (
@@ -1263,7 +1269,10 @@ class Vrm1Importer(AbstractBaseVrmImporter):
                     material_color_bind.material = material
 
             type_ = material_color_bind_dict.get("type")
-            if type_ in Vrm1MaterialColorBindPropertyGroup.type_enum.identifiers():
+            if (
+                isinstance(type_, str)
+                and type_ in Vrm1MaterialColorBindPropertyGroup.type_enum.identifiers()
+            ):
                 material_color_bind.type = type_
 
             target_value = material_color_bind_dict.get("targetValue")

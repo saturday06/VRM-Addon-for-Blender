@@ -2097,7 +2097,7 @@ class Vrm0Exporter(AbstractBaseVrmExporter):
             material_dict["emissiveTexture"] = texture_info
             material_dict["emissiveFactor"] = [1.0, 1.0, 1.0]
         else:
-            pbr_metallic_roughness_dict = {
+            pbr_metallic_roughness_dict: dict[str, Json] = {
                 "baseColorFactor": [*mmd_material.diffuse_color, mmd_material.alpha]
             }
 

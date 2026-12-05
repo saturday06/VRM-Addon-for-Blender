@@ -656,7 +656,7 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
                 target_value: Json = list(material_color_bind.target_value)
             else:
                 rgb = material_color_bind.target_value_as_rgb
-                target_value = [rgb[0], rgb[1], rgb[2], 1.0]
+                target_value: Json = [rgb[0], rgb[1], rgb[2], 1.0]
             material_color_bind_dicts.append(
                 {
                     "material": material_index,
@@ -748,17 +748,17 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
                     sphere_offset: Json = list(collider.shape.sphere.offset)
                     sphere_radius = collider.shape.sphere.radius
                 elif not extended_collider.automatic_fallback_generation:
-                    sphere_offset = list(collider.shape.sphere.fallback_offset)
+                    sphere_offset: Json = list(collider.shape.sphere.fallback_offset)
                     sphere_radius = collider.shape.sphere.fallback_radius
                 elif (
                     extended_collider.shape_type
                     == extended_collider.SHAPE_TYPE_EXTENDED_SPHERE.identifier
                     and not extended_collider.shape.sphere.inside
                 ):
-                    sphere_offset = list(extended_collider.shape.sphere.offset)
+                    sphere_offset: Json = list(extended_collider.shape.sphere.offset)
                     sphere_radius = extended_collider.shape.sphere.radius
                 else:
-                    sphere_offset = [0, -10000, 0]
+                    sphere_offset: Json = [0, -10000, 0]
                     sphere_radius = 0.00001
                 sphere_dict: dict[str, Json] = {
                     "offset": sphere_offset,
@@ -771,27 +771,27 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
                     capsule_radius = collider.shape.capsule.radius
                     capsule_tail: Json = list(collider.shape.capsule.tail)
                 elif not extended_collider.automatic_fallback_generation:
-                    capsule_offset = list(collider.shape.capsule.fallback_offset)
+                    capsule_offset: Json = list(collider.shape.capsule.fallback_offset)
                     capsule_radius = collider.shape.capsule.fallback_radius
-                    capsule_tail = list(collider.shape.capsule.fallback_tail)
+                    capsule_tail: Json = list(collider.shape.capsule.fallback_tail)
                 elif (
                     extended_collider.shape_type
                     == extended_collider.SHAPE_TYPE_EXTENDED_CAPSULE.identifier
                     and not extended_collider.shape.capsule.inside
                 ):
-                    capsule_offset = list(extended_collider.shape.capsule.offset)
+                    capsule_offset: Json = list(extended_collider.shape.capsule.offset)
                     capsule_radius = extended_collider.shape.capsule.radius
-                    capsule_tail = list(extended_collider.shape.capsule.tail)
+                    capsule_tail: Json = list(extended_collider.shape.capsule.tail)
                 else:
-                    capsule_offset = [0, -10000, 0]
+                    capsule_offset: Json = [0, -10000, 0]
                     capsule_radius = 0.00001
-                    capsule_tail = [0, -10001, 0]
+                    capsule_tail: Json = [0, -10001, 0]
                 capsule_dict: dict[str, Json] = {
                     "offset": capsule_offset,
                     "radius": capsule_radius,
                     "tail": capsule_tail,
                 }
-                shape_dict = {"capsule": capsule_dict}
+                shape_dict: dict[str, Json] = {"capsule": capsule_dict}
             else:
                 continue
 
@@ -806,7 +806,7 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
                 extended_collider.shape_type
                 == extended_collider.SHAPE_TYPE_EXTENDED_SPHERE.identifier
             ):
-                extended_shape_dict: dict[str, Json] = {
+                extended_shape_dict: Json = {
                     "sphere": {
                         "offset": list(extended_collider.shape.sphere.offset),
                         "radius": extended_collider.shape.sphere.radius,
@@ -817,7 +817,7 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
                 extended_collider.shape_type
                 == extended_collider.SHAPE_TYPE_EXTENDED_CAPSULE.identifier
             ):
-                extended_shape_dict = {
+                extended_shape_dict: Json = {
                     "capsule": {
                         "offset": list(extended_collider.shape.capsule.offset),
                         "radius": extended_collider.shape.capsule.radius,
@@ -829,7 +829,7 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
                 extended_collider.shape_type
                 == extended_collider.SHAPE_TYPE_EXTENDED_PLANE.identifier
             ):
-                extended_shape_dict = {
+                extended_shape_dict: Json = {
                     "plane": {
                         "offset": list(extended_collider.shape.plane.offset),
                         "normal": list(extended_collider.shape.plane.normal),
@@ -1785,7 +1785,7 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
             material_dict["alphaMode"] = "BLEND"
 
         if texture_image := mmd_material.texture:
-            pbr_metallic_roughness_dict: dict[str, Json] = {
+            pbr_metallic_roughness_dict: Json = {
                 "baseColorFactor": [0, 0, 0, mmd_material.alpha],
             }
             image_index = cls.find_or_create_image(
@@ -1832,7 +1832,7 @@ class Vrm1Exporter(AbstractBaseVrmExporter):
             material_dict["emissiveTexture"] = texture_info
             material_dict["emissiveFactor"] = [1.0, 1.0, 1.0]
         else:
-            pbr_metallic_roughness_dict = {
+            pbr_metallic_roughness_dict: Json = {
                 "baseColorFactor": [*mmd_material.diffuse_color, mmd_material.alpha]
             }
 

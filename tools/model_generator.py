@@ -927,30 +927,32 @@ def main(argv: list[str]) -> int:
     # T-Pose: identity rotations + local translations for all joints
     tpose_samplers: list[dict[str, object]] = [
         # Sampler 0: identity rotation shared by all joints
-        {
-            "input": tpose_time_acc_index,
-            "output": tpose_rot_acc_index,
-            "interpolation": "STEP",
-        },
+        dict[str, object](
+            input=tpose_time_acc_index,
+            output=tpose_rot_acc_index,
+            interpolation="STEP",
+        ),
         *[
-            {
-                "input": tpose_time_acc_index,
-                "output": tpose_trans_acc_indices[ji],
-                "interpolation": "STEP",
-            }
+            dict[str, object](
+                input=tpose_time_acc_index,
+                output=tpose_trans_acc_indices[ji],
+                interpolation="STEP",
+            )
             for ji in range(n_joints)
         ],
     ]
     tpose_channels: list[dict[str, object]] = [
         *[
-            {"sampler": 0, "target": {"node": node_index, "path": "rotation"}}
+            dict[str, object](
+                sampler=0, target={"node": node_index, "path": "rotation"}
+            )
             for node_index in joint_node_indices
         ],
         *[
-            {
-                "sampler": ji + 1,
-                "target": {"node": node_index, "path": "translation"},
-            }
+            dict[str, object](
+                sampler=ji + 1,
+                target={"node": node_index, "path": "translation"},
+            )
             for ji, node_index in enumerate(joint_node_indices)
         ],
     ]
@@ -1011,32 +1013,34 @@ def main(argv: list[str]) -> int:
     # A-Pose: per-joint rotation samplers; reuse T-Pose translation accessors
     apose_samplers: list[dict[str, object]] = [
         *[
-            {
-                "input": tpose_time_acc_index,
-                "output": apose_rot_acc_indices[ji],
-                "interpolation": "STEP",
-            }
+            dict[str, object](
+                input=tpose_time_acc_index,
+                output=apose_rot_acc_indices[ji],
+                interpolation="STEP",
+            )
             for ji in range(n_joints)
         ],
         *[
-            {
-                "input": tpose_time_acc_index,
-                "output": tpose_trans_acc_indices[ji],
-                "interpolation": "STEP",
-            }
+            dict[str, object](
+                input=tpose_time_acc_index,
+                output=tpose_trans_acc_indices[ji],
+                interpolation="STEP",
+            )
             for ji in range(n_joints)
         ],
     ]
     apose_channels: list[dict[str, object]] = [
         *[
-            {"sampler": ji, "target": {"node": node_index, "path": "rotation"}}
+            dict[str, object](
+                sampler=ji, target={"node": node_index, "path": "rotation"}
+            )
             for ji, node_index in enumerate(joint_node_indices)
         ],
         *[
-            {
-                "sampler": n_joints + ji,
-                "target": {"node": node_index, "path": "translation"},
-            }
+            dict[str, object](
+                sampler=n_joints + ji,
+                target={"node": node_index, "path": "translation"},
+            )
             for ji, node_index in enumerate(joint_node_indices)
         ],
     ]

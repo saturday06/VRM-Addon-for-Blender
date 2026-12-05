@@ -26,3 +26,30 @@ def primitive_cube_add(
     rotation: Sequence[float] = (0.0, 0.0, 0.0),
     scale: Sequence[float] = (0.0, 0.0, 0.0),
 ) -> set[str]: ...
+def primitive_ico_sphere_add(
+    execution_context: str = "EXEC_DEFAULT",
+    /,
+    *,
+    subdivisions: int = 2,
+    radius: float = 1.0,
+    calc_uvs: bool = True,
+    enter_editmode: bool = False,
+    align: str = "WORLD",
+    location: Sequence[float] = (0.0, 0.0, 0.0),
+    rotation: Sequence[float] = (0.0, 0.0, 0.0),
+    scale: Sequence[float] = (0.0, 0.0, 0.0),
+) -> set[str]: ...
+def primitive_uv_sphere_add(
+    execution_context: str = "EXEC_DEFAULT",
+    /,
+    *,
+    segments: int = 32,
+    ring_count: int = 16,
+    radius: float = 1.0,
+    calc_uvs: bool = True,
+    enter_editmode: bool = False,
+    align: str = "WORLD",
+    location: Sequence[float] = (0.0, 0.0, 0.0),
+    rotation: Sequence[float] = (0.0, 0.0, 0.0),
+    scale: Sequence[float] = (0.0, 0.0, 0.0),
+) -> set[str]: ...

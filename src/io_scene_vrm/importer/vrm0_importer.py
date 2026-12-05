@@ -908,6 +908,8 @@ class Vrm0Importer(AbstractBaseVrmImporter):
                     continue
 
                 bone = human_bone_dict.get("bone")
+                if not isinstance(bone, str):
+                    continue
                 if bone not in HumanBoneSpecifications.all_names:
                     continue
 
