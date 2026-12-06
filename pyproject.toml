@@ -69,11 +69,16 @@ python-platform = "all"
 exclude = ["examples/"]
 
 [tool.ty.rules]
-unsound-yield = "error"
+all = "error"
+redundant-condition-strict = "ignore"
+possibly-missing-attribute = "ignore"
 unsupported-base = "ignore"
+missing-override-decorator = "ignore"
+truthiness-test-of-none-union = "ignore"
 
 [tool.ty.analysis]
 strict-equality-semantics = true
+strict-generic-narrowing = true
 
 [tool.ruff]
 target-version = "py39" # It overrides 'requires-python = ">=3.10"'

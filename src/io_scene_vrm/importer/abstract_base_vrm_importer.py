@@ -375,8 +375,7 @@ class AbstractBaseVrmImporter(ABC):
                 temp_blend_path = self._parse_result.filepath.with_suffix(image_suffix)
                 if not temp_blend_path.exists():
                     break
-            if temp_blend_path is not None:
-                bpy.ops.wm.save_as_mainfile(filepath=str(temp_blend_path))
+            bpy.ops.wm.save_as_mainfile(filepath=str(temp_blend_path))
 
         for image_index, image in self._images.items():
             image_original_file_path = Path(image.filepath_from_user())

@@ -62,12 +62,20 @@ def parse_glb(data: bytes) -> tuple[dict[str, Json], bytes]:
             message = f"Failed to read VRM glTF header: {header_dump}"
             raise ValueError(message)
 
-        header: tuple[bytes, int, int] = header_struct.unpack(header_bytes)
+        header: tuple[object, ...] = header_struct.unpack(header_bytes)
+        if len(header) != 3:
+            raise AssertionError
         magic, version, length = header
+        if (
+            not isinstance(magic, bytes)
+            or not isinstance(version, int)
+            or not isinstance(length, int)
+        ):
+            raise TypeError
+
         if magic != b"glTF":
             message = f"Invalid VRM glTF magic bytes: {header_dump}"
             raise ValueError(message)
-
         if version != 2:
             message = f"Unsupported VRM glTF Version: {version}"
             raise ValueError(message)
@@ -487,7 +495,7 @@ def _unpack_component(
     unpack_byte_length = unpack_count * component.byte_length
     if not (1 <= unpack_byte_length <= len(buffer_bytes)):
         return None
-    return struct.unpack(
+    return struct.unpack(  # ty: ignore[unsound-return]
         f"<{unpack_count}{component.unpack_symbol}",
         buffer_bytes[:unpack_byte_length],
     )

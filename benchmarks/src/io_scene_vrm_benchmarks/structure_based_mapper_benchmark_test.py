@@ -18,12 +18,11 @@ from io_scene_vrm.common.vrm1.human_bone import (
     HumanBoneSpecifications,
 )
 
-Tree = Mapping[
-    tuple[
-        Union[str, HumanBoneName, tuple[str, HumanBoneName]], tuple[float, float, float]
-    ],
-    "Tree",
+TreeKey = tuple[
+    Union[str, HumanBoneName, tuple[str, HumanBoneName]],
+    tuple[float, float, float],
 ]
+Tree = Mapping[TreeKey, "Tree"]
 
 
 def _create_armature(
@@ -86,7 +85,7 @@ def test_structure_based_mapper(benchmark: BenchmarkFixture) -> None:
 
     context = bpy.context
 
-    tree: Tree = {
+    tree: dict[TreeKey, Tree] = {
         ("root", (0, 0, 0)): {
             (HumanBoneName.HIPS, (0, 0, 1)): {
                 (HumanBoneName.SPINE, (0, 0, 2)): {

@@ -30,7 +30,7 @@ def make_basic_armature(
     leg_size: float = 0.26,
     custom_property_name: str = "",
 ) -> set[str]:
-    return bpy.ops.icyp.make_basic_armature(  # ty: ignore[missing-attribute]
+    return bpy.ops.icyp.make_basic_armature(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         skip_heavy_armature_setup=skip_heavy_armature_setup,
         wip_with_template_mesh=wip_with_template_mesh,

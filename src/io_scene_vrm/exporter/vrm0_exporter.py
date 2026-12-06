@@ -6,7 +6,7 @@ import math
 import re
 import statistics
 import struct
-from collections.abc import Mapping, MutableSequence, Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 from os import environ
 from sys import float_info
@@ -2922,9 +2922,7 @@ class Vrm0Exporter(AbstractBaseVrmExporter):
         if parent_node_index is not None and 0 <= parent_node_index < len(node_dicts):
             parent_node_dict = node_dicts[parent_node_index]
             parent_children = parent_node_dict.get("children")
-            if parent_children is None or not isinstance(
-                parent_children, MutableSequence
-            ):
+            if parent_children is None or not isinstance(parent_children, list):
                 parent_children = []
                 parent_node_dict["children"] = parent_children
             parent_children.append(node_index)

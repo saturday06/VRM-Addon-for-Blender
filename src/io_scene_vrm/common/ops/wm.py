@@ -12,7 +12,7 @@ import bpy
 def vrm_gltf2_addon_disabled_warning(
     execution_context: str = "EXEC_DEFAULT",
 ) -> set[str]:
-    return bpy.ops.wm.vrm_gltf2_addon_disabled_warning(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrm_gltf2_addon_disabled_warning(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
     )
 
@@ -25,7 +25,7 @@ def vrm_export_human_bones_assignment(
     *,
     armature_object_name: str = "",
 ) -> set[str]:
-    return bpy.ops.wm.vrm_export_human_bones_assignment(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrm_export_human_bones_assignment(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         armature_object_name=armature_object_name,
     )
@@ -41,7 +41,7 @@ def vrm_export_confirmation(
     armature_object_name: str = "",
     export_anyway: bool = False,
 ) -> set[str]:
-    return bpy.ops.wm.vrm_export_confirmation(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrm_export_confirmation(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         errors=errors if errors is not None else [],
         armature_object_name=armature_object_name,
@@ -60,7 +60,7 @@ def vrm_export_armature_selection(
         Sequence[Mapping[str, Union[str, int, float, bool]]]
     ] = None,
 ) -> set[str]:
-    return bpy.ops.wm.vrm_export_armature_selection(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrm_export_armature_selection(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         armature_object_name=armature_object_name,
         armature_object_name_candidates=armature_object_name_candidates
@@ -80,7 +80,7 @@ def vrma_export_prerequisite(
         Sequence[Mapping[str, Union[str, int, float, bool]]]
     ] = None,
 ) -> set[str]:
-    return bpy.ops.wm.vrma_export_prerequisite(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrma_export_prerequisite(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         armature_object_name=armature_object_name,
         armature_object_name_candidates=armature_object_name_candidates
@@ -99,7 +99,7 @@ def vrm_error_dialog(
     lines: Optional[Sequence[Mapping[str, Union[str, int, float, bool]]]] = None,
     active_line_index: int = 0,
 ) -> set[str]:
-    return bpy.ops.wm.vrm_error_dialog(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrm_error_dialog(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         title=title,
         lines=lines if lines is not None else [],
@@ -128,7 +128,7 @@ def vrm_license_warning(
     set_armature_bone_shape_to_default: bool = False,
     enable_mtoon_outline_preview: bool = False,
 ) -> set[str]:
-    return bpy.ops.wm.vrm_license_warning(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrm_license_warning(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         filepath=filepath,
         license_confirmations=license_confirmations
@@ -158,7 +158,7 @@ def vrma_import_prerequisite(
         Sequence[Mapping[str, Union[str, int, float, bool]]]
     ] = None,
 ) -> set[str]:
-    return bpy.ops.wm.vrma_import_prerequisite(  # ty: ignore[missing-attribute]
+    return bpy.ops.wm.vrma_import_prerequisite(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         armature_object_name=armature_object_name,
         armature_object_name_candidates=armature_object_name_candidates

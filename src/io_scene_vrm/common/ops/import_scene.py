@@ -23,7 +23,7 @@ def vrm(
     enable_mtoon_outline_preview: bool = True,
     filepath: str = "",
 ) -> set[str]:
-    return bpy.ops.import_scene.vrm(  # ty: ignore[missing-attribute]
+    return bpy.ops.import_scene.vrm(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         filter_glob=filter_glob,
         use_addon_preferences=use_addon_preferences,
@@ -49,7 +49,7 @@ def vrma(
     armature_object_name: str = "",
     filepath: str = "",
 ) -> set[str]:
-    return bpy.ops.import_scene.vrma(  # ty: ignore[missing-attribute]
+    return bpy.ops.import_scene.vrma(  # ty: ignore[missing-attribute, unsound-return]
         execution_context,
         filter_glob=filter_glob,
         armature_object_name=armature_object_name,

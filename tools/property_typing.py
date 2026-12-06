@@ -369,7 +369,7 @@ def generate_property_typing_code(output_folder_path: Path, *, more: bool) -> in
             ops_code += ") -> set[str]:\n"
             ops_code += (
                 f"    return bpy.ops.{bl_idname}("
-                + "  # ty: ignore[missing-attribute]\n"
+                + "  # ty: ignore[missing-attribute, unsound-return]\n"
                 + "        execution_context,\n"
             )
             for param in ops_params:

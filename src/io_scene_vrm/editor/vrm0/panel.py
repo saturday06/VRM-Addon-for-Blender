@@ -74,13 +74,14 @@ def draw_vrm0_humanoid_operators_layout(
         icon="ARMATURE_DATA",
     ).armature_object_name = armature.name
     save_load_row = bone_operator_column.split(factor=0.5, align=True)
-    save_load_row.operator(
-        ops.VRM_OT_save_human_bone_mappings.bl_idname,
+    layout_operator(
+        save_load_row,
+        ops.VRM_OT_save_human_bone_mappings,
         icon="EXPORT",
         text="Save",
     )
-    save_load_row.operator(
-        ops.VRM_OT_load_human_bone_mappings.bl_idname, icon="IMPORT", text="Load"
+    layout_operator(
+        save_load_row, ops.VRM_OT_load_human_bone_mappings, icon="IMPORT", text="Load"
     )
 
 

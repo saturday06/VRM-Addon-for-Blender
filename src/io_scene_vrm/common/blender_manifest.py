@@ -27,7 +27,7 @@ class BlenderManifest:
             match = re.fullmatch(pattern, line)
             if not match:
                 continue
-            return match[1]
+            return str(match[1])
 
         return None
 

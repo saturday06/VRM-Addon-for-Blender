@@ -90,99 +90,103 @@ class HumanBoneName(Enum):
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/humanoid.md#humanoid-bone-parent-child-relationship
 HumanBoneStructure = Mapping[HumanBoneName, "HumanBoneStructure"]
-HUMAN_BONE_STRUCTURE: Final[HumanBoneStructure] = {
-    HumanBoneName.HIPS: {
-        HumanBoneName.SPINE: {
-            HumanBoneName.CHEST: {
-                HumanBoneName.UPPER_CHEST: {
-                    HumanBoneName.NECK: {
-                        HumanBoneName.HEAD: {
-                            HumanBoneName.LEFT_EYE: {},
-                            HumanBoneName.RIGHT_EYE: {},
-                            HumanBoneName.JAW: {},
-                        }
-                    },
-                    HumanBoneName.LEFT_SHOULDER: {
-                        HumanBoneName.LEFT_UPPER_ARM: {
-                            HumanBoneName.LEFT_LOWER_ARM: {
-                                HumanBoneName.LEFT_HAND: {
-                                    HumanBoneName.LEFT_THUMB_METACARPAL: {
-                                        HumanBoneName.LEFT_THUMB_PROXIMAL: {
-                                            HumanBoneName.LEFT_THUMB_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.LEFT_INDEX_PROXIMAL: {
-                                        HumanBoneName.LEFT_INDEX_INTERMEDIATE: {
-                                            HumanBoneName.LEFT_INDEX_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.LEFT_MIDDLE_PROXIMAL: {
-                                        HumanBoneName.LEFT_MIDDLE_INTERMEDIATE: {
-                                            HumanBoneName.LEFT_MIDDLE_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.LEFT_RING_PROXIMAL: {
-                                        HumanBoneName.LEFT_RING_INTERMEDIATE: {
-                                            HumanBoneName.LEFT_RING_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.LEFT_LITTLE_PROXIMAL: {
-                                        HumanBoneName.LEFT_LITTLE_INTERMEDIATE: {
-                                            HumanBoneName.LEFT_LITTLE_DISTAL: {}
-                                        }
-                                    },
+HUMAN_BONE_STRUCTURE: Final[Mapping[HumanBoneName, HumanBoneStructure]] = dict[
+    HumanBoneName, HumanBoneStructure
+](
+    {
+        HumanBoneName.HIPS: {
+            HumanBoneName.SPINE: {
+                HumanBoneName.CHEST: {
+                    HumanBoneName.UPPER_CHEST: {
+                        HumanBoneName.NECK: {
+                            HumanBoneName.HEAD: {
+                                HumanBoneName.LEFT_EYE: {},
+                                HumanBoneName.RIGHT_EYE: {},
+                                HumanBoneName.JAW: {},
+                            }
+                        },
+                        HumanBoneName.LEFT_SHOULDER: {
+                            HumanBoneName.LEFT_UPPER_ARM: {
+                                HumanBoneName.LEFT_LOWER_ARM: {
+                                    HumanBoneName.LEFT_HAND: {
+                                        HumanBoneName.LEFT_THUMB_METACARPAL: {
+                                            HumanBoneName.LEFT_THUMB_PROXIMAL: {
+                                                HumanBoneName.LEFT_THUMB_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.LEFT_INDEX_PROXIMAL: {
+                                            HumanBoneName.LEFT_INDEX_INTERMEDIATE: {
+                                                HumanBoneName.LEFT_INDEX_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.LEFT_MIDDLE_PROXIMAL: {
+                                            HumanBoneName.LEFT_MIDDLE_INTERMEDIATE: {
+                                                HumanBoneName.LEFT_MIDDLE_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.LEFT_RING_PROXIMAL: {
+                                            HumanBoneName.LEFT_RING_INTERMEDIATE: {
+                                                HumanBoneName.LEFT_RING_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.LEFT_LITTLE_PROXIMAL: {
+                                            HumanBoneName.LEFT_LITTLE_INTERMEDIATE: {
+                                                HumanBoneName.LEFT_LITTLE_DISTAL: {}
+                                            }
+                                        },
+                                    }
                                 }
                             }
-                        }
-                    },
-                    HumanBoneName.RIGHT_SHOULDER: {
-                        HumanBoneName.RIGHT_UPPER_ARM: {
-                            HumanBoneName.RIGHT_LOWER_ARM: {
-                                HumanBoneName.RIGHT_HAND: {
-                                    HumanBoneName.RIGHT_THUMB_METACARPAL: {
-                                        HumanBoneName.RIGHT_THUMB_PROXIMAL: {
-                                            HumanBoneName.RIGHT_THUMB_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.RIGHT_INDEX_PROXIMAL: {
-                                        HumanBoneName.RIGHT_INDEX_INTERMEDIATE: {
-                                            HumanBoneName.RIGHT_INDEX_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.RIGHT_MIDDLE_PROXIMAL: {
-                                        HumanBoneName.RIGHT_MIDDLE_INTERMEDIATE: {
-                                            HumanBoneName.RIGHT_MIDDLE_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.RIGHT_RING_PROXIMAL: {
-                                        HumanBoneName.RIGHT_RING_INTERMEDIATE: {
-                                            HumanBoneName.RIGHT_RING_DISTAL: {}
-                                        }
-                                    },
-                                    HumanBoneName.RIGHT_LITTLE_PROXIMAL: {
-                                        HumanBoneName.RIGHT_LITTLE_INTERMEDIATE: {
-                                            HumanBoneName.RIGHT_LITTLE_DISTAL: {}
-                                        }
-                                    },
+                        },
+                        HumanBoneName.RIGHT_SHOULDER: {
+                            HumanBoneName.RIGHT_UPPER_ARM: {
+                                HumanBoneName.RIGHT_LOWER_ARM: {
+                                    HumanBoneName.RIGHT_HAND: {
+                                        HumanBoneName.RIGHT_THUMB_METACARPAL: {
+                                            HumanBoneName.RIGHT_THUMB_PROXIMAL: {
+                                                HumanBoneName.RIGHT_THUMB_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.RIGHT_INDEX_PROXIMAL: {
+                                            HumanBoneName.RIGHT_INDEX_INTERMEDIATE: {
+                                                HumanBoneName.RIGHT_INDEX_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.RIGHT_MIDDLE_PROXIMAL: {
+                                            HumanBoneName.RIGHT_MIDDLE_INTERMEDIATE: {
+                                                HumanBoneName.RIGHT_MIDDLE_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.RIGHT_RING_PROXIMAL: {
+                                            HumanBoneName.RIGHT_RING_INTERMEDIATE: {
+                                                HumanBoneName.RIGHT_RING_DISTAL: {}
+                                            }
+                                        },
+                                        HumanBoneName.RIGHT_LITTLE_PROXIMAL: {
+                                            HumanBoneName.RIGHT_LITTLE_INTERMEDIATE: {
+                                                HumanBoneName.RIGHT_LITTLE_DISTAL: {}
+                                            }
+                                        },
+                                    }
                                 }
                             }
-                        }
-                    },
+                        },
+                    }
                 }
-            }
-        },
-        HumanBoneName.LEFT_UPPER_LEG: {
-            HumanBoneName.LEFT_LOWER_LEG: {
-                HumanBoneName.LEFT_FOOT: {HumanBoneName.LEFT_TOES: {}}
-            }
-        },
-        HumanBoneName.RIGHT_UPPER_LEG: {
-            HumanBoneName.RIGHT_LOWER_LEG: {
-                HumanBoneName.RIGHT_FOOT: {HumanBoneName.RIGHT_TOES: {}}
-            }
-        },
+            },
+            HumanBoneName.LEFT_UPPER_LEG: {
+                HumanBoneName.LEFT_LOWER_LEG: {
+                    HumanBoneName.LEFT_FOOT: {HumanBoneName.LEFT_TOES: {}}
+                }
+            },
+            HumanBoneName.RIGHT_UPPER_LEG: {
+                HumanBoneName.RIGHT_LOWER_LEG: {
+                    HumanBoneName.RIGHT_FOOT: {HumanBoneName.RIGHT_TOES: {}}
+                }
+            },
+        }
     }
-}
+)
 
 
 @dataclass(frozen=True)

@@ -23,12 +23,11 @@ from io_scene_vrm.common.vrm1.human_bone import (
 )
 from tests.util import AddonTestCase
 
-Tree = Mapping[
-    tuple[
-        Union[str, HumanBoneName, tuple[str, HumanBoneName]], tuple[float, float, float]
-    ],
-    "Tree",
+TreeKey = tuple[
+    Union[str, HumanBoneName, tuple[str, HumanBoneName]],
+    tuple[float, float, float],
 ]
+Tree = Mapping[TreeKey, "Tree"]
 
 
 def _create_armature(
@@ -204,7 +203,7 @@ class TestStructureBasedMapper(AddonTestCase):
         raise AssertionError("Mappings differ:\n" + message)
 
     def test_spine(self) -> None:
-        tree: Tree = {
+        tree: dict[TreeKey, Tree] = {
             (HumanBoneName.SPINE, (0, 0, 2)): {
                 (HumanBoneName.HEAD, (0, 0, 4)): {},
                 (HumanBoneName.LEFT_UPPER_ARM, (1, 0, 3)): {
@@ -223,7 +222,7 @@ class TestStructureBasedMapper(AddonTestCase):
         self.assert_tree(tree, "basic", HumanBoneName.SPINE)
 
     def test_simple(self) -> None:
-        tree: Tree = {
+        tree: dict[TreeKey, Tree] = {
             (HumanBoneName.HIPS, (0, 0, 1)): {
                 (HumanBoneName.SPINE, (0, 0, 2)): {
                     (HumanBoneName.HEAD, (0, 0, 4)): {},
@@ -254,7 +253,7 @@ class TestStructureBasedMapper(AddonTestCase):
         self.assert_tree(tree, "basic", HumanBoneName.HIPS)
 
     def test_leg_branch(self) -> None:
-        tree: Tree = {
+        tree: dict[TreeKey, Tree] = {
             ("root", (0, 0, 0)): {
                 (HumanBoneName.HIPS, (0, 0, 1)): {
                     (HumanBoneName.SPINE, (0, 0, 2)): {

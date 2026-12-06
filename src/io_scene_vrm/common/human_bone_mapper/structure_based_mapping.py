@@ -136,7 +136,7 @@ class NormalizedBone:
 
     @classmethod
     def from_json(cls, data: Json) -> "NormalizedBone":
-        if not isinstance(data, Mapping):
+        if not isinstance(data, dict):
             message = "NormalizedBone must be an object"
             raise TypeError(message)
         name = data.get("name")
@@ -209,11 +209,11 @@ def _parent_from_json(
 ) -> Optional[tuple[NormalizedBone, HumanBoneSpecification]]:
     if data is None:
         return None
-    if not isinstance(data, Mapping):
+    if not isinstance(data, dict):
         message = "parent must be an object or null"
         raise TypeError(message)
     bone_data = data.get("bone")
-    if not isinstance(bone_data, Mapping):
+    if not isinstance(bone_data, dict):
         message = "parent.bone must be an object"
         raise TypeError(message)
     bone = NormalizedBone.from_json(bone_data)
@@ -231,7 +231,7 @@ def _parent_from_json(
 
 
 def _search_branch_from_json(data: Json) -> SearchBranch:
-    if not isinstance(data, Mapping):
+    if not isinstance(data, dict):
         message = "SearchBranch must be an object"
         raise TypeError(message)
     type_name = data.get("type_name")
