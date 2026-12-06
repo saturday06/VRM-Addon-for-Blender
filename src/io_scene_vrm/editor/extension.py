@@ -44,11 +44,11 @@ _logger = get_logger(__name__)
 
 
 class VrmAddonSceneExtensionPropertyGroup(PropertyGroup):
-    vrm0_material_gltf_property_names: CollectionProperty(  # type: ignore[valid-type]
+    vrm0_material_gltf_property_names: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup
     )
 
-    vrm0_material_mtoon0_property_names: CollectionProperty(  # type: ignore[valid-type]
+    vrm0_material_mtoon0_property_names: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup
     )
 
@@ -83,17 +83,17 @@ class VrmAddonSceneExtensionPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def vrm0_material_gltf_property_names(  # type: ignore[no-redef]
+        def vrm0_material_gltf_property_names(
             self,
         ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
         @property
-        def vrm0_material_mtoon0_property_names(  # type: ignore[no-redef]
+        def vrm0_material_mtoon0_property_names(
             self,
         ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
 
 class VrmAddonBoneExtensionPropertyGroup(PropertyGroup):
-    uuid: StringProperty()  # type: ignore[valid-type]
+    uuid: StringProperty()  # ty: ignore[invalid-type-form]
 
     (
         axis_translation_enum,
@@ -245,7 +245,7 @@ class VrmAddonBoneExtensionPropertyGroup(PropertyGroup):
             @ Matrix.Diagonal(scale).to_4x4()
         )
 
-    axis_translation: EnumProperty(  # type: ignore[valid-type]
+    axis_translation: EnumProperty(  # ty: ignore[invalid-type-form]
         items=axis_translation_enum.items(),
         name="Axis Translation on Export",
     )
@@ -253,12 +253,12 @@ class VrmAddonBoneExtensionPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        uuid: str  # type: ignore[no-redef]
-        axis_translation: str  # type: ignore[no-redef]
+        uuid: str
+        axis_translation: str
 
 
 class VrmAddonObjectExtensionPropertyGroup(PropertyGroup):
-    axis_translation: EnumProperty(  # type: ignore[valid-type]
+    axis_translation: EnumProperty(  # ty: ignore[invalid-type-form]
         items=VrmAddonBoneExtensionPropertyGroup.axis_translation_enum.items(),
         name="Axis Translation on Export",
     )
@@ -266,34 +266,34 @@ class VrmAddonObjectExtensionPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        axis_translation: str  # type: ignore[no-redef]
+        axis_translation: str
 
 
 class VrmAddonArmatureExtensionPropertyGroup(PropertyGroup):
     UNMANAGED_ADDON_VERSION = VrmAddonPreferences.UNMANAGED_ADDON_VERSION
 
-    addon_version: IntVectorProperty(  # type: ignore[valid-type]
+    addon_version: IntVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         default=UNMANAGED_ADDON_VERSION,
     )
 
-    vrm0: PointerProperty(  # type: ignore[valid-type]
+    vrm0: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm0PropertyGroup
     )
 
-    vrm1: PointerProperty(  # type: ignore[valid-type]
+    vrm1: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1PropertyGroup
     )
 
-    spring_bone1: PointerProperty(  # type: ignore[valid-type]
+    spring_bone1: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1SpringBonePropertyGroup
     )
 
-    node_constraint1: PointerProperty(  # type: ignore[valid-type]
+    node_constraint1: PointerProperty(  # ty: ignore[invalid-type-form]
         type=NodeConstraint1NodeConstraintPropertyGroup
     )
 
-    khr_character: PointerProperty(  # type: ignore[valid-type]
+    khr_character: PointerProperty(  # ty: ignore[invalid-type-form]
         type=KhrCharacterPropertyGroup
     )
 
@@ -347,7 +347,7 @@ class VrmAddonArmatureExtensionPropertyGroup(PropertyGroup):
             for child in vrm1_collider.children:
                 child.hide_set(vrm1_hidden)
 
-    spec_version: EnumProperty(  # type: ignore[valid-type]
+    spec_version: EnumProperty(  # ty: ignore[invalid-type-form]
         items=spec_version_items,
         name="Spec Version",
         update=_update_spec_version,
@@ -393,49 +393,41 @@ class VrmAddonArmatureExtensionPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        addon_version: Sequence[int]  # type: ignore[no-redef]
+        addon_version: Sequence[int]
 
         @property
-        def vrm0(self) -> Vrm0PropertyGroup:  # type: ignore[no-redef]
-            ...
+        def vrm0(self) -> Vrm0PropertyGroup: ...
         @property
-        def vrm1(self) -> Vrm1PropertyGroup:  # type: ignore[no-redef]
-            ...
+        def vrm1(self) -> Vrm1PropertyGroup: ...
         @property
-        def spring_bone1(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1SpringBonePropertyGroup: ...
+        def spring_bone1(self) -> SpringBone1SpringBonePropertyGroup: ...
         @property
-        def node_constraint1(  # type: ignore[no-redef]
-            self,
-        ) -> NodeConstraint1NodeConstraintPropertyGroup: ...
+        def node_constraint1(self) -> NodeConstraint1NodeConstraintPropertyGroup: ...
         @property
-        def khr_character(self) -> KhrCharacterPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def khr_character(self) -> KhrCharacterPropertyGroup: ...
 
-        spec_version: str  # type: ignore[no-redef]
+        spec_version: str
 
 
 class VrmAddonMaterialExtensionPropertyGroup(PropertyGroup):
-    mtoon1: PointerProperty(  # type: ignore[valid-type]
+    mtoon1: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Mtoon1MaterialPropertyGroup
     )
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def mtoon1(self) -> Mtoon1MaterialPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def mtoon1(self) -> Mtoon1MaterialPropertyGroup: ...
 
 
 class VrmAddonNodeTreeExtensionPropertyGroup(PropertyGroup):
     UNMANAGED_ADDON_VERSION = VrmAddonPreferences.UNMANAGED_ADDON_VERSION
 
-    addon_version: IntVectorProperty(  # type: ignore[valid-type]
+    addon_version: IntVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         default=UNMANAGED_ADDON_VERSION,
     )
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        addon_version: Sequence[int]  # type: ignore[no-redef]
+        addon_version: Sequence[int]

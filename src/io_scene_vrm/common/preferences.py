@@ -227,7 +227,7 @@ class VrmAddonPreferences(AddonPreferences):
 
     UNMANAGED_ADDON_VERSION: tuple[int, int, int] = (0, 0, 0)
 
-    addon_version: IntVectorProperty(  # type: ignore[valid-type]
+    addon_version: IntVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         default=UNMANAGED_ADDON_VERSION,
     )
@@ -238,65 +238,65 @@ class VrmAddonPreferences(AddonPreferences):
         else:
             remove_mtoon1_auto_setup_shader_node_group(context)
 
-    add_mtoon_shader_node_group: BoolProperty(  # type: ignore[valid-type]
+    add_mtoon_shader_node_group: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Add MToon shader node group",
         default=True,
         update=_update_add_mtoon_shader_node_group,
     )
 
-    extract_textures_into_folder: BoolProperty(  # type: ignore[valid-type]
+    extract_textures_into_folder: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Extract texture images into the folder",
         default=False,
     )
-    make_new_texture_folder: BoolProperty(  # type: ignore[valid-type]
+    make_new_texture_folder: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Don't overwrite existing texture image folder",
         default=True,
     )
-    set_shading_type_to_material_on_import: BoolProperty(  # type: ignore[valid-type]
+    set_shading_type_to_material_on_import: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set shading type to "Material"',
         default=True,
     )
-    set_view_transform_to_standard_on_import: BoolProperty(  # type: ignore[valid-type]
+    set_view_transform_to_standard_on_import: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set view transform to "Standard"',
         default=True,
     )
-    set_armature_display_to_wire: BoolProperty(  # type: ignore[valid-type]
+    set_armature_display_to_wire: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set an imported armature display to "Wire"',
         default=True,
     )
-    set_armature_display_to_show_in_front: BoolProperty(  # type: ignore[valid-type]
+    set_armature_display_to_show_in_front: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set an imported armature display to show "In-Front"',
         default=True,
     )
-    set_armature_bone_shape_to_default: BoolProperty(  # type: ignore[valid-type]
+    set_armature_bone_shape_to_default: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Set an imported bone shape to default",
         default=True,
     )
 
-    enable_mtoon_outline_preview: BoolProperty(  # type: ignore[valid-type]
+    enable_mtoon_outline_preview: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Enable MToon Outline Preview",
         default=True,
     )
 
-    export_invisibles: BoolProperty(  # type: ignore[valid-type]
+    export_invisibles: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export Invisible Objects",
     )
-    export_only_selections: BoolProperty(  # type: ignore[valid-type]
+    export_only_selections: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export Only Selections",
     )
-    enable_advanced_preferences: BoolProperty(  # type: ignore[valid-type]
+    enable_advanced_preferences: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Enable Advanced Options",
     )
-    export_all_influences: BoolProperty(  # type: ignore[valid-type]
+    export_all_influences: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export All Bone Influences",
     )
-    export_lights: BoolProperty(  # type: ignore[valid-type]
+    export_lights: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export Lights",
     )
-    export_gltf_animations: BoolProperty(  # type: ignore[valid-type]
+    export_gltf_animations: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export glTF Animations",
     )
-    export_try_sparse_sk: BoolProperty(  # type: ignore[valid-type]
+    export_try_sparse_sk: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Use Sparse Accessors",
     )
 
@@ -327,23 +327,23 @@ class VrmAddonPreferences(AddonPreferences):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        addon_version: Sequence[int]  # type: ignore[no-redef]
-        add_mtoon_shader_node_group: bool  # type: ignore[no-redef]
-        extract_textures_into_folder: bool  # type: ignore[no-redef]
-        make_new_texture_folder: bool  # type: ignore[no-redef]
-        set_shading_type_to_material_on_import: bool  # type: ignore[no-redef]
-        set_view_transform_to_standard_on_import: bool  # type: ignore[no-redef]
-        set_armature_display_to_wire: bool  # type: ignore[no-redef]
-        set_armature_display_to_show_in_front: bool  # type: ignore[no-redef]
-        set_armature_bone_shape_to_default: bool  # type: ignore[no-redef]
-        enable_mtoon_outline_preview: bool  # type: ignore[no-redef]
-        export_invisibles: bool  # type: ignore[no-redef]
-        export_only_selections: bool  # type: ignore[no-redef]
-        enable_advanced_preferences: bool  # type: ignore[no-redef]
-        export_all_influences: bool  # type: ignore[no-redef]
-        export_lights: bool  # type: ignore[no-redef]
-        export_gltf_animations: bool  # type: ignore[no-redef]
-        export_try_sparse_sk: bool  # type: ignore[no-redef]
+        addon_version: Sequence[int]
+        add_mtoon_shader_node_group: bool
+        extract_textures_into_folder: bool
+        make_new_texture_folder: bool
+        set_shading_type_to_material_on_import: bool
+        set_view_transform_to_standard_on_import: bool
+        set_armature_display_to_wire: bool
+        set_armature_display_to_show_in_front: bool
+        set_armature_bone_shape_to_default: bool
+        enable_mtoon_outline_preview: bool
+        export_invisibles: bool
+        export_only_selections: bool
+        enable_advanced_preferences: bool
+        export_all_influences: bool
+        export_lights: bool
+        export_gltf_animations: bool
+        export_try_sparse_sk: bool
 
 
 def get_preferences(context: Context) -> VrmAddonPreferences:

@@ -87,7 +87,7 @@ class Vrm1HumanBoneNodePropertyGroup(HumanoidStructureBonePropertyGroup):
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.humanoid.humanBones.humanBone.schema.json
 class Vrm1HumanBonePropertyGroup(PropertyGroup):
-    node: PointerProperty(  # type: ignore[valid-type]
+    node: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBoneNodePropertyGroup
     )
 
@@ -95,181 +95,180 @@ class Vrm1HumanBonePropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def node(self) -> Vrm1HumanBoneNodePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def node(self) -> Vrm1HumanBoneNodePropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.humanoid.humanBones.schema.json
 class Vrm1HumanBonesPropertyGroup(PropertyGroup):
-    hips: PointerProperty(  # type: ignore[valid-type]
+    hips: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    spine: PointerProperty(  # type: ignore[valid-type]
+    spine: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    chest: PointerProperty(  # type: ignore[valid-type]
+    chest: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    upper_chest: PointerProperty(  # type: ignore[valid-type]
+    upper_chest: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    neck: PointerProperty(  # type: ignore[valid-type]
+    neck: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    head: PointerProperty(  # type: ignore[valid-type]
+    head: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_eye: PointerProperty(  # type: ignore[valid-type]
+    left_eye: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_eye: PointerProperty(  # type: ignore[valid-type]
+    right_eye: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    jaw: PointerProperty(  # type: ignore[valid-type]
+    jaw: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_upper_leg: PointerProperty(  # type: ignore[valid-type]
+    left_upper_leg: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_lower_leg: PointerProperty(  # type: ignore[valid-type]
+    left_lower_leg: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_foot: PointerProperty(  # type: ignore[valid-type]
+    left_foot: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_toes: PointerProperty(  # type: ignore[valid-type]
+    left_toes: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_upper_leg: PointerProperty(  # type: ignore[valid-type]
+    right_upper_leg: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_lower_leg: PointerProperty(  # type: ignore[valid-type]
+    right_lower_leg: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_foot: PointerProperty(  # type: ignore[valid-type]
+    right_foot: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_toes: PointerProperty(  # type: ignore[valid-type]
+    right_toes: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_shoulder: PointerProperty(  # type: ignore[valid-type]
+    left_shoulder: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_upper_arm: PointerProperty(  # type: ignore[valid-type]
+    left_upper_arm: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_lower_arm: PointerProperty(  # type: ignore[valid-type]
+    left_lower_arm: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_hand: PointerProperty(  # type: ignore[valid-type]
+    left_hand: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_shoulder: PointerProperty(  # type: ignore[valid-type]
+    right_shoulder: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_upper_arm: PointerProperty(  # type: ignore[valid-type]
+    right_upper_arm: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_lower_arm: PointerProperty(  # type: ignore[valid-type]
+    right_lower_arm: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_hand: PointerProperty(  # type: ignore[valid-type]
+    right_hand: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_thumb_metacarpal: PointerProperty(  # type: ignore[valid-type]
+    left_thumb_metacarpal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_thumb_proximal: PointerProperty(  # type: ignore[valid-type]
+    left_thumb_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_thumb_distal: PointerProperty(  # type: ignore[valid-type]
+    left_thumb_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_index_proximal: PointerProperty(  # type: ignore[valid-type]
+    left_index_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_index_intermediate: PointerProperty(  # type: ignore[valid-type]
+    left_index_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_index_distal: PointerProperty(  # type: ignore[valid-type]
+    left_index_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_middle_proximal: PointerProperty(  # type: ignore[valid-type]
+    left_middle_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_middle_intermediate: PointerProperty(  # type: ignore[valid-type]
+    left_middle_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_middle_distal: PointerProperty(  # type: ignore[valid-type]
+    left_middle_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_ring_proximal: PointerProperty(  # type: ignore[valid-type]
+    left_ring_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_ring_intermediate: PointerProperty(  # type: ignore[valid-type]
+    left_ring_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_ring_distal: PointerProperty(  # type: ignore[valid-type]
+    left_ring_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_little_proximal: PointerProperty(  # type: ignore[valid-type]
+    left_little_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_little_intermediate: PointerProperty(  # type: ignore[valid-type]
+    left_little_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    left_little_distal: PointerProperty(  # type: ignore[valid-type]
+    left_little_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_thumb_metacarpal: PointerProperty(  # type: ignore[valid-type]
+    right_thumb_metacarpal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_thumb_proximal: PointerProperty(  # type: ignore[valid-type]
+    right_thumb_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_thumb_distal: PointerProperty(  # type: ignore[valid-type]
+    right_thumb_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_index_proximal: PointerProperty(  # type: ignore[valid-type]
+    right_index_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_index_intermediate: PointerProperty(  # type: ignore[valid-type]
+    right_index_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_index_distal: PointerProperty(  # type: ignore[valid-type]
+    right_index_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_middle_proximal: PointerProperty(  # type: ignore[valid-type]
+    right_middle_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_middle_intermediate: PointerProperty(  # type: ignore[valid-type]
+    right_middle_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_middle_distal: PointerProperty(  # type: ignore[valid-type]
+    right_middle_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_ring_proximal: PointerProperty(  # type: ignore[valid-type]
+    right_ring_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_ring_intermediate: PointerProperty(  # type: ignore[valid-type]
+    right_ring_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_ring_distal: PointerProperty(  # type: ignore[valid-type]
+    right_ring_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_little_proximal: PointerProperty(  # type: ignore[valid-type]
+    right_little_proximal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_little_intermediate: PointerProperty(  # type: ignore[valid-type]
+    right_little_intermediate: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
-    right_little_distal: PointerProperty(  # type: ignore[valid-type]
+    right_little_distal: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanBonePropertyGroup
     )
 
     # for UI
     pointer_to_last_bone_names_str: ClassVar[dict[int, str]] = {}
-    initial_automatic_bone_assignment: BoolProperty(  # type: ignore[valid-type]
+    initial_automatic_bone_assignment: BoolProperty(  # ty: ignore[invalid-type-form]
         default=True
     )
 
@@ -284,14 +283,14 @@ class Vrm1HumanBonesPropertyGroup(PropertyGroup):
             armature_data
         )
 
-    filter_by_human_bone_hierarchy: BoolProperty(  # type: ignore[valid-type]
+    filter_by_human_bone_hierarchy: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Filter by VRM Human Bone Hierarchy",
         description="Restrict selectable bones by VRM humanoid hierarchy",
         default=True,
         update=_update_filter_by_human_bone_hierarchy,
     )
 
-    allow_non_humanoid_rig: BoolProperty(  # type: ignore[valid-type]
+    allow_non_humanoid_rig: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Allow Non-Humanoid Rig",
     )
 
@@ -358,7 +357,7 @@ class Vrm1HumanBonesPropertyGroup(PropertyGroup):
 
     def error_messages(self) -> Sequence[str]:
         if self.allow_non_humanoid_rig:
-            return []
+            return list[str]()
         messages = [
             message for _, message in self.human_bone_duplication_error_messages()
         ]
@@ -506,218 +505,124 @@ class Vrm1HumanBonesPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def hips(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def hips(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def spine(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def spine(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def chest(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def chest(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def upper_chest(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def upper_chest(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def neck(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def neck(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def head(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def head(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_eye(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def left_eye(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_eye(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def right_eye(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def jaw(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def jaw(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_upper_leg(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_upper_leg(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_lower_leg(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_lower_leg(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_foot(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def left_foot(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_toes(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def left_toes(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_upper_leg(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_upper_leg(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_lower_leg(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_lower_leg(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_foot(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def right_foot(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_toes(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def right_toes(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_shoulder(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def left_shoulder(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_upper_arm(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_upper_arm(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_lower_arm(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_lower_arm(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_hand(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def left_hand(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_shoulder(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_shoulder(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_upper_arm(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_upper_arm(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_lower_arm(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_lower_arm(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_hand(self) -> Vrm1HumanBonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def right_hand(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_thumb_metacarpal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_thumb_metacarpal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_thumb_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_thumb_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_thumb_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_thumb_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_index_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_index_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_index_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_index_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_index_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_index_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_middle_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_middle_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_middle_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_middle_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_middle_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_middle_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_ring_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_ring_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_ring_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_ring_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_ring_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_ring_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_little_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_little_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_little_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_little_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def left_little_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def left_little_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_thumb_metacarpal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_thumb_metacarpal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_thumb_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_thumb_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_thumb_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_thumb_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_index_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_index_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_index_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_index_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_index_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_index_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_middle_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_middle_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_middle_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_middle_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_middle_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_middle_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_ring_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_ring_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_ring_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_ring_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_ring_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_ring_distal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_little_proximal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_little_proximal(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_little_intermediate(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_little_intermediate(self) -> Vrm1HumanBonePropertyGroup: ...
         @property
-        def right_little_distal(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1HumanBonePropertyGroup: ...
+        def right_little_distal(self) -> Vrm1HumanBonePropertyGroup: ...
 
-        initial_automatic_bone_assignment: bool  # type: ignore[no-redef]
-        filter_by_human_bone_hierarchy: bool  # type: ignore[no-redef]
-        allow_non_humanoid_rig: bool  # type: ignore[no-redef]
+        initial_automatic_bone_assignment: bool
+        filter_by_human_bone_hierarchy: bool
+        allow_non_humanoid_rig: bool
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.humanoid.schema.json
 class Vrm1HumanoidPropertyGroup(PropertyGroup):
-    human_bones: PointerProperty(type=Vrm1HumanBonesPropertyGroup)  # type: ignore[valid-type]
+    human_bones: PointerProperty(type=Vrm1HumanBonesPropertyGroup)  # ty: ignore[invalid-type-form]
 
     # for T-Pose
     def _update_pose_library(self, _context: Context) -> None:
@@ -762,40 +667,39 @@ class Vrm1HumanoidPropertyGroup(PropertyGroup):
         ),
     )
 
-    pose: EnumProperty(  # type: ignore[valid-type]
+    pose: EnumProperty(  # ty: ignore[invalid-type-form]
         items=pose_enum.items(),
         name="T-Pose",
         description="T-Pose",
         default=POSE_AUTO_POSE.identifier,
     )
 
-    pose_library: PointerProperty(  # type: ignore[valid-type]
+    pose_library: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Action,
         update=_update_pose_library,
     )
-    pose_marker_name: StringProperty()  # type: ignore[valid-type]
+    pose_marker_name: StringProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def human_bones(self) -> Vrm1HumanBonesPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def human_bones(self) -> Vrm1HumanBonesPropertyGroup: ...
 
-        pose: str  # type: ignore[no-redef]
-        pose_library: Optional[Action]  # type: ignore[no-redef]
-        pose_marker_name: str  # type: ignore[no-redef]
+        pose: str
+        pose_library: Optional[Action]
+        pose_marker_name: str
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.lookAt.rangeMap.schema.json
 class Vrm1LookAtRangeMapPropertyGroup(PropertyGroup):
-    input_max_value: FloatProperty(  # type: ignore[valid-type]
+    input_max_value: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Input Max Value",
         min=0.0001,  # https://github.com/pixiv/three-vrm/issues/1197#issuecomment-1498492002
         default=90.0,
         max=180.0,
     )
-    output_scale: FloatProperty(  # type: ignore[valid-type]
+    output_scale: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Output Scale",
         default=10.0,
     )
@@ -803,13 +707,13 @@ class Vrm1LookAtRangeMapPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        input_max_value: float  # type: ignore[no-redef]
-        output_scale: float  # type: ignore[no-redef]
+        input_max_value: float
+        output_scale: float
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.lookAt.schema.json
 class Vrm1LookAtPropertyGroup(PropertyGroup):
-    offset_from_head_bone: FloatVectorProperty(  # type: ignore[valid-type]
+    offset_from_head_bone: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Offset From Head Bone",
         size=3,
         subtype="TRANSLATION",
@@ -834,32 +738,32 @@ class Vrm1LookAtPropertyGroup(PropertyGroup):
         ),
     )
 
-    type: EnumProperty(  # type: ignore[valid-type]
+    type: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Type",
         items=type_enum.items(),
     )
 
-    range_map_horizontal_inner: PointerProperty(  # type: ignore[valid-type]
+    range_map_horizontal_inner: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1LookAtRangeMapPropertyGroup,
     )
-    range_map_horizontal_outer: PointerProperty(  # type: ignore[valid-type]
+    range_map_horizontal_outer: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1LookAtRangeMapPropertyGroup,
     )
-    range_map_vertical_down: PointerProperty(  # type: ignore[valid-type]
+    range_map_vertical_down: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1LookAtRangeMapPropertyGroup,
     )
-    range_map_vertical_up: PointerProperty(  # type: ignore[valid-type]
+    range_map_vertical_up: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1LookAtRangeMapPropertyGroup,
     )
 
-    enable_preview: BoolProperty(  # type: ignore[valid-type]
+    enable_preview: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Enable Preview",
     )
-    preview_target_bpy_object: PointerProperty(  # type: ignore[valid-type]
+    preview_target_bpy_object: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Object,
         name="Preview Target",
     )
-    previous_preview_matrix: FloatVectorProperty(  # type: ignore[valid-type]
+    previous_preview_matrix: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=16,
     )
 
@@ -1141,34 +1045,26 @@ class Vrm1LookAtPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        offset_from_head_bone: Sequence[float]  # type: ignore[no-redef]
-        type: str  # type: ignore[no-redef]
+        offset_from_head_bone: Sequence[float]
+        type: str
 
         @property
-        def range_map_horizontal_inner(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+        def range_map_horizontal_inner(self) -> Vrm1LookAtRangeMapPropertyGroup: ...
         @property
-        def range_map_horizontal_outer(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+        def range_map_horizontal_outer(self) -> Vrm1LookAtRangeMapPropertyGroup: ...
         @property
-        def range_map_vertical_down(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+        def range_map_vertical_down(self) -> Vrm1LookAtRangeMapPropertyGroup: ...
         @property
-        def range_map_vertical_up(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1LookAtRangeMapPropertyGroup: ...
+        def range_map_vertical_up(self) -> Vrm1LookAtRangeMapPropertyGroup: ...
 
-        enable_preview: bool  # type: ignore[no-redef]
-        preview_target_bpy_object: Optional[Object]  # type: ignore[no-redef]
-        previous_preview_matrix: Sequence[float]  # type: ignore[no-redef]
+        enable_preview: bool
+        preview_target_bpy_object: Optional[Object]
+        previous_preview_matrix: Sequence[float]
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.firstPerson.meshAnnotation.schema.json
 class Vrm1MeshAnnotationPropertyGroup(PropertyGroup):
-    node: PointerProperty(  # type: ignore[valid-type]
+    node: PointerProperty(  # ty: ignore[invalid-type-form]
         type=MeshObjectPropertyGroup
     )
     type_enum, __types = property_group_enum(
@@ -1177,7 +1073,7 @@ class Vrm1MeshAnnotationPropertyGroup(PropertyGroup):
         ("thirdPersonOnly", "Third-Person Only", "", "NONE", 2),
         ("firstPersonOnly", "First-Person Only", "", "NONE", 3),
     )
-    type: EnumProperty(  # type: ignore[valid-type]
+    type: EnumProperty(  # ty: ignore[invalid-type-form]
         items=type_enum.items(),
         name="First Person Type",
     )
@@ -1186,31 +1082,30 @@ class Vrm1MeshAnnotationPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def node(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def node(self) -> MeshObjectPropertyGroup: ...
 
-        type: str  # type: ignore[no-redef]
+        type: str
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.firstPerson.schema.json
 class Vrm1FirstPersonPropertyGroup(PropertyGroup):
-    mesh_annotations: CollectionProperty(  # type: ignore[valid-type]
+    mesh_annotations: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Mesh Annotations",
         type=Vrm1MeshAnnotationPropertyGroup,
     )
 
     # for UI
-    active_mesh_annotation_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_mesh_annotation_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def mesh_annotations(  # type: ignore[no-redef]
+        def mesh_annotations(
             self,
         ) -> CollectionPropertyProtocol[Vrm1MeshAnnotationPropertyGroup]: ...
 
-        active_mesh_annotation_index: int  # type: ignore[no-redef]
+        active_mesh_annotation_index: int
 
 
 def reset_expression_material_binds(context: Context) -> None:
@@ -1226,14 +1121,14 @@ class Vrm1MorphTargetBindPropertyGroup(PropertyGroup):
             return
         Vrm1ExpressionPropertyGroup.apply_previews(context, armature_data)
 
-    node: PointerProperty(  # type: ignore[valid-type]
+    node: PointerProperty(  # ty: ignore[invalid-type-form]
         type=MeshObjectPropertyGroup,
         update=_update_preview,
     )
-    index: StringProperty(  # type: ignore[valid-type]
+    index: StringProperty(  # ty: ignore[invalid-type-form]
         update=_update_preview,
     )
-    weight: FloatProperty(  # type: ignore[valid-type]
+    weight: FloatProperty(  # ty: ignore[invalid-type-form]
         min=0,
         default=1,
         max=1,
@@ -1244,16 +1139,15 @@ class Vrm1MorphTargetBindPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def node(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def node(self) -> MeshObjectPropertyGroup: ...
 
-        index: str  # type: ignore[no-redef]
-        weight: float  # type: ignore[no-redef]
+        index: str
+        weight: float
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.expressions.expression.materialColorBind.schema.json
 class Vrm1MaterialColorBindPropertyGroup(PropertyGroup):
-    material: PointerProperty(  # type: ignore[valid-type]
+    material: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Material",
         type=Material,
         update=lambda _, context: reset_expression_material_binds(context),
@@ -1277,12 +1171,12 @@ class Vrm1MaterialColorBindPropertyGroup(PropertyGroup):
         ("rimColor", "Rim Color", "", "NONE", 3),
         ("outlineColor", "Outline Color", "", "NONE", 4),
     )
-    type: EnumProperty(  # type: ignore[valid-type]
+    type: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Type",
         items=type_enum.items(),
         update=lambda _, context: reset_expression_material_binds(context),
     )
-    target_value: FloatVectorProperty(  # type: ignore[valid-type]
+    target_value: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Target Value",
         size=4,
         subtype="COLOR",
@@ -1307,7 +1201,7 @@ class Vrm1MaterialColorBindPropertyGroup(PropertyGroup):
             self.target_value[3],
         )
 
-    target_value_as_rgb: FloatVectorProperty(  # type: ignore[valid-type]
+    target_value_as_rgb: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Target Value",
         size=3,
         subtype="COLOR",
@@ -1318,53 +1212,53 @@ class Vrm1MaterialColorBindPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material: Optional[Material]  # type: ignore[no-redef]
-        type: str  # type: ignore[no-redef]
-        target_value: Sequence[float]  # type: ignore[no-redef]
-        target_value_as_rgb: Sequence[float]  # type: ignore[no-redef]
+        material: Optional[Material]
+        type: str
+        target_value: Sequence[float]
+        target_value_as_rgb: Sequence[float]
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.expressions.expression.textureTransformBind.schema.json
 class Vrm1TextureTransformBindPropertyGroup(PropertyGroup):
-    material: PointerProperty(  # type: ignore[valid-type]
+    material: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Material",
         type=Material,
         update=lambda _, context: reset_expression_material_binds(context),
     )
-    scale: FloatVectorProperty(  # type: ignore[valid-type]
+    scale: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=2,
         default=(1, 1),
     )
-    offset: FloatVectorProperty(  # type: ignore[valid-type]
+    offset: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=2,
         default=(0, 0),
     )
-    show_experimental_preview_feature: BoolProperty(  # type: ignore[valid-type]
+    show_experimental_preview_feature: BoolProperty(  # ty: ignore[invalid-type-form]
         name="[Experimental] Show Preview Feature"
     )
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material: Optional[Material]  # type: ignore[no-redef]
-        scale: Sequence[float]  # type: ignore[no-redef]
-        offset: Sequence[float]  # type: ignore[no-redef]
-        show_experimental_preview_feature: bool  # type: ignore[no-redef]
+        material: Optional[Material]
+        scale: Sequence[float]
+        offset: Sequence[float]
+        show_experimental_preview_feature: bool
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.expressions.expression.schema.json
 class Vrm1ExpressionPropertyGroup(PropertyGroup):
-    morph_target_binds: CollectionProperty(  # type: ignore[valid-type]
+    morph_target_binds: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1MorphTargetBindPropertyGroup
     )
-    material_color_binds: CollectionProperty(  # type: ignore[valid-type]
+    material_color_binds: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1MaterialColorBindPropertyGroup
     )
-    texture_transform_binds: CollectionProperty(  # type: ignore[valid-type]
+    texture_transform_binds: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1TextureTransformBindPropertyGroup
     )
 
-    materials_to_update: CollectionProperty(  # type: ignore[valid-type]
+    materials_to_update: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=MaterialPropertyGroup, options={"HIDDEN"}
     )
 
@@ -1721,35 +1615,35 @@ class Vrm1ExpressionPropertyGroup(PropertyGroup):
                     continue
                 key_block.value = value
 
-    is_binary: BoolProperty(  # type: ignore[valid-type]
+    is_binary: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Is Binary",
         update=_update_preview,
     )
-    override_blink: EnumProperty(  # type: ignore[valid-type]
+    override_blink: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Override Blink",
         items=expression_override_type_enum.items(),
         update=_update_preview,
     )
-    override_look_at: EnumProperty(  # type: ignore[valid-type]
+    override_look_at: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Override Look At",
         items=expression_override_type_enum.items(),
         update=_update_preview,
     )
-    override_mouth: EnumProperty(  # type: ignore[valid-type]
+    override_mouth: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Override Mouth",
         items=expression_override_type_enum.items(),
         update=_update_preview,
     )
 
     # for UI
-    show_expanded: BoolProperty()  # type: ignore[valid-type]
-    show_expanded_morph_target_binds: BoolProperty(  # type: ignore[valid-type]
+    show_expanded: BoolProperty()  # ty: ignore[invalid-type-form]
+    show_expanded_morph_target_binds: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Morph Target Binds"
     )
-    show_expanded_material_color_binds: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_material_color_binds: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Material Color Binds"
     )
-    show_expanded_texture_transform_binds: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_texture_transform_binds: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Texture Transform Binds"
     )
 
@@ -1777,7 +1671,7 @@ class Vrm1ExpressionPropertyGroup(PropertyGroup):
 
         self._update_preview(context)
 
-    preview: FloatProperty(  # type: ignore[valid-type]
+    preview: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Expression",
         min=0,
         max=1,
@@ -1809,42 +1703,42 @@ class Vrm1ExpressionPropertyGroup(PropertyGroup):
                     # node_tree.update()
                 materials_to_update.clear()
 
-    active_morph_target_bind_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_material_color_bind_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_texture_transform_bind_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_morph_target_bind_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_material_color_bind_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_texture_transform_bind_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def morph_target_binds(  # type: ignore[no-redef]
+        def morph_target_binds(
             self,
         ) -> CollectionPropertyProtocol[Vrm1MorphTargetBindPropertyGroup]: ...
         @property
-        def material_color_binds(  # type: ignore[no-redef]
+        def material_color_binds(
             self,
         ) -> CollectionPropertyProtocol[Vrm1MaterialColorBindPropertyGroup]: ...
         @property
-        def texture_transform_binds(  # type: ignore[no-redef]
+        def texture_transform_binds(
             self,
         ) -> CollectionPropertyProtocol[Vrm1TextureTransformBindPropertyGroup]: ...
         @property
-        def materials_to_update(  # type: ignore[no-redef]
+        def materials_to_update(
             self,
         ) -> CollectionPropertyProtocol[MaterialPropertyGroup]: ...
 
-        is_binary: bool  # type: ignore[no-redef]
-        override_blink: str  # type: ignore[no-redef]
-        override_look_at: str  # type: ignore[no-redef]
-        override_mouth: str  # type: ignore[no-redef]
-        show_expanded: bool  # type: ignore[no-redef]
-        show_expanded_morph_target_binds: bool  # type: ignore[no-redef]
-        show_expanded_material_color_binds: bool  # type: ignore[no-redef]
-        show_expanded_texture_transform_binds: bool  # type: ignore[no-redef]
-        preview: float  # type: ignore[no-redef]
-        active_morph_target_bind_index: int  # type: ignore[no-redef]
-        active_material_color_bind_index: int  # type: ignore[no-redef]
-        active_texture_transform_bind_index: int  # type: ignore[no-redef]
+        is_binary: bool
+        override_blink: str
+        override_look_at: str
+        override_mouth: str
+        show_expanded: bool
+        show_expanded_morph_target_binds: bool
+        show_expanded_material_color_binds: bool
+        show_expanded_texture_transform_binds: bool
+        preview: float
+        active_morph_target_bind_index: int
+        active_material_color_bind_index: int
+        active_texture_transform_bind_index: int
 
 
 class Vrm1CustomExpressionPropertyGroup(Vrm1ExpressionPropertyGroup):
@@ -1872,7 +1766,7 @@ class Vrm1CustomExpressionPropertyGroup(Vrm1ExpressionPropertyGroup):
         self["custom_name"] = custom_name
         self.name = custom_name
 
-    custom_name: StringProperty(  # type: ignore[valid-type]
+    custom_name: StringProperty(  # ty: ignore[invalid-type-form]
         name="Name",
         get=_get_custom_name,
         set=_set_custom_name,
@@ -1881,29 +1775,29 @@ class Vrm1CustomExpressionPropertyGroup(Vrm1ExpressionPropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        custom_name: str  # type: ignore[no-redef]
+        custom_name: str
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.expressions.schema.json
 class Vrm1ExpressionsPresetPropertyGroup(PropertyGroup):
-    happy: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    angry: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    sad: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    relaxed: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    surprised: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    neutral: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    aa: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    ih: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    ou: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    ee: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    oh: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    blink: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    blink_left: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    blink_right: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    look_up: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    look_down: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    look_left: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
-    look_right: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # type: ignore[valid-type]
+    happy: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    angry: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    sad: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    relaxed: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    surprised: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    neutral: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    aa: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    ih: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    ou: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    ee: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    oh: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    blink: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    blink_left: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    blink_right: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    look_up: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    look_down: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    look_left: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
+    look_right: PointerProperty(type=Vrm1ExpressionPropertyGroup)  # ty: ignore[invalid-type-form]
 
     def expression_preset_and_expressions(
         self,
@@ -2033,68 +1927,50 @@ class Vrm1ExpressionsPresetPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def happy(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def happy(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def angry(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def angry(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def sad(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def sad(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def relaxed(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def relaxed(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def surprised(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def surprised(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def neutral(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def neutral(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def aa(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def aa(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def ih(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def ih(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def ou(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def ou(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def ee(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def ee(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def oh(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def oh(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def blink(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def blink(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def blink_left(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def blink_left(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def blink_right(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def blink_right(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def look_up(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def look_up(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def look_down(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def look_down(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def look_left(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def look_left(self) -> Vrm1ExpressionPropertyGroup: ...
         @property
-        def look_right(self) -> Vrm1ExpressionPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def look_right(self) -> Vrm1ExpressionPropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.expressions.schema.json
 class Vrm1ExpressionsPropertyGroup(PropertyGroup):
-    preset: PointerProperty(  # type: ignore[valid-type]
+    preset: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1ExpressionsPresetPropertyGroup,
     )
 
-    custom: CollectionProperty(  # type: ignore[valid-type]
+    custom: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1CustomExpressionPropertyGroup,
     )
 
@@ -2108,12 +1984,12 @@ class Vrm1ExpressionsPropertyGroup(PropertyGroup):
 
     # An empty element is held for the number of expressions for UIList
     # display of expressions
-    expression_ui_list_elements: CollectionProperty(  # type: ignore[valid-type]
+    expression_ui_list_elements: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup
     )
-    active_expression_ui_list_element_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_expression_ui_list_element_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
-    initial_automatic_expression_assignment: BoolProperty(  # type: ignore[valid-type]
+    initial_automatic_expression_assignment: BoolProperty(  # ty: ignore[invalid-type-form]
         default=True
     )
 
@@ -2139,20 +2015,18 @@ class Vrm1ExpressionsPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def preset(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1ExpressionsPresetPropertyGroup: ...
+        def preset(self) -> Vrm1ExpressionsPresetPropertyGroup: ...
         @property
-        def custom(  # type: ignore[no-redef]
+        def custom(
             self,
         ) -> CollectionPropertyProtocol[Vrm1CustomExpressionPropertyGroup]: ...
         @property
-        def expression_ui_list_elements(  # type: ignore[no-redef]
+        def expression_ui_list_elements(
             self,
         ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
-        active_expression_ui_list_element_index: int  # type: ignore[no-redef]
-        initial_automatic_expression_assignment: bool  # type: ignore[no-redef]
+        active_expression_ui_list_element_index: int
+        initial_automatic_expression_assignment: bool
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.meta.schema.json
@@ -2192,144 +2066,134 @@ class Vrm1MetaPropertyGroup(PropertyGroup):
         ),
     )
 
-    vrm_name: StringProperty(  # type: ignore[valid-type]
+    vrm_name: StringProperty(  # ty: ignore[invalid-type-form]
         name="Name"
     )
-    version: StringProperty(  # type: ignore[valid-type]
+    version: StringProperty(  # ty: ignore[invalid-type-form]
         name="Version"
     )
-    authors: CollectionProperty(  # type: ignore[valid-type]
+    authors: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup
     )
-    copyright_information: StringProperty(  # type: ignore[valid-type]
+    copyright_information: StringProperty(  # ty: ignore[invalid-type-form]
         name="Copyright Information"
     )
-    contact_information: StringProperty(  # type: ignore[valid-type]
+    contact_information: StringProperty(  # ty: ignore[invalid-type-form]
         name="Contact Information"
     )
-    references: CollectionProperty(  # type: ignore[valid-type]
+    references: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup
     )
-    third_party_licenses: StringProperty(  # type: ignore[valid-type]
+    third_party_licenses: StringProperty(  # ty: ignore[invalid-type-form]
         name="Third Party Licenses"
     )
-    thumbnail_image: PointerProperty(  # type: ignore[valid-type]
+    thumbnail_image: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Thumbnail Image",
         type=Image,
     )
-    # license_url: StringProperty(  # type: ignore[valid-type]
+    # license_url: StringProperty(
     #     name="License URL"
     # )
-    avatar_permission: EnumProperty(  # type: ignore[valid-type]
+    avatar_permission: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Avatar Permission",
         items=avatar_permission_enum.items(),
     )
-    allow_excessively_violent_usage: BoolProperty(  # type: ignore[valid-type]
+    allow_excessively_violent_usage: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Allow Excessively Violent Usage"
     )
-    allow_excessively_sexual_usage: BoolProperty(  # type: ignore[valid-type]
+    allow_excessively_sexual_usage: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Allow Excessively Sexual Usage"
     )
-    commercial_usage: EnumProperty(  # type: ignore[valid-type]
+    commercial_usage: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Commercial Usage",
         items=commercial_usage_enum.items(),
     )
-    allow_political_or_religious_usage: BoolProperty(  # type: ignore[valid-type]
+    allow_political_or_religious_usage: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Allow Political or Religious Usage"
     )
-    allow_antisocial_or_hate_usage: BoolProperty(  # type: ignore[valid-type]
+    allow_antisocial_or_hate_usage: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Allow Antisocial or Hate Usage"
     )
-    credit_notation: EnumProperty(  # type: ignore[valid-type]
+    credit_notation: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Credit Notation",
         items=credit_notation_enum.items(),
     )
-    allow_redistribution: BoolProperty(  # type: ignore[valid-type]
+    allow_redistribution: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Allow Redistribution"
     )
-    modification: EnumProperty(  # type: ignore[valid-type]
+    modification: EnumProperty(  # ty: ignore[invalid-type-form]
         name="Modification",
         items=modification_enum.items(),
     )
-    other_license_url: StringProperty(  # type: ignore[valid-type]
+    other_license_url: StringProperty(  # ty: ignore[invalid-type-form]
         name="Other License URL"
     )
 
     # for UI
-    active_author_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_reference_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_author_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_reference_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        vrm_name: str  # type: ignore[no-redef]
-        version: str  # type: ignore[no-redef]
+        vrm_name: str
+        version: str
 
         @property
-        def authors(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+        def authors(self) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
-        copyright_information: str  # type: ignore[no-redef]
-        contact_information: str  # type: ignore[no-redef]
+        copyright_information: str
+        contact_information: str
 
         @property
-        def references(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
+        def references(self) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
-        third_party_licenses: str  # type: ignore[no-redef]
-        thumbnail_image: Optional[Image]  # type: ignore[no-redef]
-        avatar_permission: str  # type: ignore[no-redef]
-        allow_excessively_violent_usage: bool  # type: ignore[no-redef]
-        allow_excessively_sexual_usage: bool  # type: ignore[no-redef]
-        commercial_usage: str  # type: ignore[no-redef]
-        allow_political_or_religious_usage: bool  # type: ignore[no-redef]
-        allow_antisocial_or_hate_usage: bool  # type: ignore[no-redef]
-        credit_notation: str  # type: ignore[no-redef]
-        allow_redistribution: bool  # type: ignore[no-redef]
-        modification: str  # type: ignore[no-redef]
-        other_license_url: str  # type: ignore[no-redef]
-        active_author_index: int  # type: ignore[no-redef]
-        active_reference_index: int  # type: ignore[no-redef]
+        third_party_licenses: str
+        thumbnail_image: Optional[Image]
+        avatar_permission: str
+        allow_excessively_violent_usage: bool
+        allow_excessively_sexual_usage: bool
+        commercial_usage: str
+        allow_political_or_religious_usage: bool
+        allow_antisocial_or_hate_usage: bool
+        credit_notation: str
+        allow_redistribution: bool
+        modification: str
+        other_license_url: str
+        active_author_index: int
+        active_reference_index: int
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_vrm-1.0-beta/schema/VRMC_vrm.schema.json
 class Vrm1PropertyGroup(PropertyGroup):
-    meta: PointerProperty(  # type: ignore[valid-type]
+    meta: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1MetaPropertyGroup
     )
-    humanoid: PointerProperty(  # type: ignore[valid-type]
+    humanoid: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1HumanoidPropertyGroup
     )
-    first_person: PointerProperty(  # type: ignore[valid-type]
+    first_person: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1FirstPersonPropertyGroup
     )
-    look_at: PointerProperty(  # type: ignore[valid-type]
+    look_at: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1LookAtPropertyGroup
     )
-    expressions: PointerProperty(  # type: ignore[valid-type]
+    expressions: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm1ExpressionsPropertyGroup
     )
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def meta(self) -> Vrm1MetaPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def meta(self) -> Vrm1MetaPropertyGroup: ...
         @property
-        def humanoid(self) -> Vrm1HumanoidPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def humanoid(self) -> Vrm1HumanoidPropertyGroup: ...
         @property
-        def first_person(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm1FirstPersonPropertyGroup: ...
+        def first_person(self) -> Vrm1FirstPersonPropertyGroup: ...
         @property
-        def look_at(self) -> Vrm1LookAtPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def look_at(self) -> Vrm1LookAtPropertyGroup: ...
         @property
-        def expressions(self) -> Vrm1ExpressionsPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def expressions(self) -> Vrm1ExpressionsPropertyGroup: ...
 
 
 def clear_global_variables() -> None:

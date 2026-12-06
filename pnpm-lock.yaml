@@ -35,9 +35,6 @@ importers:
       isomorphic-git:
         specifier: 1.44.19
         version: 1.44.19
-      pyright:
-        specifier: 1.1.414
-        version: 1.1.414
       vite-plus:
         specifier: 'catalog:'
         version: 1.8.0(@types/node@26.6.11)(@vitest/ui@5.1.1)
@@ -1335,11 +1332,6 @@ packages:
   property-information@7.2.0:
     resolution: {integrity: sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==}
 
-  pyright@1.1.414:
-    resolution: {integrity: sha512-FPZZb51jepDX4eP7TEYDeNFtmE3WgwkkEcJpvH3/QmUSsj0EAy3LXu+xB4T/FWDejtsXlCfFr/rbWFjwuwuXww==}
-    engines: {node: '>=14.0.0'}
-    hasBin: true
-
   react-is@17.0.2:
     resolution: {integrity: sha512-w2GsyukL62IJnlaff/nRegPQR94C/XXamvMWmSHRJ4y7Ts/4ocGRmTHvOs8PSE6pB3dWOrD/nueuU5sduBsQ4w==}
 
@@ -2591,10 +2583,6 @@ snapshots:
       react-is: 17.0.2
 
   property-information@7.2.0: {}
-
-  pyright@1.1.414:
-    optionalDependencies:
-      fsevents: 2.3.3
 
   react-is@17.0.2: {}
 

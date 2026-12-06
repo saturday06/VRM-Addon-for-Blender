@@ -20,7 +20,7 @@ class VRM_OT_add_khr_xmp_json_ld_packet_dc_creator(Operator):
     bl_description = "Add Creator"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -42,7 +42,7 @@ class VRM_OT_add_khr_xmp_json_ld_packet_dc_creator(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_khr_xmp_json_ld_packet_dc_creator(Operator):
@@ -51,11 +51,11 @@ class VRM_OT_remove_khr_xmp_json_ld_packet_dc_creator(Operator):
     bl_description = "Remove Creator"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_creator_index: IntProperty(  # type: ignore[valid-type]
+    dc_creator_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -82,8 +82,8 @@ class VRM_OT_remove_khr_xmp_json_ld_packet_dc_creator(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_creator_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_creator_index: int
 
 
 class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_creator(Operator):
@@ -92,11 +92,11 @@ class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_creator(Operator):
     bl_description = "Move Up Creator"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_creator_index: IntProperty(  # type: ignore[valid-type]
+    dc_creator_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -121,8 +121,8 @@ class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_creator(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_creator_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_creator_index: int
 
 
 class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_creator(Operator):
@@ -131,11 +131,11 @@ class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_creator(Operator):
     bl_description = "Move Down Creator"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_creator_index: IntProperty(  # type: ignore[valid-type]
+    dc_creator_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -160,8 +160,8 @@ class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_creator(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_creator_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_creator_index: int
 
 
 class VRM_OT_add_khr_xmp_json_ld_packet_dc_license(Operator):
@@ -170,7 +170,7 @@ class VRM_OT_add_khr_xmp_json_ld_packet_dc_license(Operator):
     bl_description = "Add License"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -192,7 +192,7 @@ class VRM_OT_add_khr_xmp_json_ld_packet_dc_license(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_khr_xmp_json_ld_packet_dc_license(Operator):
@@ -201,11 +201,11 @@ class VRM_OT_remove_khr_xmp_json_ld_packet_dc_license(Operator):
     bl_description = "Remove License"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_license_index: IntProperty(  # type: ignore[valid-type]
+    dc_license_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -232,8 +232,8 @@ class VRM_OT_remove_khr_xmp_json_ld_packet_dc_license(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_license_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_license_index: int
 
 
 class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_license(Operator):
@@ -242,11 +242,11 @@ class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_license(Operator):
     bl_description = "Move Up License"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_license_index: IntProperty(  # type: ignore[valid-type]
+    dc_license_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -271,8 +271,8 @@ class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_license(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_license_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_license_index: int
 
 
 class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_license(Operator):
@@ -281,11 +281,11 @@ class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_license(Operator):
     bl_description = "Move Down License"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_license_index: IntProperty(  # type: ignore[valid-type]
+    dc_license_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -310,8 +310,8 @@ class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_license(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_license_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_license_index: int
 
 
 class VRM_OT_add_khr_xmp_json_ld_packet_dc_subject(Operator):
@@ -320,7 +320,7 @@ class VRM_OT_add_khr_xmp_json_ld_packet_dc_subject(Operator):
     bl_description = "Add Subject"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -342,7 +342,7 @@ class VRM_OT_add_khr_xmp_json_ld_packet_dc_subject(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_khr_xmp_json_ld_packet_dc_subject(Operator):
@@ -351,11 +351,11 @@ class VRM_OT_remove_khr_xmp_json_ld_packet_dc_subject(Operator):
     bl_description = "Remove Subject"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_subject_index: IntProperty(  # type: ignore[valid-type]
+    dc_subject_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -382,8 +382,8 @@ class VRM_OT_remove_khr_xmp_json_ld_packet_dc_subject(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_subject_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_subject_index: int
 
 
 class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_subject(Operator):
@@ -392,11 +392,11 @@ class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_subject(Operator):
     bl_description = "Move Up Subject"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_subject_index: IntProperty(  # type: ignore[valid-type]
+    dc_subject_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -421,8 +421,8 @@ class VRM_OT_move_up_khr_xmp_json_ld_packet_dc_subject(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_subject_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_subject_index: int
 
 
 class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_subject(Operator):
@@ -431,11 +431,11 @@ class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_subject(Operator):
     bl_description = "Move Down Subject"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    dc_subject_index: IntProperty(  # type: ignore[valid-type]
+    dc_subject_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -460,5 +460,5 @@ class VRM_OT_move_down_khr_xmp_json_ld_packet_dc_subject(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        dc_subject_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        dc_subject_index: int

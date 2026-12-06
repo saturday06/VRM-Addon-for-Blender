@@ -32,7 +32,7 @@ class VRM_OT_add_vrm0_first_person_mesh_annotation(Operator):
     bl_description = "Add VRM 0.x First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -53,7 +53,7 @@ class VRM_OT_add_vrm0_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_vrm0_first_person_mesh_annotation(Operator):
@@ -62,11 +62,11 @@ class VRM_OT_remove_vrm0_first_person_mesh_annotation(Operator):
     bl_description = "Remove VRM 0.x First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    mesh_annotation_index: IntProperty(  # type: ignore[valid-type]
+    mesh_annotation_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -91,8 +91,8 @@ class VRM_OT_remove_vrm0_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        mesh_annotation_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        mesh_annotation_index: int
 
 
 class VRM_OT_move_up_vrm0_first_person_mesh_annotation(Operator):
@@ -101,11 +101,11 @@ class VRM_OT_move_up_vrm0_first_person_mesh_annotation(Operator):
     bl_description = "Move Up VRM 0.x First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    mesh_annotation_index: IntProperty(  # type: ignore[valid-type]
+    mesh_annotation_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -132,8 +132,8 @@ class VRM_OT_move_up_vrm0_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        mesh_annotation_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        mesh_annotation_index: int
 
 
 class VRM_OT_move_down_vrm0_first_person_mesh_annotation(Operator):
@@ -142,11 +142,11 @@ class VRM_OT_move_down_vrm0_first_person_mesh_annotation(Operator):
     bl_description = "Move Down VRM 0.x First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    mesh_annotation_index: IntProperty(  # type: ignore[valid-type]
+    mesh_annotation_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -171,8 +171,8 @@ class VRM_OT_move_down_vrm0_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        mesh_annotation_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        mesh_annotation_index: int
 
 
 class VRM_OT_add_vrm0_material_value_bind(Operator):
@@ -181,11 +181,11 @@ class VRM_OT_add_vrm0_material_value_bind(Operator):
     bl_description = "Add VRM 0.x Blend Shape Material Value Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -212,8 +212,8 @@ class VRM_OT_add_vrm0_material_value_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
 
 
 class VRM_OT_remove_vrm0_material_value_bind(Operator):
@@ -222,15 +222,15 @@ class VRM_OT_remove_vrm0_material_value_bind(Operator):
     bl_description = "Remove VRM 0.x Blend Shape Material Value Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    material_value_index: IntProperty(  # type: ignore[valid-type]
+    material_value_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -261,9 +261,9 @@ class VRM_OT_remove_vrm0_material_value_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        material_value_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        material_value_index: int
 
 
 class VRM_OT_move_up_vrm0_material_value_bind(Operator):
@@ -272,15 +272,15 @@ class VRM_OT_move_up_vrm0_material_value_bind(Operator):
     bl_description = "Move Up VRM 0.x Blend Shape Material Value Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    material_value_index: IntProperty(  # type: ignore[valid-type]
+    material_value_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -310,9 +310,9 @@ class VRM_OT_move_up_vrm0_material_value_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        material_value_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        material_value_index: int
 
 
 class VRM_OT_move_down_vrm0_material_value_bind(Operator):
@@ -321,15 +321,15 @@ class VRM_OT_move_down_vrm0_material_value_bind(Operator):
     bl_description = "Move Down VRM 0.x Blend Shape Material Value Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    material_value_index: IntProperty(  # type: ignore[valid-type]
+    material_value_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -359,9 +359,9 @@ class VRM_OT_move_down_vrm0_material_value_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        material_value_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        material_value_index: int
 
 
 class VRM_OT_add_vrm0_material_value_bind_target_value(Operator):
@@ -370,15 +370,15 @@ class VRM_OT_add_vrm0_material_value_bind_target_value(Operator):
     bl_description = "Add VRM 0.x Blend Shape Material Value Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    material_value_index: IntProperty(  # type: ignore[valid-type]
+    material_value_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -406,9 +406,9 @@ class VRM_OT_add_vrm0_material_value_bind_target_value(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        material_value_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        material_value_index: int
 
 
 class VRM_OT_remove_vrm0_material_value_bind_target_value(Operator):
@@ -417,19 +417,19 @@ class VRM_OT_remove_vrm0_material_value_bind_target_value(Operator):
     bl_description = "Remove VRM 0.x Blend Shape Material Value Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    material_value_index: IntProperty(  # type: ignore[valid-type]
+    material_value_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    target_value_index: IntProperty(  # type: ignore[valid-type]
+    target_value_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -460,10 +460,10 @@ class VRM_OT_remove_vrm0_material_value_bind_target_value(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        material_value_index: int  # type: ignore[no-redef]
-        target_value_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        material_value_index: int
+        target_value_index: int
 
 
 class VRM_OT_add_vrm0_blend_shape_bind(Operator):
@@ -472,11 +472,11 @@ class VRM_OT_add_vrm0_blend_shape_bind(Operator):
     bl_description = "Add VRM 0.x Blend Shape Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -501,8 +501,8 @@ class VRM_OT_add_vrm0_blend_shape_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
 
 
 class VRM_OT_remove_vrm0_blend_shape_bind(Operator):
@@ -511,15 +511,15 @@ class VRM_OT_remove_vrm0_blend_shape_bind(Operator):
     bl_description = "Remove VRM 0.x Blend Shape Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -549,9 +549,9 @@ class VRM_OT_remove_vrm0_blend_shape_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        bind_index: int
 
 
 class VRM_OT_move_up_vrm0_blend_shape_bind(Operator):
@@ -560,15 +560,15 @@ class VRM_OT_move_up_vrm0_blend_shape_bind(Operator):
     bl_description = "Move Up VRM 0.x Blend Shape Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -596,9 +596,9 @@ class VRM_OT_move_up_vrm0_blend_shape_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        bind_index: int
 
 
 class VRM_OT_move_down_vrm0_blend_shape_bind(Operator):
@@ -607,15 +607,15 @@ class VRM_OT_move_down_vrm0_blend_shape_bind(Operator):
     bl_description = "Move Up VRM 0.x Blend Shape Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -643,9 +643,9 @@ class VRM_OT_move_down_vrm0_blend_shape_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
+        bind_index: int
 
 
 class VRM_OT_restore_vrm0_blend_shape_group_bind_object(Operator):
@@ -654,7 +654,7 @@ class VRM_OT_restore_vrm0_blend_shape_group_bind_object(Operator):
     bl_description = "Restore VRM 0.x Blend Shape Group Bind Object Assignments"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -674,7 +674,7 @@ class VRM_OT_restore_vrm0_blend_shape_group_bind_object(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_add_vrm0_secondary_animation_collider_group_collider(Operator):
@@ -683,15 +683,15 @@ class VRM_OT_add_vrm0_secondary_animation_collider_group_collider(Operator):
     bl_description = "Add VRM 0.x Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    bone_name: StringProperty(  # type: ignore[valid-type]
+    bone_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -735,9 +735,9 @@ class VRM_OT_add_vrm0_secondary_animation_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
-        bone_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
+        bone_name: str
 
 
 class VRM_OT_remove_vrm0_secondary_animation_collider_group_collider(Operator):
@@ -746,15 +746,15 @@ class VRM_OT_remove_vrm0_secondary_animation_collider_group_collider(Operator):
     bl_description = "Remove VRM 0.x Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -788,9 +788,9 @@ class VRM_OT_remove_vrm0_secondary_animation_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
+        collider_index: int
 
 
 class VRM_OT_move_up_vrm0_secondary_animation_collider_group_collider(Operator):
@@ -799,15 +799,15 @@ class VRM_OT_move_up_vrm0_secondary_animation_collider_group_collider(Operator):
     bl_description = "Move Up VRM 0.x Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -835,9 +835,9 @@ class VRM_OT_move_up_vrm0_secondary_animation_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
+        collider_index: int
 
 
 class VRM_OT_move_down_vrm0_secondary_animation_collider_group_collider(Operator):
@@ -846,15 +846,15 @@ class VRM_OT_move_down_vrm0_secondary_animation_collider_group_collider(Operator
     bl_description = "Move Down VRM 0.x Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -882,9 +882,9 @@ class VRM_OT_move_down_vrm0_secondary_animation_collider_group_collider(Operator
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
+        collider_index: int
 
 
 class VRM_OT_add_vrm0_secondary_animation_group_bone(Operator):
@@ -893,11 +893,11 @@ class VRM_OT_add_vrm0_secondary_animation_group_bone(Operator):
     bl_description = "Add VRM 0.x Secondary Animation Group Bone"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -922,8 +922,8 @@ class VRM_OT_add_vrm0_secondary_animation_group_bone(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
 
 
 class VRM_OT_remove_vrm0_secondary_animation_group_bone(Operator):
@@ -932,15 +932,15 @@ class VRM_OT_remove_vrm0_secondary_animation_group_bone(Operator):
     bl_description = "Remove VRM 0.x Secondary Animation Group Bone"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    bone_index: IntProperty(  # type: ignore[valid-type]
+    bone_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -969,9 +969,9 @@ class VRM_OT_remove_vrm0_secondary_animation_group_bone(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
-        bone_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
+        bone_index: int
 
 
 class VRM_OT_move_up_vrm0_secondary_animation_group_bone(Operator):
@@ -980,15 +980,15 @@ class VRM_OT_move_up_vrm0_secondary_animation_group_bone(Operator):
     bl_description = "Move Up VRM 0.x Secondary Animation Group Bone"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    bone_index: IntProperty(  # type: ignore[valid-type]
+    bone_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1016,9 +1016,9 @@ class VRM_OT_move_up_vrm0_secondary_animation_group_bone(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
-        bone_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
+        bone_index: int
 
 
 class VRM_OT_move_down_vrm0_secondary_animation_group_bone(Operator):
@@ -1027,15 +1027,15 @@ class VRM_OT_move_down_vrm0_secondary_animation_group_bone(Operator):
     bl_description = "Move Down VRM 0.x Secondary Animation Group Bone"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    bone_index: IntProperty(  # type: ignore[valid-type]
+    bone_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1063,9 +1063,9 @@ class VRM_OT_move_down_vrm0_secondary_animation_group_bone(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
-        bone_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
+        bone_index: int
 
 
 class VRM_OT_add_vrm0_secondary_animation_group_collider_group(Operator):
@@ -1074,11 +1074,11 @@ class VRM_OT_add_vrm0_secondary_animation_group_collider_group(Operator):
     bl_description = "Add VRM 0.x Secondary Animation Group Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1103,8 +1103,8 @@ class VRM_OT_add_vrm0_secondary_animation_group_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
 
 
 class VRM_OT_assign_vrm0_secondary_animation_group_collider_group(Operator):
@@ -1113,13 +1113,13 @@ class VRM_OT_assign_vrm0_secondary_animation_group_collider_group(Operator):
     bl_description = "Assign VRM 0.x Secondary Animation Group Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_group_reference_path: StringProperty(  # type: ignore[valid-type]
+    collider_group_reference_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_group_uuid: StringProperty(  # type: ignore[valid-type]
+    collider_group_uuid: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1155,9 +1155,9 @@ class VRM_OT_assign_vrm0_secondary_animation_group_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        collider_group_reference_path: str  # type: ignore[no-redef]
-        collider_group_uuid: str  # type: ignore[no-redef]
+        armature_data_name: str
+        collider_group_reference_path: str
+        collider_group_uuid: str
 
 
 class VRM_OT_unassign_vrm0_secondary_animation_group_collider_group(Operator):
@@ -1166,10 +1166,10 @@ class VRM_OT_unassign_vrm0_secondary_animation_group_collider_group(Operator):
     bl_description = "Unassign VRM 0.x Secondary Animation Group Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_group_reference_path: StringProperty(  # type: ignore[valid-type]
+    collider_group_reference_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1194,8 +1194,8 @@ class VRM_OT_unassign_vrm0_secondary_animation_group_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        collider_group_reference_path: str  # type: ignore[no-redef]
+        armature_data_name: str
+        collider_group_reference_path: str
 
 
 class VRM_OT_remove_vrm0_secondary_animation_group_collider_group(Operator):
@@ -1204,15 +1204,15 @@ class VRM_OT_remove_vrm0_secondary_animation_group_collider_group(Operator):
     bl_description = "Remove VRM 0.x Secondary Animation Group Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1242,9 +1242,9 @@ class VRM_OT_remove_vrm0_secondary_animation_group_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
+        collider_group_index: int
 
 
 class VRM_OT_move_up_vrm0_secondary_animation_group_collider_group(Operator):
@@ -1253,15 +1253,15 @@ class VRM_OT_move_up_vrm0_secondary_animation_group_collider_group(Operator):
     bl_description = "Move Up VRM 0.x Secondary Animation Group Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1289,9 +1289,9 @@ class VRM_OT_move_up_vrm0_secondary_animation_group_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
+        collider_group_index: int
 
 
 class VRM_OT_move_down_vrm0_secondary_animation_group_collider_group(Operator):
@@ -1300,15 +1300,15 @@ class VRM_OT_move_down_vrm0_secondary_animation_group_collider_group(Operator):
     bl_description = "Move Down VRM 0.x Secondary Animation Group Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1336,9 +1336,9 @@ class VRM_OT_move_down_vrm0_secondary_animation_group_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
+        collider_group_index: int
 
 
 class VRM_OT_add_vrm0_blend_shape_group(Operator):
@@ -1347,11 +1347,11 @@ class VRM_OT_add_vrm0_blend_shape_group(Operator):
     bl_description = "Add VRM 0.x Blend Shape Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    name: StringProperty(  # type: ignore[valid-type]
+    name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -1375,8 +1375,8 @@ class VRM_OT_add_vrm0_blend_shape_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        name: str
 
 
 class VRM_OT_remove_vrm0_blend_shape_group(Operator):
@@ -1385,11 +1385,11 @@ class VRM_OT_remove_vrm0_blend_shape_group(Operator):
     bl_description = "Remove VRM 0.x Blend Shape Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1416,8 +1416,8 @@ class VRM_OT_remove_vrm0_blend_shape_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
 
 
 class VRM_OT_move_up_vrm0_blend_shape_group(Operator):
@@ -1426,11 +1426,11 @@ class VRM_OT_move_up_vrm0_blend_shape_group(Operator):
     bl_description = "Move Up VRM 0.x Blend Shape Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1459,8 +1459,8 @@ class VRM_OT_move_up_vrm0_blend_shape_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
 
 
 class VRM_OT_move_down_vrm0_blend_shape_group(Operator):
@@ -1469,11 +1469,11 @@ class VRM_OT_move_down_vrm0_blend_shape_group(Operator):
     bl_description = "Move Down VRM 0.x Blend Shape Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1502,8 +1502,8 @@ class VRM_OT_move_down_vrm0_blend_shape_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
 
 
 class VRM_OT_add_vrm0_secondary_animation_group(Operator):
@@ -1512,12 +1512,12 @@ class VRM_OT_add_vrm0_secondary_animation_group(Operator):
     bl_description = "Add VRM 0.x Secondary Animation Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
     # Unnecessary property. Please do not use.
-    blend_shape_group_index: IntProperty(  # type: ignore[valid-type]
+    blend_shape_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1541,8 +1541,8 @@ class VRM_OT_add_vrm0_secondary_animation_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        blend_shape_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        blend_shape_group_index: int
 
 
 class VRM_OT_remove_vrm0_secondary_animation_group(Operator):
@@ -1551,11 +1551,11 @@ class VRM_OT_remove_vrm0_secondary_animation_group(Operator):
     bl_description = "Remove VRM 0.x Secondary Animation Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1582,8 +1582,8 @@ class VRM_OT_remove_vrm0_secondary_animation_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
 
 
 class VRM_OT_move_up_vrm0_secondary_animation_group(Operator):
@@ -1592,11 +1592,11 @@ class VRM_OT_move_up_vrm0_secondary_animation_group(Operator):
     bl_description = "Move Up VRM 0.x Secondary Animation Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1621,8 +1621,8 @@ class VRM_OT_move_up_vrm0_secondary_animation_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
 
 
 class VRM_OT_move_down_vrm0_secondary_animation_group(Operator):
@@ -1631,11 +1631,11 @@ class VRM_OT_move_down_vrm0_secondary_animation_group(Operator):
     bl_description = "Move Down VRM 0.x Secondary Animation Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bone_group_index: IntProperty(  # type: ignore[valid-type]
+    bone_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1660,8 +1660,8 @@ class VRM_OT_move_down_vrm0_secondary_animation_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        bone_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        bone_group_index: int
 
 
 class VRM_OT_add_vrm0_secondary_animation_collider_group(Operator):
@@ -1670,7 +1670,7 @@ class VRM_OT_add_vrm0_secondary_animation_collider_group(Operator):
     bl_description = "Add VRM 0.x Secondary Animation Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1694,7 +1694,7 @@ class VRM_OT_add_vrm0_secondary_animation_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_vrm0_secondary_animation_collider_group(Operator):
@@ -1703,11 +1703,11 @@ class VRM_OT_remove_vrm0_secondary_animation_collider_group(Operator):
     bl_description = "Remove VRM 0.x Secondary Animation Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1738,8 +1738,8 @@ class VRM_OT_remove_vrm0_secondary_animation_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
 
 
 class VRM_OT_move_up_vrm0_secondary_animation_collider_group(Operator):
@@ -1748,11 +1748,11 @@ class VRM_OT_move_up_vrm0_secondary_animation_collider_group(Operator):
     bl_description = "Move Up VRM 0.x Secondary Animation Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1779,8 +1779,8 @@ class VRM_OT_move_up_vrm0_secondary_animation_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
 
 
 class VRM_OT_move_down_vrm0_secondary_animation_collider_group(Operator):
@@ -1789,11 +1789,11 @@ class VRM_OT_move_down_vrm0_secondary_animation_collider_group(Operator):
     bl_description = "Move Down VRM 0.x Secondary Animation Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         min=0,
         options={"HIDDEN"},
     )
@@ -1820,8 +1820,8 @@ class VRM_OT_move_down_vrm0_secondary_animation_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
 
 
 class VRM_OT_assign_vrm0_humanoid_human_bones_automatically(Operator):
@@ -1830,7 +1830,7 @@ class VRM_OT_assign_vrm0_humanoid_human_bones_automatically(Operator):
     bl_description = "Assign VRM 0.x Humanoid Human Bones"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1843,7 +1843,7 @@ class VRM_OT_assign_vrm0_humanoid_human_bones_automatically(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 def assign_vrm0_humanoid_human_bones_automatically(
@@ -1983,11 +1983,11 @@ class VRM_OT_show_vrm0_bone_assignment_diagnostics(Operator):
     def execute(self, _context: Context) -> set[str]:
         return {"FINISHED"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
-    human_bone_name: StringProperty(  # type: ignore[valid-type]
+    human_bone_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -2141,5 +2141,5 @@ class VRM_OT_show_vrm0_bone_assignment_diagnostics(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        human_bone_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        human_bone_name: str

@@ -45,13 +45,7 @@ JsonView = Union[
 
 
 def iterator_or_none(v: object) -> Optional[Iterator[object]]:
-    try:
-        # "isinstance(v, Iterable)" doesn't work.
-        # https://github.com/python/cpython/blob/3.9/Doc/library/collections.abc.rst?plain=1#L126-L127
-        iterator = iter(v)  # type: ignore[call-overload]
-    except TypeError:
-        return None
-    return convert_any.iterator_to_object_iterator(iterator)
+    return convert_any.iter_to_object_iterator(v)
 
 
 def sequence_or_none(

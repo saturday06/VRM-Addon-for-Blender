@@ -92,7 +92,7 @@ New-Item -ItemType Junction -Path "$Env:APPDATA\Blender Foundation\Blender\$blen
 
 ## To run type checking of the code in Visual Studio Code, follow these steps
 
-1. Install the `Pyright` extension in Visual Studio Code.
+1. Install the `ty` extension in Visual Studio Code.
 2. Open the Python file you want to type check.
 
 ## To run the software tests of the code, follow these steps

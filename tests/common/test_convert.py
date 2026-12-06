@@ -22,6 +22,17 @@ class TestConvert(TestCase):
         if iterator is not None:
             self.assertEqual(list(iterator), ["a", "b", "c"])
 
+        class GetItemOnly:
+            def __getitem__(self, index: int) -> int:
+                if index >= 3:
+                    raise IndexError
+                return index
+
+        iterator = convert.iterator_or_none(GetItemOnly())
+        self.assertIsNotNone(iterator)
+        if iterator is not None:
+            self.assertEqual(list(iterator), [0, 1, 2])
+
     def test_sequence_or_none(self) -> None:
         self.assertIsNone(convert.sequence_or_none(None))
         self.assertIsNone(convert.sequence_or_none(1))

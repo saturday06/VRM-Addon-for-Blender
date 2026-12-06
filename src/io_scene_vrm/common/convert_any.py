@@ -13,7 +13,7 @@ from typing import (
 )
 
 
-def to_object(  # type: ignore[explicit-any]
+def to_object(
     any_object: Any,  # noqa: ANN401  # Any is allowed only in the module here.
 ) -> object:
     # Interpret Unknown as object
@@ -27,7 +27,17 @@ def to_object(  # type: ignore[explicit-any]
     return any_object
 
 
-def iterator_to_object_iterator(  # type: ignore[explicit-any]
+def iter_to_object_iterator(
+    any_iterable: Any,  # noqa: ANN401  # Any is allowed only in the module here.
+) -> Optional[Iterator[object]]:
+    try:
+        any_iterator = iter(any_iterable)
+    except TypeError:
+        return None
+    return iterator_to_object_iterator(any_iterator)
+
+
+def iterator_to_object_iterator(
     any_iterator: Any,  # noqa: ANN401  # Any is allowed only in the module here.
 ) -> Optional[Iterator[object]]:
     any_iterator_without_partial_type_narrowing = any_iterator
@@ -36,7 +46,7 @@ def iterator_to_object_iterator(  # type: ignore[explicit-any]
     return map(to_object, any_iterator_without_partial_type_narrowing)
 
 
-def mapping_to_object_mapping(  # type: ignore[explicit-any]
+def mapping_to_object_mapping(
     any_mapping: Any,  # noqa: ANN401  # Any is allowed only in the module here.
 ) -> Optional[Mapping[object, object]]:
     any_mapping_without_partial_type_narrowing = any_mapping

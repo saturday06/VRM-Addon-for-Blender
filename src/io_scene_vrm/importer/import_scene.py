@@ -42,16 +42,16 @@ _logger = get_logger(__name__)
 
 
 class LicenseConfirmation(PropertyGroup):
-    message: StringProperty()  # type: ignore[valid-type]
-    url: StringProperty()  # type: ignore[valid-type]
-    json_key: StringProperty()  # type: ignore[valid-type]
+    message: StringProperty()  # ty: ignore[invalid-type-form]
+    url: StringProperty()  # ty: ignore[invalid-type-form]
+    json_key: StringProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        message: str  # type: ignore[no-redef]
-        url: str  # type: ignore[no-redef]
-        json_key: str  # type: ignore[no-redef]
+        message: str
+        url: str
+        json_key: str
 
 
 def _import_vrm_update_addon_preferences(
@@ -68,52 +68,52 @@ class IMPORT_SCENE_OT_vrm(Operator, ImportHelper):
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
     filename_ext = ".vrm"
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         default="*.vrm",
         options={"HIDDEN"},
     )
 
-    use_addon_preferences: BoolProperty(  # type: ignore[valid-type]
+    use_addon_preferences: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Import using add-on preferences",
         description="Import using add-on preferences instead of operator arguments",
     )
 
-    extract_textures_into_folder: BoolProperty(  # type: ignore[valid-type]
+    extract_textures_into_folder: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Extract texture images into the folder",
         update=_import_vrm_update_addon_preferences,
         default=False,
     )
-    make_new_texture_folder: BoolProperty(  # type: ignore[valid-type]
+    make_new_texture_folder: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Don't overwrite existing texture image folder",
         update=_import_vrm_update_addon_preferences,
         default=True,
     )
-    set_shading_type_to_material_on_import: BoolProperty(  # type: ignore[valid-type]
+    set_shading_type_to_material_on_import: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set shading type to "Material"',
         update=_import_vrm_update_addon_preferences,
         default=True,
     )
-    set_view_transform_to_standard_on_import: BoolProperty(  # type: ignore[valid-type]
+    set_view_transform_to_standard_on_import: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set view transform to "Standard"',
         update=_import_vrm_update_addon_preferences,
         default=True,
     )
-    set_armature_display_to_wire: BoolProperty(  # type: ignore[valid-type]
+    set_armature_display_to_wire: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set an imported armature display to "Wire"',
         update=_import_vrm_update_addon_preferences,
         default=True,
     )
-    set_armature_display_to_show_in_front: BoolProperty(  # type: ignore[valid-type]
+    set_armature_display_to_show_in_front: BoolProperty(  # ty: ignore[invalid-type-form]
         name='Set an imported armature display to show "In-Front"',
         update=_import_vrm_update_addon_preferences,
         default=True,
     )
-    set_armature_bone_shape_to_default: BoolProperty(  # type: ignore[valid-type]
+    set_armature_bone_shape_to_default: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Set an imported bone shape to default",
         update=_import_vrm_update_addon_preferences,
         default=True,
     )
-    enable_mtoon_outline_preview: BoolProperty(  # type: ignore[valid-type]
+    enable_mtoon_outline_preview: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Enable MToon Outline Preview",
         default=True,
     )
@@ -190,16 +190,16 @@ class IMPORT_SCENE_OT_vrm(Operator, ImportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filter_glob: str  # type: ignore[no-redef]
-        use_addon_preferences: bool  # type: ignore[no-redef]
-        extract_textures_into_folder: bool  # type: ignore[no-redef]
-        make_new_texture_folder: bool  # type: ignore[no-redef]
-        set_shading_type_to_material_on_import: bool  # type: ignore[no-redef]
-        set_view_transform_to_standard_on_import: bool  # type: ignore[no-redef]
-        set_armature_display_to_wire: bool  # type: ignore[no-redef]
-        set_armature_display_to_show_in_front: bool  # type: ignore[no-redef]
-        set_armature_bone_shape_to_default: bool  # type: ignore[no-redef]
-        enable_mtoon_outline_preview: bool  # type: ignore[no-redef]
+        filter_glob: str
+        use_addon_preferences: bool
+        extract_textures_into_folder: bool
+        make_new_texture_folder: bool
+        set_shading_type_to_material_on_import: bool
+        set_view_transform_to_standard_on_import: bool
+        set_armature_display_to_wire: bool
+        set_armature_display_to_show_in_front: bool
+        set_armature_bone_shape_to_default: bool
+        enable_mtoon_outline_preview: bool
 
 
 class VRM_PT_import_file_browser_tool_props(Panel):
@@ -267,24 +267,24 @@ class WM_OT_vrm_license_confirmation(Operator):
     bl_idname = "wm.vrm_license_warning"
     bl_options: ClassVar = {"REGISTER"}
 
-    filepath: StringProperty(  # type: ignore[valid-type]
+    filepath: StringProperty(  # ty: ignore[invalid-type-form]
         subtype="FILE_PATH",
     )
 
-    license_confirmations: CollectionProperty(type=LicenseConfirmation)  # type: ignore[valid-type]
-    import_anyway: BoolProperty(  # type: ignore[valid-type]
+    license_confirmations: CollectionProperty(type=LicenseConfirmation)  # ty: ignore[invalid-type-form]
+    import_anyway: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Import Anyway",
     )
-    thumbnail_image_name: StringProperty()  # type: ignore[valid-type]
+    thumbnail_image_name: StringProperty()  # ty: ignore[invalid-type-form]
 
-    extract_textures_into_folder: BoolProperty()  # type: ignore[valid-type]
-    make_new_texture_folder: BoolProperty()  # type: ignore[valid-type]
-    set_shading_type_to_material_on_import: BoolProperty()  # type: ignore[valid-type]
-    set_view_transform_to_standard_on_import: BoolProperty()  # type: ignore[valid-type]
-    set_armature_display_to_wire: BoolProperty()  # type: ignore[valid-type]
-    set_armature_display_to_show_in_front: BoolProperty()  # type: ignore[valid-type]
-    set_armature_bone_shape_to_default: BoolProperty()  # type: ignore[valid-type]
-    enable_mtoon_outline_preview: BoolProperty()  # type: ignore[valid-type]
+    extract_textures_into_folder: BoolProperty()  # ty: ignore[invalid-type-form]
+    make_new_texture_folder: BoolProperty()  # ty: ignore[invalid-type-form]
+    set_shading_type_to_material_on_import: BoolProperty()  # ty: ignore[invalid-type-form]
+    set_view_transform_to_standard_on_import: BoolProperty()  # ty: ignore[invalid-type-form]
+    set_armature_display_to_wire: BoolProperty()  # ty: ignore[invalid-type-form]
+    set_armature_display_to_show_in_front: BoolProperty()  # ty: ignore[invalid-type-form]
+    set_armature_bone_shape_to_default: BoolProperty()  # ty: ignore[invalid-type-form]
+    enable_mtoon_outline_preview: BoolProperty()  # ty: ignore[invalid-type-form]
 
     def remove_thumbnail_image(self, context: Context) -> None:
         thumbnail_image = context.blend_data.images.get(self.thumbnail_image_name)
@@ -363,23 +363,23 @@ class WM_OT_vrm_license_confirmation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filepath: str  # type: ignore[no-redef]
+        filepath: str
 
         @property
-        def license_confirmations(  # type: ignore[no-redef]
+        def license_confirmations(
             self,
         ) -> CollectionPropertyProtocol[LicenseConfirmation]: ...
 
-        import_anyway: bool  # type: ignore[no-redef]
-        thumbnail_image_name: str  # type: ignore[no-redef]
-        extract_textures_into_folder: bool  # type: ignore[no-redef]
-        make_new_texture_folder: bool  # type: ignore[no-redef]
-        set_shading_type_to_material_on_import: bool  # type: ignore[no-redef]
-        set_view_transform_to_standard_on_import: bool  # type: ignore[no-redef]
-        set_armature_display_to_wire: bool  # type: ignore[no-redef]
-        set_armature_display_to_show_in_front: bool  # type: ignore[no-redef]
-        set_armature_bone_shape_to_default: bool  # type: ignore[no-redef]
-        enable_mtoon_outline_preview: bool  # type: ignore[no-redef]
+        import_anyway: bool
+        thumbnail_image_name: str
+        extract_textures_into_folder: bool
+        make_new_texture_folder: bool
+        set_shading_type_to_material_on_import: bool
+        set_view_transform_to_standard_on_import: bool
+        set_armature_display_to_wire: bool
+        set_armature_display_to_show_in_front: bool
+        set_armature_bone_shape_to_default: bool
+        enable_mtoon_outline_preview: bool
 
 
 def import_vrm(
@@ -429,12 +429,12 @@ class IMPORT_SCENE_OT_vrma(Operator, ImportHelper):
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
     filename_ext = ".vrma"
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         default="*.vrma",
         options={"HIDDEN"},
     )
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -495,8 +495,8 @@ class IMPORT_SCENE_OT_vrma(Operator, ImportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filter_glob: str  # type: ignore[no-redef]
-        armature_object_name: str  # type: ignore[no-redef]
+        filter_glob: str
+        armature_object_name: str
 
 
 class WM_OT_vrma_import_prerequisite(Operator):
@@ -504,10 +504,10 @@ class WM_OT_vrma_import_prerequisite(Operator):
     bl_idname = "wm.vrma_import_prerequisite"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    armature_object_name_candidates: CollectionProperty(  # type: ignore[valid-type]
+    armature_object_name_candidates: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup,
         options={"HIDDEN"},
     )
@@ -593,10 +593,10 @@ class WM_OT_vrma_import_prerequisite(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
         @property
-        def armature_object_name_candidates(  # type: ignore[no-redef]
+        def armature_object_name_candidates(
             self,
         ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
@@ -605,7 +605,7 @@ class VRM_OT_import_vrm_via_file_handler(Operator):
     bl_idname = "vrm.import_vrm_via_file_handler"
     bl_label = "Import VRM via FileHandler"
 
-    filepath: StringProperty(  # type: ignore[valid-type]
+    filepath: StringProperty(  # ty: ignore[invalid-type-form]
         subtype="FILE_PATH",
         options={"SKIP_SAVE"},
     )
@@ -623,14 +623,14 @@ class VRM_OT_import_vrm_via_file_handler(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filepath: str  # type: ignore[no-redef]
+        filepath: str
 
 
 class VRM_OT_import_vrma_via_file_handler(Operator):
     bl_idname = "vrm.import_vrma_via_file_handler"
     bl_label = "Import VRMA via FileHandler"
 
-    filepath: StringProperty(  # type: ignore[valid-type]
+    filepath: StringProperty(  # ty: ignore[invalid-type-form]
         subtype="FILE_PATH",
         options={"SKIP_SAVE"},
     )
@@ -648,4 +648,4 @@ class VRM_OT_import_vrma_via_file_handler(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filepath: str  # type: ignore[no-redef]
+        filepath: str

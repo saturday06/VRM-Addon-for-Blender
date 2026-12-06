@@ -7,7 +7,6 @@
     "docs:build": "vitepress build docs",
     "docs:dev": "vitepress dev docs",
     "docs:copy-docs-to-src": "vpx ./tools/copy_docs_to_src.ts",
-    "pyright": "uv run -- vpx ./tools/pyright.cts --warnings",
     "update-changelog": "vpx ./tools/update_changelog.ts",
     "vrm-validator": "vpx ./tools/vrm_validator.ts",
     "prepare": "vp config"
@@ -19,7 +18,6 @@
     "@types/node": "26.6.11",
     "gltf-validator": "2.0.0-dev.3.10",
     "isomorphic-git": "1.44.19",
-    "pyright": "1.1.414",
     "vite-plus": "catalog:",
     "vitepress": "2.0.0-alpha.21"
   },

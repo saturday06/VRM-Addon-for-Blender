@@ -176,12 +176,12 @@
       "extensions": [
         "EditorConfig.EditorConfig",
         "Vue.volar",
+        "astral-sh.ty",
         "cesium.gltf-vscode",
         "charliermarsh.ruff",
         "oxc.oxc-vscode",
         "ms-azuretools.vscode-containers",
-        "ms-python.python",
-        "ms-python.vscode-pylance"
+        "ms-python.python"
       ]
     }
   }

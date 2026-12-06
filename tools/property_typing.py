@@ -34,7 +34,7 @@ def _write_property_typing(
 
     _logger.info("  ==> prop=%s", property_name)
     ruff_line_len = 88
-    comment = "  # type: ignore[no-redef]"
+    comment = ""
     if property_name == "stiffiness" or property_name.endswith("_ussage_name"):
         comment += "  # noqa: SC200"
 
@@ -262,8 +262,7 @@ def _update_property_typing(
     if more:
         lines.insert(
             class_def_colon_index + 1,
-            "    if TYPE_CHECKING:\n"
-            + typing_code.replace("# type: ignore[no-redef]", ""),
+            "    if TYPE_CHECKING:\n" + typing_code,
         )
 
     output_path.write_bytes(str.join("\n", lines).encode().strip() + b"\n")
@@ -370,7 +369,7 @@ def generate_property_typing_code(output_folder_path: Path, *, more: bool) -> in
             ops_code += ") -> set[str]:\n"
             ops_code += (
                 f"    return bpy.ops.{bl_idname}("
-                + "  # type: ignore[attr-defined, no-any-return]\n"
+                + "  # ty: ignore[missing-attribute]\n"
                 + "        execution_context,\n"
             )
             for param in ops_params:
@@ -398,7 +397,7 @@ def main() -> int:
     argument_parser = ArgumentParser()
     argument_parser.add_argument("--more", action="store_true", dest="more")
     args = argument_parser.parse_args()
-    more: bool = args.more
+    more = bool(args.more)
 
     with tempfile.TemporaryDirectory() as temp_folder_path_str:
         output_folder_path = Path(temp_folder_path_str) / "output"

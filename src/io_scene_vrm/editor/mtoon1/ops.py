@@ -41,7 +41,7 @@ class VRM_OT_convert_material_to_mtoon1(Operator):
     bl_description = "Convert Material to MToon 1.0"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    material_name: StringProperty(  # type: ignore[valid-type]
+    material_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -55,7 +55,7 @@ class VRM_OT_convert_material_to_mtoon1(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material_name: str  # type: ignore[no-redef]
+        material_name: str
 
 
 class VRM_OT_convert_mtoon1_to_bsdf_principled(Operator):
@@ -64,7 +64,7 @@ class VRM_OT_convert_mtoon1_to_bsdf_principled(Operator):
     bl_description = "Convert MToon 1.0 to Principled BSDF"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    material_name: StringProperty(  # type: ignore[valid-type]
+    material_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -78,7 +78,7 @@ class VRM_OT_convert_mtoon1_to_bsdf_principled(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material_name: str  # type: ignore[no-redef]
+        material_name: str
 
 
 class VRM_OT_reset_mtoon1_material_shader_node_tree(Operator):
@@ -87,7 +87,7 @@ class VRM_OT_reset_mtoon1_material_shader_node_tree(Operator):
     bl_description = "Reset MToon 1.0 Material Shader Node Tree"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    material_name: StringProperty(  # type: ignore[valid-type]
+    material_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -103,7 +103,7 @@ class VRM_OT_reset_mtoon1_material_shader_node_tree(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material_name: str  # type: ignore[no-redef]
+        material_name: str
 
 
 class VRM_OT_import_mtoon1_texture_image_file(Operator, ImportHelper):
@@ -112,13 +112,13 @@ class VRM_OT_import_mtoon1_texture_image_file(Operator, ImportHelper):
     bl_description = "Import Texture Image File"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    filepath: StringProperty(  # type: ignore[valid-type]
+    filepath: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         subtype="FILE_PATH",
         default="",
     )
 
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         # https://docs.blender.org/api/2.83/Image.html#Image.file_format
         default=(
@@ -141,7 +141,7 @@ class VRM_OT_import_mtoon1_texture_image_file(Operator, ImportHelper):
         ),
     )
 
-    material_name: StringProperty(  # type: ignore[valid-type]
+    material_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -165,7 +165,7 @@ class VRM_OT_import_mtoon1_texture_image_file(Operator, ImportHelper):
         (Mtoon0ShadingGradeTexturePropertyGroup.__name__, "", "", "NONE", 10),
     )
 
-    target_texture: EnumProperty(  # type: ignore[valid-type]
+    target_texture: EnumProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         items=target_texture_items,
         name="Target Texture",
@@ -216,10 +216,10 @@ class VRM_OT_import_mtoon1_texture_image_file(Operator, ImportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filepath: str  # type: ignore[no-redef]
-        filter_glob: str  # type: ignore[no-redef]
-        material_name: str  # type: ignore[no-redef]
-        target_texture: str  # type: ignore[no-redef]
+        filepath: str
+        filter_glob: str
+        material_name: str
+        target_texture: str
 
 
 class VRM_OT_refresh_mtoon1_outline(Operator):
@@ -228,10 +228,10 @@ class VRM_OT_refresh_mtoon1_outline(Operator):
     bl_description = "Import Texture Image File"
     bl_options: ClassVar = {"UNDO"}
 
-    material_name: StringProperty(  # type: ignore[valid-type]
+    material_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
-    create_modifier: BoolProperty(  # type: ignore[valid-type]
+    create_modifier: BoolProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -247,8 +247,8 @@ class VRM_OT_refresh_mtoon1_outline(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material_name: str  # type: ignore[no-redef]
-        create_modifier: bool  # type: ignore[no-redef]
+        material_name: str
+        create_modifier: bool
 
 
 class VRM_OT_show_material_blender_4_2_warning(Operator):
@@ -257,7 +257,7 @@ class VRM_OT_show_material_blender_4_2_warning(Operator):
     bl_description = "Show Material Blender 4.2 Warning"
     bl_options: ClassVar = {"REGISTER"}
 
-    material_name_lines: StringProperty(  # type: ignore[valid-type]
+    material_name_lines: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -301,4 +301,4 @@ class VRM_OT_show_material_blender_4_2_warning(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material_name_lines: str  # type: ignore[no-redef]
+        material_name_lines: str

@@ -19,6 +19,10 @@ echo ### codespell ###
 call uv run codespell
 if %errorlevel% neq 0 goto :error
 
+echo ### ty ###
+call uv run ty check
+if %errorlevel% neq 0 goto :error
+
 echo ### Vite+ ###
 where vp > nul
 if %errorlevel% neq 0 (
@@ -29,10 +33,6 @@ call vp install
 
 echo ### Vite+ lint ###
 call vp lint --deny-warnings
-if %errorlevel% neq 0 goto :error
-
-echo ### pyright ###
-call vp run pyright
 if %errorlevel% neq 0 goto :error
 
 echo ### vrm validator ###

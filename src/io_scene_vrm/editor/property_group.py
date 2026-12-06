@@ -39,6 +39,26 @@ HumanBoneSpecification = TypeVar(
 _logger = get_logger(__name__)
 
 
+def _is_human_bone_specification_ancestor_of(
+    ancestor: Union[
+        vrm0_human_bone.HumanBoneSpecification,
+        vrm1_human_bone.HumanBoneSpecification,
+    ],
+    descendant: Union[
+        vrm0_human_bone.HumanBoneSpecification,
+        vrm1_human_bone.HumanBoneSpecification,
+    ],
+) -> bool:
+    # Equivalent to `ancestor.is_ancestor_of(descendant)`. ty can't resolve
+    # calls of methods taking the constrained TypeVar, so it's written here.
+    parent = descendant.parent
+    while parent:
+        if parent == ancestor:
+            return True
+        parent = parent.parent
+    return False
+
+
 # https://docs.blender.org/api/2.93/bpy.types.EnumPropertyItem.html#bpy.types.EnumPropertyItem
 @dataclass(frozen=True)
 class PropertyGroupEnumItem:
@@ -123,7 +143,7 @@ class StringPropertyGroup(PropertyGroup):
         self.name = value
         self["value"] = value
 
-    value: StringProperty(  # type: ignore[valid-type]
+    value: StringProperty(  # ty: ignore[invalid-type-form]
         name="String Value",
         get=_get_value,
         set=_set_value,
@@ -132,7 +152,7 @@ class StringPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        value: str  # type: ignore[no-redef]
+        value: str
 
 
 class FloatPropertyGroup(PropertyGroup):
@@ -146,7 +166,7 @@ class FloatPropertyGroup(PropertyGroup):
         self.name = str(value)
         self["value"] = value
 
-    value: FloatProperty(  # type: ignore[valid-type]
+    value: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Float Value",
         get=_get_value,
         set=_set_value,
@@ -155,7 +175,7 @@ class FloatPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        value: float  # type: ignore[no-redef]
+        value: float
 
 
 class MeshObjectPropertyGroup(PropertyGroup):
@@ -180,11 +200,11 @@ class MeshObjectPropertyGroup(PropertyGroup):
         if self.bpy_object != obj:
             self.bpy_object = obj
 
-    mesh_object_name: StringProperty(  # type: ignore[valid-type]
+    mesh_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         get=_get_mesh_object_name, set=_set_mesh_object_name
     )
 
-    saved_mesh_object_name_to_restore: StringProperty()  # type: ignore[valid-type]
+    saved_mesh_object_name_to_restore: StringProperty()  # ty: ignore[invalid-type-form]
 
     def _poll_bpy_object(self, obj: object) -> bool:
         return isinstance(obj, Object) and obj.type == "MESH"
@@ -193,7 +213,7 @@ class MeshObjectPropertyGroup(PropertyGroup):
         bpy_object = self.bpy_object
         self.saved_mesh_object_name_to_restore = bpy_object.name if bpy_object else ""
 
-    bpy_object: PointerProperty(  # type: ignore[valid-type]
+    bpy_object: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Object,
         poll=_poll_bpy_object,
         update=_update_bpy_object,
@@ -210,20 +230,20 @@ class MeshObjectPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        mesh_object_name: str  # type: ignore[no-redef]
-        saved_mesh_object_name_to_restore: str  # type: ignore[no-redef]
-        bpy_object: Optional[Object]  # type: ignore[no-redef]
+        mesh_object_name: str
+        saved_mesh_object_name_to_restore: str
+        bpy_object: Optional[Object]
 
 
 class MaterialPropertyGroup(PropertyGroup):
-    material: PointerProperty(  # type: ignore[valid-type]
+    material: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Material,
     )
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material: Optional[Material]  # type: ignore[no-redef]
+        material: Optional[Material]
 
 
 class BonePropertyGroupType(Enum):
@@ -408,7 +428,7 @@ class BonePropertyGroup(PropertyGroup):
                 armature_data
             )
 
-    bone_name: StringProperty(  # type: ignore[valid-type]
+    bone_name: StringProperty(  # ty: ignore[invalid-type-form]
         name="Bone",
         get=_get_bone_name,
         set=_set_bone_name,
@@ -417,13 +437,13 @@ class BonePropertyGroup(PropertyGroup):
     def filter_bone_names(self, bone_names: Iterable[str]) -> Sequence[str]:
         return list(bone_names)
 
-    bone_uuid: StringProperty()  # type: ignore[valid-type]
+    bone_uuid: StringProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        bone_name: str  # type: ignore[no-redef]
-        bone_uuid: str  # type: ignore[no-redef]
+        bone_name: str
+        bone_uuid: str
 
 
 class HumanoidStructureBonePropertyGroup(BonePropertyGroup):
@@ -487,7 +507,7 @@ class HumanoidStructureBonePropertyGroup(BonePropertyGroup):
         # If the target's ancestor has a Human Bone assignment, use that as the
         # search start bone
         searching_bones: Optional[list[Bone]] = None
-        ancestor: Optional[HumanBoneSpecification] = target.parent
+        ancestor = target.parent
         while ancestor:
             ancestor_bpy_bone_name = human_bone_name_to_bpy_bone_name.get(ancestor.name)
             if not ancestor_bpy_bone_name or not (
@@ -609,13 +629,17 @@ class HumanoidStructureBonePropertyGroup(BonePropertyGroup):
                 searching_bones.extend(searching_bone.children)
                 continue
 
-            if human_bone_specification.is_ancestor_of(target):
+            if _is_human_bone_specification_ancestor_of(
+                human_bone_specification, target
+            ):
                 # If an ancestor bone has an assignment
                 # This case shouldn't exist since we start from the nearest
                 # ancestor bone
                 continue
 
-            if target.is_ancestor_of(human_bone_specification):
+            if _is_human_bone_specification_ancestor_of(
+                target, human_bone_specification
+            ):
                 # If a descendant bone has an assignment:
                 # - Exclude that bone and its descendants
                 # - Exclude branches when traversing from that bone to the root bone

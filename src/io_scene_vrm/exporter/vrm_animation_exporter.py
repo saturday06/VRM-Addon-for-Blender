@@ -1016,19 +1016,19 @@ def _get_action_fcurves(action: Action) -> Sequence[FCurve]:
     # https://developer.blender.org/docs/release_notes/4.4/python_api/#deprecated
     layers = action.layers
     if not layers:
-        return []
+        return list[FCurve]()
     layer = layers[0]
 
     strips = layer.strips
     if not strips:
-        return []
+        return list[FCurve]()
     strip = strips[0]
     if not isinstance(strip, ActionKeyframeStrip):
-        return []
+        return list[FCurve]()
 
     slots = action.slots
     if not slots:
-        return []
+        return list[FCurve]()
     slot = slots[0]
 
     channelbag = strip.channelbag(slot)

@@ -92,7 +92,7 @@ New-Item -ItemType Junction -Path "$Env:APPDATA\Blender Foundation\Blender\$blen
 
 ## Visual Studio Codeでの型チェックの実行方法
 
-1. Visual Studio Code の `Pyright` 拡張機能をインストールする。
+1. Visual Studio Code の `ty` 拡張機能をインストールする。
 2. 型チェックをしたい py ファイルを開く。
 
 ## ソフトウェアテストの実行方法

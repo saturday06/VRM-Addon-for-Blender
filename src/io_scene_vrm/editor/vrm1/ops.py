@@ -79,7 +79,7 @@ class VRM_OT_add_vrm1_meta_author(Operator):
     bl_description = "Add VRM 1.0 Meta Author"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -99,7 +99,7 @@ class VRM_OT_add_vrm1_meta_author(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_vrm1_meta_author(Operator):
@@ -108,11 +108,11 @@ class VRM_OT_remove_vrm1_meta_author(Operator):
     bl_description = "Remove VRM 1.0 Meta Author"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    author_index: IntProperty(  # type: ignore[valid-type]
+    author_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -137,8 +137,8 @@ class VRM_OT_remove_vrm1_meta_author(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        author_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        author_index: int
 
 
 class VRM_OT_move_up_vrm1_meta_author(Operator):
@@ -147,11 +147,11 @@ class VRM_OT_move_up_vrm1_meta_author(Operator):
     bl_description = "Move Up VRM 1.0 Meta Author"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    author_index: IntProperty(  # type: ignore[valid-type]
+    author_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -174,8 +174,8 @@ class VRM_OT_move_up_vrm1_meta_author(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        author_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        author_index: int
 
 
 class VRM_OT_move_down_vrm1_meta_author(Operator):
@@ -184,11 +184,11 @@ class VRM_OT_move_down_vrm1_meta_author(Operator):
     bl_description = "Move Down VRM 1.0 Meta Author"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    author_index: IntProperty(  # type: ignore[valid-type]
+    author_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -211,8 +211,8 @@ class VRM_OT_move_down_vrm1_meta_author(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        author_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        author_index: int
 
 
 class VRM_OT_add_vrm1_meta_reference(Operator):
@@ -221,7 +221,7 @@ class VRM_OT_add_vrm1_meta_reference(Operator):
     bl_description = "Add VRM 1.0 Meta Reference"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -241,7 +241,7 @@ class VRM_OT_add_vrm1_meta_reference(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_vrm1_meta_reference(Operator):
@@ -250,11 +250,11 @@ class VRM_OT_remove_vrm1_meta_reference(Operator):
     bl_description = "Remove VRM 1.0 Meta Reference"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    reference_index: IntProperty(  # type: ignore[valid-type]
+    reference_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -279,8 +279,8 @@ class VRM_OT_remove_vrm1_meta_reference(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        reference_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        reference_index: int
 
 
 class VRM_OT_move_up_vrm1_meta_reference(Operator):
@@ -289,11 +289,11 @@ class VRM_OT_move_up_vrm1_meta_reference(Operator):
     bl_description = "Move Up VRM 1.0 Meta Reference"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    reference_index: IntProperty(  # type: ignore[valid-type]
+    reference_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -316,8 +316,8 @@ class VRM_OT_move_up_vrm1_meta_reference(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        reference_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        reference_index: int
 
 
 class VRM_OT_move_down_vrm1_meta_reference(Operator):
@@ -326,11 +326,11 @@ class VRM_OT_move_down_vrm1_meta_reference(Operator):
     bl_description = "Move Down VRM 1.0 Meta Reference"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    reference_index: IntProperty(  # type: ignore[valid-type]
+    reference_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -353,8 +353,8 @@ class VRM_OT_move_down_vrm1_meta_reference(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        reference_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        reference_index: int
 
 
 class VRM_OT_add_vrm1_expressions_custom_expression(Operator):
@@ -363,11 +363,11 @@ class VRM_OT_add_vrm1_expressions_custom_expression(Operator):
     bl_description = "Add VRM 1.0 Custom Expression"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    custom_expression_name: StringProperty(  # type: ignore[valid-type]
+    custom_expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -391,8 +391,8 @@ class VRM_OT_add_vrm1_expressions_custom_expression(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        custom_expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        custom_expression_name: str
 
 
 class VRM_OT_remove_vrm1_expressions_custom_expression(Operator):
@@ -401,11 +401,11 @@ class VRM_OT_remove_vrm1_expressions_custom_expression(Operator):
     bl_description = "Remove VRM 1.0 Custom Expression"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    custom_expression_name: StringProperty(  # type: ignore[valid-type]
+    custom_expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -434,8 +434,8 @@ class VRM_OT_remove_vrm1_expressions_custom_expression(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        custom_expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        custom_expression_name: str
 
 
 class VRM_OT_move_up_vrm1_expressions_custom_expression(Operator):
@@ -444,11 +444,11 @@ class VRM_OT_move_up_vrm1_expressions_custom_expression(Operator):
     bl_description = "Move Up VRM 1.0 Custom Expression"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    custom_expression_name: StringProperty(  # type: ignore[valid-type]
+    custom_expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -480,8 +480,8 @@ class VRM_OT_move_up_vrm1_expressions_custom_expression(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        custom_expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        custom_expression_name: str
 
 
 class VRM_OT_move_down_vrm1_expressions_custom_expression(Operator):
@@ -490,11 +490,11 @@ class VRM_OT_move_down_vrm1_expressions_custom_expression(Operator):
     bl_description = "Move Down VRM 1.0 Custom Expression"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    custom_expression_name: StringProperty(  # type: ignore[valid-type]
+    custom_expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -526,8 +526,8 @@ class VRM_OT_move_down_vrm1_expressions_custom_expression(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        custom_expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        custom_expression_name: str
 
 
 class VRM_OT_add_vrm1_first_person_mesh_annotation(Operator):
@@ -536,7 +536,7 @@ class VRM_OT_add_vrm1_first_person_mesh_annotation(Operator):
     bl_description = "Add VRM 1.0 First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -557,7 +557,7 @@ class VRM_OT_add_vrm1_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_vrm1_first_person_mesh_annotation(Operator):
@@ -566,11 +566,11 @@ class VRM_OT_remove_vrm1_first_person_mesh_annotation(Operator):
     bl_description = "Remove VRM 1.0 First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    mesh_annotation_index: IntProperty(  # type: ignore[valid-type]
+    mesh_annotation_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -595,8 +595,8 @@ class VRM_OT_remove_vrm1_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        mesh_annotation_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        mesh_annotation_index: int
 
 
 class VRM_OT_move_up_vrm1_first_person_mesh_annotation(Operator):
@@ -605,11 +605,11 @@ class VRM_OT_move_up_vrm1_first_person_mesh_annotation(Operator):
     bl_description = "Move Up VRM 1.0 First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    mesh_annotation_index: IntProperty(  # type: ignore[valid-type]
+    mesh_annotation_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -634,8 +634,8 @@ class VRM_OT_move_up_vrm1_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        mesh_annotation_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        mesh_annotation_index: int
 
 
 class VRM_OT_move_down_vrm1_first_person_mesh_annotation(Operator):
@@ -644,11 +644,11 @@ class VRM_OT_move_down_vrm1_first_person_mesh_annotation(Operator):
     bl_description = "Move Down VRM 1.0 First Person Mesh Annotation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    mesh_annotation_index: IntProperty(  # type: ignore[valid-type]
+    mesh_annotation_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -673,8 +673,8 @@ class VRM_OT_move_down_vrm1_first_person_mesh_annotation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        mesh_annotation_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        mesh_annotation_index: int
 
 
 class VRM_OT_add_vrm1_expression_morph_target_bind(Operator):
@@ -683,11 +683,11 @@ class VRM_OT_add_vrm1_expression_morph_target_bind(Operator):
     bl_description = "Add VRM 1.0 Expression Morph Target Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -711,8 +711,8 @@ class VRM_OT_add_vrm1_expression_morph_target_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
 
 
 class VRM_OT_remove_vrm1_expression_morph_target_bind(Operator):
@@ -721,14 +721,14 @@ class VRM_OT_remove_vrm1_expression_morph_target_bind(Operator):
     bl_description = "Remove VRM 1.0 Expression Morph Target Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -756,9 +756,9 @@ class VRM_OT_remove_vrm1_expression_morph_target_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_move_up_vrm1_expression_morph_target_bind(Operator):
@@ -767,14 +767,14 @@ class VRM_OT_move_up_vrm1_expression_morph_target_bind(Operator):
     bl_description = "Move Up VRM 1.0 Expression Morph Target Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -800,9 +800,9 @@ class VRM_OT_move_up_vrm1_expression_morph_target_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_move_down_vrm1_expression_morph_target_bind(Operator):
@@ -811,14 +811,14 @@ class VRM_OT_move_down_vrm1_expression_morph_target_bind(Operator):
     bl_description = "Move Down VRM 1.0 Expression Morph Target Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -844,9 +844,9 @@ class VRM_OT_move_down_vrm1_expression_morph_target_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_restore_vrm1_expression_morph_target_bind_object(Operator):
@@ -855,7 +855,7 @@ class VRM_OT_restore_vrm1_expression_morph_target_bind_object(Operator):
     bl_description = "Restore VRM 1.0 Expression Morph Target Bind Object Assignments"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -873,7 +873,7 @@ class VRM_OT_restore_vrm1_expression_morph_target_bind_object(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 def _add_shape_keys_to_vrm1_expressions(
@@ -1127,7 +1127,7 @@ class VRM_OT_assign_vrm1_expressions_from_vrm0(Operator):
     bl_description = "Assign VRM 1.0 Expressions from VRM 0.x Blend Shapes"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1137,7 +1137,7 @@ class VRM_OT_assign_vrm1_expressions_from_vrm0(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_assign_vrm1_expressions_automatically(Operator):
@@ -1146,7 +1146,7 @@ class VRM_OT_assign_vrm1_expressions_automatically(Operator):
     bl_description = "Assign VRM 1.0 expressions automatically"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1156,7 +1156,7 @@ class VRM_OT_assign_vrm1_expressions_automatically(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 def assign_vrm1_expressions_automatically(
@@ -1183,7 +1183,7 @@ class VRM_OT_assign_vrm1_expressions_from_vrchat(Operator):
     bl_description = "Assign VRM 1.0 Expressions from VRChat Shape Keys"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1197,7 +1197,7 @@ class VRM_OT_assign_vrm1_expressions_from_vrchat(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_assign_vrm1_expressions_from_mmd(Operator):
@@ -1206,7 +1206,7 @@ class VRM_OT_assign_vrm1_expressions_from_mmd(Operator):
     bl_description = "Assign VRM 1.0 Expressions from MMD Shape Keys"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1220,7 +1220,7 @@ class VRM_OT_assign_vrm1_expressions_from_mmd(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_assign_vrm1_expressions_from_ready_player_me(Operator):
@@ -1231,7 +1231,7 @@ class VRM_OT_assign_vrm1_expressions_from_ready_player_me(Operator):
     )
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1250,7 +1250,7 @@ class VRM_OT_assign_vrm1_expressions_from_ready_player_me(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_assign_vrm1_expressions_from_arkit(Operator):
@@ -1259,7 +1259,7 @@ class VRM_OT_assign_vrm1_expressions_from_arkit(Operator):
     bl_description = "Assign VRM 1.0 Expressions from ARkit / PerfectSync"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1338,7 +1338,7 @@ class VRM_OT_assign_vrm1_expressions_from_arkit(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_add_vrm1_expression_material_color_bind(Operator):
@@ -1347,11 +1347,11 @@ class VRM_OT_add_vrm1_expression_material_color_bind(Operator):
     bl_description = "Add VRM 1.0 Expression Material Value Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1377,8 +1377,8 @@ class VRM_OT_add_vrm1_expression_material_color_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
 
 
 class VRM_OT_remove_vrm1_expression_material_color_bind(Operator):
@@ -1387,15 +1387,15 @@ class VRM_OT_remove_vrm1_expression_material_color_bind(Operator):
     bl_description = "Remove VRM 1.0 Expression Material Color Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1423,9 +1423,9 @@ class VRM_OT_remove_vrm1_expression_material_color_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_move_up_vrm1_expression_material_color_bind(Operator):
@@ -1434,15 +1434,15 @@ class VRM_OT_move_up_vrm1_expression_material_color_bind(Operator):
     bl_description = "Move Up VRM 1.0 Expression Material Color Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1468,9 +1468,9 @@ class VRM_OT_move_up_vrm1_expression_material_color_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_move_down_vrm1_expression_material_color_bind(Operator):
@@ -1479,15 +1479,15 @@ class VRM_OT_move_down_vrm1_expression_material_color_bind(Operator):
     bl_description = "Move Down VRM 1.0 Expression Material Color Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1513,9 +1513,9 @@ class VRM_OT_move_down_vrm1_expression_material_color_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_add_vrm1_expression_texture_transform_bind(Operator):
@@ -1524,11 +1524,11 @@ class VRM_OT_add_vrm1_expression_texture_transform_bind(Operator):
     bl_description = "Add VRM 1.0 Expression Texture Transform Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1552,8 +1552,8 @@ class VRM_OT_add_vrm1_expression_texture_transform_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
 
 
 class VRM_OT_remove_vrm1_expression_texture_transform_bind(Operator):
@@ -1562,15 +1562,15 @@ class VRM_OT_remove_vrm1_expression_texture_transform_bind(Operator):
     bl_description = "Remove VRM 1.0 Expression Texture Transform Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1599,9 +1599,9 @@ class VRM_OT_remove_vrm1_expression_texture_transform_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_move_up_vrm1_expression_texture_transform_bind(Operator):
@@ -1610,15 +1610,15 @@ class VRM_OT_move_up_vrm1_expression_texture_transform_bind(Operator):
     bl_description = "Move Up VRM 1.0 Expression Texture Transform Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1644,9 +1644,9 @@ class VRM_OT_move_up_vrm1_expression_texture_transform_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_move_down_vrm1_expression_texture_transform_bind(Operator):
@@ -1655,15 +1655,15 @@ class VRM_OT_move_down_vrm1_expression_texture_transform_bind(Operator):
     bl_description = "Move Down VRM 1.0 Expression Morph Target Bind"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    bind_index: IntProperty(  # type: ignore[valid-type]
+    bind_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1689,9 +1689,9 @@ class VRM_OT_move_down_vrm1_expression_texture_transform_bind(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
-        bind_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
+        bind_index: int
 
 
 class VRM_OT_assign_vrm1_humanoid_human_bones_automatically(Operator):
@@ -1700,7 +1700,7 @@ class VRM_OT_assign_vrm1_humanoid_human_bones_automatically(Operator):
     bl_description = "Assign VRM 1.0 Humanoid Human Bones"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1713,7 +1713,7 @@ class VRM_OT_assign_vrm1_humanoid_human_bones_automatically(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 def assign_vrm1_humanoid_human_bones_automatically(
@@ -1854,11 +1854,11 @@ class VRM_OT_refresh_vrm1_expression_texture_transform_bind_preview(Operator):
     bl_description = "Refresh VRM 1.0 Expression Texture Transform Bind Preview"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    expression_name: StringProperty(  # type: ignore[valid-type]
+    expression_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -2375,7 +2375,7 @@ class VRM_OT_refresh_vrm1_expression_texture_transform_bind_preview(Operator):
             return ["look_up", "look_down", "look_left", "look_right"]
         if blockable_type == "mouth":
             return ["aa", "ih", "ee", "oh", "ou"]
-        return []
+        return list[str]()
 
     def remove_existing_nodes(self, node_tree: ShaderNodeTree) -> None:
         nodes_to_remove: list[Node] = []
@@ -2457,8 +2457,8 @@ class VRM_OT_refresh_vrm1_expression_texture_transform_bind_preview(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        expression_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        expression_name: str
 
 
 def draw_bone_prop_search(
@@ -2528,11 +2528,11 @@ class VRM_OT_show_vrm1_bone_assignment_diagnostics(Operator):
     def execute(self, _context: Context) -> set[str]:
         return {"FINISHED"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
-    human_bone_name: StringProperty(  # type: ignore[valid-type]
+    human_bone_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -2675,5 +2675,5 @@ class VRM_OT_show_vrm1_bone_assignment_diagnostics(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        human_bone_name: str  # type: ignore[no-redef]
+        armature_object_name: str
+        human_bone_name: str

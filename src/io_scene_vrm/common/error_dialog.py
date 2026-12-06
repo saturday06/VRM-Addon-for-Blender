@@ -110,12 +110,12 @@ def _mask_private_string(message: str) -> str:
 
 
 class VrmErrorDialogMessageLine(PropertyGroup):
-    line: StringProperty()  # type: ignore[valid-type]
+    line: StringProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        line: str  # type: ignore[no-redef]
+        line: str
 
 
 class VRM_UL_vrm_error_dialog_message(UIList):
@@ -174,13 +174,13 @@ class VRM_OT_save_error_dialog_message(Operator, ExportHelper):
     bl_options: ClassVar = {"REGISTER"}
 
     filename_ext = ".txt"
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         default="*.txt",
         options={"HIDDEN"},
     )
 
-    title: StringProperty(options={"HIDDEN"})  # type: ignore[valid-type]
-    lines: CollectionProperty(  # type: ignore[valid-type]
+    title: StringProperty(options={"HIDDEN"})  # ty: ignore[invalid-type-form]
+    lines: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=VrmErrorDialogMessageLine, options={"HIDDEN"}
     )
 
@@ -212,13 +212,11 @@ class VRM_OT_save_error_dialog_message(Operator, ExportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filter_glob: str  # type: ignore[no-redef]
-        title: str  # type: ignore[no-redef]
+        filter_glob: str
+        title: str
 
         @property
-        def lines(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[VrmErrorDialogMessageLine]: ...
+        def lines(self) -> CollectionPropertyProtocol[VrmErrorDialogMessageLine]: ...
 
 
 class WM_OT_vrm_error_dialog(Operator):
@@ -226,11 +224,11 @@ class WM_OT_vrm_error_dialog(Operator):
     bl_idname = "wm.vrm_error_dialog"
     bl_options: ClassVar = {"REGISTER"}
 
-    title: StringProperty(options={"HIDDEN"})  # type: ignore[valid-type]
-    lines: CollectionProperty(  # type: ignore[valid-type]
+    title: StringProperty(options={"HIDDEN"})  # ty: ignore[invalid-type-form]
+    lines: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=VrmErrorDialogMessageLine, options={"HIDDEN"}
     )
-    active_line_index: IntProperty(options={"HIDDEN"})  # type: ignore[valid-type]
+    active_line_index: IntProperty(options={"HIDDEN"})  # ty: ignore[invalid-type-form]
 
     def execute(self, _context: Context) -> set[str]:
         return {"FINISHED"}
@@ -269,11 +267,9 @@ class WM_OT_vrm_error_dialog(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        title: str  # type: ignore[no-redef]
+        title: str
 
         @property
-        def lines(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[VrmErrorDialogMessageLine]: ...
+        def lines(self) -> CollectionPropertyProtocol[VrmErrorDialogMessageLine]: ...
 
-        active_line_index: int  # type: ignore[no-redef]
+        active_line_index: int

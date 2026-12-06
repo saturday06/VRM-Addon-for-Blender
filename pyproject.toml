@@ -32,6 +32,7 @@ dev = [
   "starry-bpy-typings",
   "tomli", # for codespell
   "tqdm",
+  "ty",
   "types-pygit2",
   "types-tqdm",
 ]
@@ -49,47 +50,30 @@ skip = "*.lock,pnpm-lock.yaml,*.asset,node_modules,./tests/resources/unity/*/Lib
 [tool.isort]
 extend_skip_glob = ["*"] # Please use Ruff instead.
 
-[tool.mypy]
+[tool.mypy] # Please use ty instead.
 exclude = ["."]
-ignore_errors = true # Please use pyright instead.
+ignore_errors = true
+
+[tool.pyright] # Please use ty instead.
+typeCheckingMode = "off"
+ignore = ["**"]
 
 [tool.pylint.main]
 ignore-paths = "." # Please use Ruff instead.
 
-[tool.pyright]
-pythonVersion = "3.9" # It overrides 'requires-python = ">=3.10"'
-pythonPlatform = "All"
-typeCheckingMode = "strict"
-stubPath = "typings/src"
-exclude = [
-  "examples/command_line_tool",
+[tool.ty.environment]
+python-version = "3.9" # It overrides 'requires-python = ">=3.10"'
+python-platform = "all"
 
-  # Too many files in Unity folders, causing
-  # 'Enumeration of workspace source files is taking longer than 10 seconds.'
-  # warning, so explicitly excluding them
-  "tests/resources/unity",
+[tool.ty.src]
+exclude = ["examples/"]
 
-  # Suppress the following warning
-  # The exclude list is missing default excludes such as '.venv'. Consider
-  # adding them to avoid analyzing unnecessary files.
-  # Pylance(missingDefaultExcludes)
-  "**/.venv",
+[tool.ty.rules]
+unsound-yield = "error"
+unsupported-base = "ignore"
 
-  # Re-setting default exclusion folder settings since they get lost
-  # https://github.com/microsoft/pyright/blob/1.1.400/packages/pyright-internal/src/analyzer/service.ts#L793
-  "**/node_modules",
-  "**/__pycache__",
-  "**/.*",
-]
-
-reportMissingModuleSource = false
-reportCallInDefaultInitializer = true
-reportUninitializedInstanceVariable = true
-
-[[tool.pyright.executionEnvironments]]
-root = "tests"
-extraPaths = ["src", "typings/src", "."]
-reportPrivateUsage = "none"
+[tool.ty.analysis]
+strict-equality-semantics = true
 
 [tool.ruff]
 target-version = "py39" # It overrides 'requires-python = ">=3.10"'

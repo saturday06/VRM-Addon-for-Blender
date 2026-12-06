@@ -78,52 +78,52 @@ class EXPORT_SCENE_OT_vrm(Operator, ExportHelper):
     bl_options: ClassVar = {"REGISTER"}
 
     filename_ext = ".vrm"
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         default="*.vrm",
         options={"HIDDEN"},
     )
 
-    use_addon_preferences: BoolProperty(  # type: ignore[valid-type]
+    use_addon_preferences: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export using add-on preferences",
         description="Export using add-on preferences instead of operator arguments",
     )
-    export_invisibles: BoolProperty(  # type: ignore[valid-type]
+    export_invisibles: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export Invisible Objects",
         update=_export_vrm_update_addon_preferences,
     )
-    export_only_selections: BoolProperty(  # type: ignore[valid-type]
+    export_only_selections: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export Only Selections",
         update=_export_vrm_update_addon_preferences,
     )
-    enable_advanced_preferences: BoolProperty(  # type: ignore[valid-type]
+    enable_advanced_preferences: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Enable Advanced Options",
         update=_export_vrm_update_addon_preferences,
     )
-    export_all_influences: BoolProperty(  # type: ignore[valid-type]
+    export_all_influences: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export All Bone Influences",
         update=_export_vrm_update_addon_preferences,
     )
-    export_lights: BoolProperty(  # type: ignore[valid-type]
+    export_lights: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export Lights",
         update=_export_vrm_update_addon_preferences,
     )
-    export_gltf_animations: BoolProperty(  # type: ignore[valid-type]
+    export_gltf_animations: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export glTF Animations",
         update=_export_vrm_update_addon_preferences,
     )
-    export_try_sparse_sk: BoolProperty(  # type: ignore[valid-type]
+    export_try_sparse_sk: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Use Sparse Accessors",
         update=_export_vrm_update_addon_preferences,
     )
 
-    errors: CollectionProperty(  # type: ignore[valid-type]
+    errors: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=validation.VrmValidationError,
         options={"HIDDEN"},
     )
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    ignore_warning: BoolProperty(  # type: ignore[valid-type]
+    ignore_warning: BoolProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -227,23 +227,21 @@ class EXPORT_SCENE_OT_vrm(Operator, ExportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filter_glob: str  # type: ignore[no-redef]
-        use_addon_preferences: bool  # type: ignore[no-redef]
-        export_invisibles: bool  # type: ignore[no-redef]
-        export_only_selections: bool  # type: ignore[no-redef]
-        enable_advanced_preferences: bool  # type: ignore[no-redef]
-        export_all_influences: bool  # type: ignore[no-redef]
-        export_lights: bool  # type: ignore[no-redef]
-        export_gltf_animations: bool  # type: ignore[no-redef]
-        export_try_sparse_sk: bool  # type: ignore[no-redef]
+        filter_glob: str
+        use_addon_preferences: bool
+        export_invisibles: bool
+        export_only_selections: bool
+        enable_advanced_preferences: bool
+        export_all_influences: bool
+        export_lights: bool
+        export_gltf_animations: bool
+        export_try_sparse_sk: bool
 
         @property
-        def errors(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[VrmValidationError]: ...
+        def errors(self) -> CollectionPropertyProtocol[VrmValidationError]: ...
 
-        armature_object_name: str  # type: ignore[no-redef]
-        ignore_warning: bool  # type: ignore[no-redef]
+        armature_object_name: str
+        ignore_warning: bool
 
 
 def _export_vrm(
@@ -452,12 +450,12 @@ class EXPORT_SCENE_OT_vrma(Operator, ExportHelper):
     bl_options: ClassVar = {"REGISTER"}
 
     filename_ext = ".vrma"
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         default="*.vrma",
         options={"HIDDEN"},
     )
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -499,8 +497,8 @@ class EXPORT_SCENE_OT_vrma(Operator, ExportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filter_glob: str  # type: ignore[no-redef]
-        armature_object_name: str  # type: ignore[no-redef]
+        filter_glob: str
+        armature_object_name: str
 
 
 class WM_OT_vrm_export_human_bones_assignment(Operator):
@@ -508,7 +506,7 @@ class WM_OT_vrm_export_human_bones_assignment(Operator):
     bl_idname = "wm.vrm_export_human_bones_assignment"
     bl_options: ClassVar = {"REGISTER"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -648,7 +646,7 @@ class WM_OT_vrm_export_human_bones_assignment(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class WM_OT_vrm_export_confirmation(Operator):
@@ -656,13 +654,13 @@ class WM_OT_vrm_export_confirmation(Operator):
     bl_idname = "wm.vrm_export_confirmation"
     bl_options: ClassVar = {"REGISTER"}
 
-    errors: CollectionProperty(type=validation.VrmValidationError)  # type: ignore[valid-type]
+    errors: CollectionProperty(type=validation.VrmValidationError)  # ty: ignore[invalid-type-form]
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    export_anyway: BoolProperty(  # type: ignore[valid-type]
+    export_anyway: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Export Anyway",
     )
 
@@ -708,12 +706,10 @@ class WM_OT_vrm_export_confirmation(Operator):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def errors(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[VrmValidationError]: ...
+        def errors(self) -> CollectionPropertyProtocol[VrmValidationError]: ...
 
-        armature_object_name: str  # type: ignore[no-redef]
-        export_anyway: bool  # type: ignore[no-redef]
+        armature_object_name: str
+        export_anyway: bool
 
 
 class WM_OT_vrm_export_armature_selection(Operator):
@@ -721,10 +717,10 @@ class WM_OT_vrm_export_armature_selection(Operator):
     bl_idname = "wm.vrm_export_armature_selection"
     bl_options: ClassVar = {"REGISTER"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    armature_object_name_candidates: CollectionProperty(  # type: ignore[valid-type]
+    armature_object_name_candidates: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup,
         options={"HIDDEN"},
     )
@@ -775,10 +771,10 @@ class WM_OT_vrm_export_armature_selection(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
         @property
-        def armature_object_name_candidates(  # type: ignore[no-redef]
+        def armature_object_name_candidates(
             self,
         ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 
@@ -788,10 +784,10 @@ class WM_OT_vrma_export_prerequisite(Operator):
     bl_idname = "wm.vrma_export_prerequisite"
     bl_options: ClassVar = {"REGISTER"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    armature_object_name_candidates: CollectionProperty(  # type: ignore[valid-type]
+    armature_object_name_candidates: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=StringPropertyGroup,
         options={"HIDDEN"},
     )
@@ -888,10 +884,10 @@ class WM_OT_vrma_export_prerequisite(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
         @property
-        def armature_object_name_candidates(  # type: ignore[no-redef]
+        def armature_object_name_candidates(
             self,
         ) -> CollectionPropertyProtocol[StringPropertyGroup]: ...
 

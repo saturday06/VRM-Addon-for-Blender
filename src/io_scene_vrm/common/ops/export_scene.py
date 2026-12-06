@@ -28,7 +28,7 @@ def vrm(
     filepath: str = "",
     check_existing: bool = True,
 ) -> set[str]:
-    return bpy.ops.export_scene.vrm(  # type: ignore[attr-defined, no-any-return]
+    return bpy.ops.export_scene.vrm(  # ty: ignore[missing-attribute]
         execution_context,
         filter_glob=filter_glob,
         use_addon_preferences=use_addon_preferences,
@@ -58,7 +58,7 @@ def vrma(
     filepath: str = "",
     check_existing: bool = True,
 ) -> set[str]:
-    return bpy.ops.export_scene.vrma(  # type: ignore[attr-defined, no-any-return]
+    return bpy.ops.export_scene.vrma(  # ty: ignore[missing-attribute]
         execution_context,
         filter_glob=filter_glob,
         armature_object_name=armature_object_name,

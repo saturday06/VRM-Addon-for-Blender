@@ -95,30 +95,30 @@ class Vrm0HumanoidBoneNodePropertyGroup(HumanoidStructureBonePropertyGroup):
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_Humanoid.cs#L70-L164
 class Vrm0HumanoidBonePropertyGroup(PropertyGroup):
-    bone: StringProperty(  # type: ignore[valid-type]
+    bone: StringProperty(  # ty: ignore[invalid-type-form]
         name="VRM Humanoid Bone Name"
     )
-    node: PointerProperty(  # type: ignore[valid-type]
+    node: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Bone Name",
         type=Vrm0HumanoidBoneNodePropertyGroup,
     )
-    use_default_values: BoolProperty(  # type: ignore[valid-type]
+    use_default_values: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Unity's HumanLimit.useDefaultValues",
         default=True,
     )
-    min: FloatVectorProperty(  # type: ignore[valid-type]
+    min: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         name="Unity's HumanLimit.min",
     )
-    max: FloatVectorProperty(  # type: ignore[valid-type]
+    max: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         name="Unity's HumanLimit.max",
     )
-    center: FloatVectorProperty(  # type: ignore[valid-type]
+    center: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         name="Unity's HumanLimit.center",
     )
-    axis_length: FloatProperty(  # type: ignore[valid-type]
+    axis_length: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Unity's HumanLimit.axisLength"
     )
 
@@ -132,54 +132,53 @@ class Vrm0HumanoidBonePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        bone: str  # type: ignore[no-redef]
+        bone: str
 
         @property
-        def node(self) -> Vrm0HumanoidBoneNodePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def node(self) -> Vrm0HumanoidBoneNodePropertyGroup: ...
 
-        use_default_values: bool  # type: ignore[no-redef]
-        min: Sequence[float]  # type: ignore[no-redef]
-        max: Sequence[float]  # type: ignore[no-redef]
-        center: Sequence[float]  # type: ignore[no-redef]
-        axis_length: float  # type: ignore[no-redef]
+        use_default_values: bool
+        min: Sequence[float]
+        max: Sequence[float]
+        center: Sequence[float]
+        axis_length: float
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_Humanoid.cs#L166-L195
 class Vrm0HumanoidPropertyGroup(PropertyGroup):
-    human_bones: CollectionProperty(  # type: ignore[valid-type]
+    human_bones: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Human Bones",
         type=Vrm0HumanoidBonePropertyGroup,
     )
-    arm_stretch: FloatProperty(  # type: ignore[valid-type]
+    arm_stretch: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Arm Stretch",
         default=0.05,
     )
-    leg_stretch: FloatProperty(  # type: ignore[valid-type]
+    leg_stretch: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Leg Stretch",
         default=0.05,
     )
-    upper_arm_twist: FloatProperty(  # type: ignore[valid-type]
+    upper_arm_twist: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Upper Arm Twist",
         default=0.5,
     )
-    lower_arm_twist: FloatProperty(  # type: ignore[valid-type]
+    lower_arm_twist: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Lower Arm Twist",
         default=0.5,
     )
-    upper_leg_twist: FloatProperty(  # type: ignore[valid-type]
+    upper_leg_twist: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Upper Leg Twist",
         default=0.5,
     )
-    lower_leg_twist: FloatProperty(  # type: ignore[valid-type]
+    lower_leg_twist: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Lower Leg Twist",
         default=0.5,
     )
-    feet_spacing: FloatProperty(  # type: ignore[valid-type]
+    feet_spacing: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Feet Spacing",
         default=0,
     )
-    has_translation_dof: BoolProperty(  # type: ignore[valid-type]
+    has_translation_dof: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Has Translation DoF",
         default=False,
     )
@@ -189,7 +188,7 @@ class Vrm0HumanoidPropertyGroup(PropertyGroup):
     POSE_CURRENT_POSE = Vrm1HumanoidPropertyGroup.POSE_CURRENT_POSE
     POSE_CUSTOM_POSE = Vrm1HumanoidPropertyGroup.POSE_CUSTOM_POSE
 
-    pose: bpy.props.EnumProperty(  # type: ignore[valid-type]
+    pose: bpy.props.EnumProperty(  # ty: ignore[invalid-type-form]
         items=Vrm1HumanoidPropertyGroup.pose_enum.items(),
         name="T-Pose",
         description="T-Pose",
@@ -200,17 +199,17 @@ class Vrm0HumanoidPropertyGroup(PropertyGroup):
     def _update_pose_library(self, _context: Context) -> None:
         self.pose_marker_name = ""
 
-    pose_library: PointerProperty(  # type: ignore[valid-type]
+    pose_library: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Action,
         name="Pose Library",
         description="Pose library for T Pose",
         update=_update_pose_library,
     )
-    pose_marker_name: StringProperty()  # type: ignore[valid-type]
+    pose_marker_name: StringProperty()  # ty: ignore[invalid-type-form]
 
     # for UI
     pointer_to_last_bone_names_str: ClassVar[dict[int, str]] = {}
-    initial_automatic_bone_assignment: BoolProperty(  # type: ignore[valid-type]
+    initial_automatic_bone_assignment: BoolProperty(  # ty: ignore[invalid-type-form]
         default=True
     )
 
@@ -224,7 +223,7 @@ class Vrm0HumanoidPropertyGroup(PropertyGroup):
             armature_data
         )
 
-    filter_by_human_bone_hierarchy: BoolProperty(  # type: ignore[valid-type]
+    filter_by_human_bone_hierarchy: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Filter by VRM Human Bone Hierarchy",
         description="Restrict selectable bones by VRM humanoid hierarchy",
         default=True,
@@ -403,37 +402,37 @@ class Vrm0HumanoidPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def human_bones(  # type: ignore[no-redef]
+        def human_bones(
             self,
         ) -> CollectionPropertyProtocol[Vrm0HumanoidBonePropertyGroup]: ...
 
-        arm_stretch: float  # type: ignore[no-redef]
-        leg_stretch: float  # type: ignore[no-redef]
-        upper_arm_twist: float  # type: ignore[no-redef]
-        lower_arm_twist: float  # type: ignore[no-redef]
-        upper_leg_twist: float  # type: ignore[no-redef]
-        lower_leg_twist: float  # type: ignore[no-redef]
-        feet_spacing: float  # type: ignore[no-redef]
-        has_translation_dof: bool  # type: ignore[no-redef]
-        pose: str  # type: ignore[no-redef]
-        pose_library: Optional[Action]  # type: ignore[no-redef]
-        pose_marker_name: str  # type: ignore[no-redef]
-        initial_automatic_bone_assignment: bool  # type: ignore[no-redef]
-        filter_by_human_bone_hierarchy: bool  # type: ignore[no-redef]
+        arm_stretch: float
+        leg_stretch: float
+        upper_arm_twist: float
+        lower_arm_twist: float
+        upper_leg_twist: float
+        lower_leg_twist: float
+        feet_spacing: float
+        has_translation_dof: bool
+        pose: str
+        pose_library: Optional[Action]
+        pose_marker_name: str
+        initial_automatic_bone_assignment: bool
+        filter_by_human_bone_hierarchy: bool
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_FirstPerson.cs#L10-L22
 class Vrm0DegreeMapPropertyGroup(PropertyGroup):
-    curve: FloatVectorProperty(  # type: ignore[valid-type]
+    curve: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=8,
         name="Curve",
         default=(0, 0, 0, 1, 1, 1, 1, 0),
     )
-    x_range: FloatProperty(  # type: ignore[valid-type]
+    x_range: FloatProperty(  # ty: ignore[invalid-type-form]
         name="X Range",
         default=90,
     )
-    y_range: FloatProperty(  # type: ignore[valid-type]
+    y_range: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Y Range",
         default=10,
     )
@@ -441,14 +440,14 @@ class Vrm0DegreeMapPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        curve: Sequence[float]  # type: ignore[no-redef]
-        x_range: float  # type: ignore[no-redef]
-        y_range: float  # type: ignore[no-redef]
+        curve: Sequence[float]
+        x_range: float
+        y_range: float
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_FirstPerson.cs#L32-L41
 class Vrm0MeshAnnotationPropertyGroup(PropertyGroup):
-    mesh: PointerProperty(  # type: ignore[valid-type]
+    mesh: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Mesh",
         type=MeshObjectPropertyGroup,
         description="Mesh on restrict render in the first person camera",
@@ -473,7 +472,7 @@ class Vrm0MeshAnnotationPropertyGroup(PropertyGroup):
         ("Both", "Both", "No restrict render for body, arms or legs", "NONE", 3),
     )
 
-    first_person_flag: EnumProperty(  # type: ignore[valid-type]
+    first_person_flag: EnumProperty(  # ty: ignore[invalid-type-form]
         items=first_person_flag_enum.items(),
         name="First Person Flag",
         description="Restrict render in the first person camera",
@@ -483,20 +482,19 @@ class Vrm0MeshAnnotationPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def mesh(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def mesh(self) -> MeshObjectPropertyGroup: ...
 
-        first_person_flag: str  # type: ignore[no-redef]
+        first_person_flag: str
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_FirstPerson.cs#L50-L91
 class Vrm0FirstPersonPropertyGroup(PropertyGroup):
-    first_person_bone: PointerProperty(  # type: ignore[valid-type]
+    first_person_bone: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Bone",
         type=BonePropertyGroup,
         description="Bone to follow the first person camera",
     )
-    first_person_bone_offset: FloatVectorProperty(  # type: ignore[valid-type]
+    first_person_bone_offset: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         name="Bone Offset",
         description=(
@@ -506,7 +504,7 @@ class Vrm0FirstPersonPropertyGroup(PropertyGroup):
         unit="LENGTH",
         default=(0, 0, 0),
     )
-    mesh_annotations: CollectionProperty(  # type: ignore[valid-type]
+    mesh_annotations: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Mesh Annotations",
         type=Vrm0MeshAnnotationPropertyGroup,
     )
@@ -520,65 +518,56 @@ class Vrm0FirstPersonPropertyGroup(PropertyGroup):
             1,
         ),
     )
-    look_at_type_name: EnumProperty(  # type: ignore[valid-type]
+    look_at_type_name: EnumProperty(  # ty: ignore[invalid-type-form]
         items=look_at_type_name_enum.items(),
         name="Look At Type",
         description="How to eye movement",
     )
-    look_at_horizontal_inner: PointerProperty(  # type: ignore[valid-type]
+    look_at_horizontal_inner: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm0DegreeMapPropertyGroup,
         name="Look At Horizontal Inner",
     )
-    look_at_horizontal_outer: PointerProperty(  # type: ignore[valid-type]
+    look_at_horizontal_outer: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm0DegreeMapPropertyGroup,
         name="Look At Horizontal Outer",
     )
-    look_at_vertical_down: PointerProperty(  # type: ignore[valid-type]
+    look_at_vertical_down: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm0DegreeMapPropertyGroup,
         name="Look At Vertical Down",
     )
-    look_at_vertical_up: PointerProperty(  # type: ignore[valid-type]
+    look_at_vertical_up: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Vrm0DegreeMapPropertyGroup,
         name="lookAt Vertical Up",
     )
 
     # for UI
-    active_mesh_annotation_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_mesh_annotation_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def first_person_bone(self) -> BonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def first_person_bone(self) -> BonePropertyGroup: ...
 
-        first_person_bone_offset: Sequence[float]  # type: ignore[no-redef]
+        first_person_bone_offset: Sequence[float]
 
         @property
-        def mesh_annotations(  # type: ignore[no-redef]
+        def mesh_annotations(
             self,
         ) -> CollectionPropertyProtocol[Vrm0MeshAnnotationPropertyGroup]: ...
 
-        look_at_type_name: str  # type: ignore[no-redef]
+        look_at_type_name: str
 
         @property
-        def look_at_horizontal_inner(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm0DegreeMapPropertyGroup: ...
+        def look_at_horizontal_inner(self) -> Vrm0DegreeMapPropertyGroup: ...
         @property
-        def look_at_horizontal_outer(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm0DegreeMapPropertyGroup: ...
+        def look_at_horizontal_outer(self) -> Vrm0DegreeMapPropertyGroup: ...
         @property
-        def look_at_vertical_down(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm0DegreeMapPropertyGroup: ...
+        def look_at_vertical_down(self) -> Vrm0DegreeMapPropertyGroup: ...
         @property
-        def look_at_vertical_up(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm0DegreeMapPropertyGroup: ...
+        def look_at_vertical_up(self) -> Vrm0DegreeMapPropertyGroup: ...
 
-        active_mesh_annotation_index: int  # type: ignore[no-redef]
+        active_mesh_annotation_index: int
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_BlendShape.cs#L18-L30
@@ -588,16 +577,16 @@ class Vrm0BlendShapeBindPropertyGroup(PropertyGroup):
             return
         Vrm0BlendShapeGroupPropertyGroup.apply_previews(context, armature_data)
 
-    mesh: PointerProperty(  # type: ignore[valid-type]
+    mesh: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Mesh",
         type=MeshObjectPropertyGroup,
         update=_update_preview,
     )
-    index: StringProperty(  # type: ignore[valid-type]
+    index: StringProperty(  # ty: ignore[invalid-type-form]
         name="Index",
         update=_update_preview,
     )
-    weight: FloatProperty(  # type: ignore[valid-type]
+    weight: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Weight",
         min=0,
         default=1,
@@ -610,11 +599,10 @@ class Vrm0BlendShapeBindPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def mesh(self) -> MeshObjectPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def mesh(self) -> MeshObjectPropertyGroup: ...
 
-        index: str  # type: ignore[no-redef]
-        weight: float  # type: ignore[no-redef]
+        index: str
+        weight: float
 
 
 def reset_blend_shape_material_value_binds(context: Context) -> None:
@@ -625,7 +613,7 @@ def reset_blend_shape_material_value_binds(context: Context) -> None:
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_BlendShape.cs#L9-L16
 class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
-    material: PointerProperty(  # type: ignore[valid-type]
+    material: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Material",
         type=Material,
         update=lambda _, context: reset_blend_shape_material_value_binds(context),
@@ -633,12 +621,12 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
 
     # Use StringProperty instead of EnumProperty for property_name.
     # This is necessary to allow arbitrary values to be entered.
-    property_name: StringProperty(  # type: ignore[valid-type]
+    property_name: StringProperty(  # ty: ignore[invalid-type-form]
         name="Property Name",
         update=lambda _, context: reset_blend_shape_material_value_binds(context),
     )
 
-    target_value: CollectionProperty(  # type: ignore[valid-type]
+    target_value: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Target Value",
         type=FloatPropertyGroup,
     )
@@ -664,7 +652,7 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
         self.target_value[2].value = b
         self.target_value[3].value = 1.0
 
-    target_value_as_rgb: FloatVectorProperty(  # type: ignore[valid-type]
+    target_value_as_rgb: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Color",
         size=3,
         subtype="COLOR",
@@ -688,7 +676,7 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
         self.target_value[2].value = b
         self.target_value[3].value = a
 
-    target_value_as_rgba: FloatVectorProperty(  # type: ignore[valid-type]
+    target_value_as_rgba: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Color",
         size=4,
         subtype="COLOR",
@@ -713,7 +701,7 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
     def _set_target_value_tiling_s(self, value: float) -> None:
         self._set_target_value_uv(0, value)
 
-    target_value_tiling_s: FloatProperty(  # type: ignore[valid-type]
+    target_value_tiling_s: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Tiling X",
         get=_get_target_value_tiling_s,
         set=_set_target_value_tiling_s,
@@ -725,7 +713,7 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
     def _set_target_value_tiling_t(self, value: float) -> None:
         self._set_target_value_uv(1, value)
 
-    target_value_tiling_t: FloatProperty(  # type: ignore[valid-type]
+    target_value_tiling_t: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Tiling Y",
         get=_get_target_value_tiling_t,
         set=_set_target_value_tiling_t,
@@ -737,7 +725,7 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
     def _set_target_value_offset_s(self, value: float) -> None:
         self._set_target_value_uv(2, value)
 
-    target_value_offset_s: FloatProperty(  # type: ignore[valid-type]
+    target_value_offset_s: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Offset X",
         get=_get_target_value_offset_s,
         set=_set_target_value_offset_s,
@@ -749,7 +737,7 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
     def _set_target_value_offset_t(self, value: float) -> None:
         self._set_target_value_uv(3, value)
 
-    target_value_offset_t: FloatProperty(  # type: ignore[valid-type]
+    target_value_offset_t: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Offset Y",
         get=_get_target_value_offset_t,
         set=_set_target_value_offset_t,
@@ -810,25 +798,23 @@ class Vrm0MaterialValueBindPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        material: Optional[Material]  # type: ignore[no-redef]
-        property_name: str  # type: ignore[no-redef]
+        material: Optional[Material]
+        property_name: str
 
         @property
-        def target_value(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[FloatPropertyGroup]: ...
+        def target_value(self) -> CollectionPropertyProtocol[FloatPropertyGroup]: ...
 
-        target_value_as_rgb: Sequence[float]  # type: ignore[no-redef]
-        target_value_as_rgba: Sequence[float]  # type: ignore[no-redef]
-        target_value_tiling_s: float  # type: ignore[no-redef]
-        target_value_tiling_t: float  # type: ignore[no-redef]
-        target_value_offset_s: float  # type: ignore[no-redef]
-        target_value_offset_t: float  # type: ignore[no-redef]
+        target_value_as_rgb: Sequence[float]
+        target_value_as_rgba: Sequence[float]
+        target_value_tiling_s: float
+        target_value_tiling_t: float
+        target_value_offset_s: float
+        target_value_offset_t: float
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_BlendShape.cs#L62-L99
 class Vrm0BlendShapeGroupPropertyGroup(PropertyGroup):
-    name: StringProperty(  # type: ignore[valid-type]
+    name: StringProperty(  # ty: ignore[invalid-type-form]
         name="Name",
         description="Name of the blendshape group",
     )
@@ -854,23 +840,23 @@ class Vrm0BlendShapeGroupPropertyGroup(PropertyGroup):
         (ExpressionPresets.BLINK_RIGHT.vrm0_preset, "Blink_R", "", "HIDE_ON", 17),
     )
 
-    preset_name: EnumProperty(  # type: ignore[valid-type]
+    preset_name: EnumProperty(  # ty: ignore[invalid-type-form]
         items=preset_name_enum.items(),
         name="Preset",
         description="Preset name in VRM avatar",
     )
-    binds: CollectionProperty(  # type: ignore[valid-type]
+    binds: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=Vrm0BlendShapeBindPropertyGroup,
         name="Binds",
     )
-    material_values: CollectionProperty(  # type: ignore[valid-type]
+    material_values: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=Vrm0MaterialValueBindPropertyGroup,
         name="Material Values",
     )
 
     # for UI
-    active_bind_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_material_value_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_bind_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_material_value_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     def _get_preview(self) -> float:
         value = self.get("preview")
@@ -1259,7 +1245,7 @@ class Vrm0BlendShapeGroupPropertyGroup(PropertyGroup):
                     continue
                 key_block.value = value
 
-    preview: FloatProperty(  # type: ignore[valid-type]
+    preview: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Blend Shape Proxy",
         min=0,
         max=1,
@@ -1268,7 +1254,7 @@ class Vrm0BlendShapeGroupPropertyGroup(PropertyGroup):
         set=_set_preview,
     )
 
-    is_binary: BoolProperty(  # type: ignore[valid-type]
+    is_binary: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Is Binary",
         description="Use binary change in the blendshape group",
         update=_update_preview,
@@ -1277,27 +1263,27 @@ class Vrm0BlendShapeGroupPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        name: str  # type: ignore[no-redef]
-        preset_name: str  # type: ignore[no-redef]
+        name: str
+        preset_name: str
 
         @property
-        def binds(  # type: ignore[no-redef]
+        def binds(
             self,
         ) -> CollectionPropertyProtocol[Vrm0BlendShapeBindPropertyGroup]: ...
         @property
-        def material_values(  # type: ignore[no-redef]
+        def material_values(
             self,
         ) -> CollectionPropertyProtocol[Vrm0MaterialValueBindPropertyGroup]: ...
 
-        active_bind_index: int  # type: ignore[no-redef]
-        active_material_value_index: int  # type: ignore[no-redef]
-        preview: float  # type: ignore[no-redef]
-        is_binary: bool  # type: ignore[no-redef]
+        active_bind_index: int
+        active_material_value_index: int
+        preview: float
+        is_binary: bool
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_SecondaryAnimation.cs#L10-L18
 class Vrm0SecondaryAnimationColliderPropertyGroup(PropertyGroup):
-    bpy_object: PointerProperty(  # type: ignore[valid-type]
+    bpy_object: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Object
     )
 
@@ -1366,18 +1352,18 @@ class Vrm0SecondaryAnimationColliderPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        bpy_object: Optional[Object]  # type: ignore[no-redef]
+        bpy_object: Optional[Object]
 
 
 # https://github.com/vrm-c/vrm-specification/blob/f2d8f158297fc883aef9c3071ca68fbe46b03f45/specification/0.0/schema/vrm.secondaryanimation.collidergroup.schema.json
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_SecondaryAnimation.cs#L21-L29
 class Vrm0SecondaryAnimationColliderGroupPropertyGroup(PropertyGroup):
-    node: PointerProperty(  # type: ignore[valid-type]
+    node: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Bone",
         type=BonePropertyGroup,
     )
     # Use the collider's own data for offset and radius
-    colliders: CollectionProperty(  # type: ignore[valid-type]
+    colliders: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Colliders",
         type=Vrm0SecondaryAnimationColliderPropertyGroup,
     )
@@ -1420,29 +1406,28 @@ class Vrm0SecondaryAnimationColliderGroupPropertyGroup(PropertyGroup):
             bone_group.fixup()
 
     # for UI
-    show_expanded: BoolProperty()  # type: ignore[valid-type]
+    show_expanded: BoolProperty()  # ty: ignore[invalid-type-form]
 
-    active_collider_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_collider_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     # for reference from Vrm0SecondaryAnimationGroupPropertyGroup
-    uuid: StringProperty()  # type: ignore[valid-type]
+    uuid: StringProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def node(self) -> BonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def node(self) -> BonePropertyGroup: ...
         @property
-        def colliders(  # type: ignore[no-redef]
+        def colliders(
             self,
         ) -> CollectionPropertyProtocol[
             Vrm0SecondaryAnimationColliderPropertyGroup
         ]: ...
 
-        show_expanded: bool  # type: ignore[no-redef]
-        active_collider_index: int  # type: ignore[no-redef]
-        uuid: str  # type: ignore[no-redef]
+        show_expanded: bool
+        active_collider_index: int
+        uuid: str
 
 
 class Vrm0SecondaryAnimationColliderGroupReferencePropertyGroup(PropertyGroup):
@@ -1478,24 +1463,24 @@ class Vrm0SecondaryAnimationColliderGroupReferencePropertyGroup(PropertyGroup):
 
         self.collider_group_uuid = ""
 
-    collider_group_uuid: StringProperty(update=_update_collider_group_uuid)  # type: ignore[valid-type]
+    collider_group_uuid: StringProperty(update=_update_collider_group_uuid)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        collider_group_uuid: str  # type: ignore[no-redef]
+        collider_group_uuid: str
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_SecondaryAnimation.cs#L32-L67
 class Vrm0SecondaryAnimationGroupPropertyGroup(PropertyGroup):
-    comment: StringProperty(  # type: ignore[valid-type]
+    comment: StringProperty(  # ty: ignore[invalid-type-form]
         name="Comment",
         description="Comment about the purpose of springs",
     )
 
     # typo in VRM 0.0 specification
     # https://github.com/vrm-c/vrm-specification/blob/1723a45abfb4f12ac5d3635a3f66dc45e2f93c83/specification/0.0/schema/vrm.secondaryanimation.spring.schema.json#L9-L12
-    stiffiness: FloatProperty(  # type: ignore[valid-type]
+    stiffiness: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Stiffness",
         min=0.0,
         soft_max=4.0,
@@ -1503,7 +1488,7 @@ class Vrm0SecondaryAnimationGroupPropertyGroup(PropertyGroup):
         description="Stiffness of springs",
     )
 
-    gravity_power: FloatProperty(  # type: ignore[valid-type]
+    gravity_power: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Gravity Power",
         min=0.0,
         soft_max=2.0,
@@ -1517,7 +1502,7 @@ class Vrm0SecondaryAnimationGroupPropertyGroup(PropertyGroup):
         if (gravity_dir - normalized_gravity_dir).length > 0.0001:
             self.gravity_dir = normalized_gravity_dir
 
-    gravity_dir: FloatVectorProperty(  # type: ignore[valid-type]
+    gravity_dir: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         min=-1,
         max=1,
@@ -1526,47 +1511,47 @@ class Vrm0SecondaryAnimationGroupPropertyGroup(PropertyGroup):
         description="Gravity direction of springs",
         update=_update_gravity_dir,
     )
-    drag_force: FloatProperty(  # type: ignore[valid-type]
+    drag_force: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Drag Force",
         min=0.0,
         max=1.0,
         subtype="FACTOR",
         description="Drag Force of springs",
     )
-    center: PointerProperty(  # type: ignore[valid-type]
+    center: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Center",
         type=BonePropertyGroup,
         description="Origin of Physics simulation to stop springs on moving",
     )
-    hit_radius: FloatProperty(  # type: ignore[valid-type]
+    hit_radius: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Hit Radius",
         min=0.0,
         soft_max=0.5,
         subtype="DISTANCE",
         description="Hit Radius of springs",
     )
-    bones: CollectionProperty(  # type: ignore[valid-type]
+    bones: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Bones",
         type=BonePropertyGroup,
         description="Bones of the spring roots",
     )
-    collider_groups: CollectionProperty(  # type: ignore[valid-type]
+    collider_groups: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Collider Group",
         type=Vrm0SecondaryAnimationColliderGroupReferencePropertyGroup,
         description="Enabled collider Groups of springs",
     )
 
     # for UI
-    show_expanded: BoolProperty()  # type: ignore[valid-type]
-    show_expanded_bones: BoolProperty(  # type: ignore[valid-type]
+    show_expanded: BoolProperty()  # ty: ignore[invalid-type-form]
+    show_expanded_bones: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Bones"
     )
-    show_expanded_collider_groups: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_collider_groups: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Collider Groups"
     )
 
-    active_bone_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_collider_group_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_bone_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_collider_group_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     def fixup(self) -> None:
         armature_data = self.id_data
@@ -1595,34 +1580,31 @@ class Vrm0SecondaryAnimationGroupPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        comment: str  # type: ignore[no-redef]
-        stiffiness: float  # type: ignore[no-redef]
-        gravity_power: float  # type: ignore[no-redef]
-        gravity_dir: Sequence[float]  # type: ignore[no-redef]
-        drag_force: float  # type: ignore[no-redef]
+        comment: str
+        stiffiness: float
+        gravity_power: float
+        gravity_dir: Sequence[float]
+        drag_force: float
 
         @property
-        def center(self) -> BonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def center(self) -> BonePropertyGroup: ...
 
-        hit_radius: float  # type: ignore[no-redef]
+        hit_radius: float
 
         @property
-        def bones(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[BonePropertyGroup]: ...
+        def bones(self) -> CollectionPropertyProtocol[BonePropertyGroup]: ...
         @property
-        def collider_groups(  # type: ignore[no-redef]
+        def collider_groups(
             self,
         ) -> CollectionPropertyProtocol[
             Vrm0SecondaryAnimationColliderGroupReferencePropertyGroup
         ]: ...
 
-        show_expanded: bool  # type: ignore[no-redef]
-        show_expanded_bones: bool  # type: ignore[no-redef]
-        show_expanded_collider_groups: bool  # type: ignore[no-redef]
-        active_bone_index: int  # type: ignore[no-redef]
-        active_collider_group_index: int  # type: ignore[no-redef]
+        show_expanded: bool
+        show_expanded_bones: bool
+        show_expanded_collider_groups: bool
+        active_bone_index: int
+        active_collider_group_index: int
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_Meta.cs#L33-L149
@@ -1673,60 +1655,60 @@ class Vrm0MetaPropertyGroup(PropertyGroup):
         ("Other", "Other", "", "NONE", 8),
     )
 
-    title: StringProperty(  # type: ignore[valid-type]
+    title: StringProperty(  # ty: ignore[invalid-type-form]
         name="Title",
         description="Title of the avatar",
     )
-    version: StringProperty(  # type: ignore[valid-type]
+    version: StringProperty(  # ty: ignore[invalid-type-form]
         name="Version",
         description="Version of the avatar",
     )
-    author: StringProperty(  # type: ignore[valid-type]
+    author: StringProperty(  # ty: ignore[invalid-type-form]
         name="Author",
         description="Author of the avatar",
     )
-    contact_information: StringProperty(  # type: ignore[valid-type]
+    contact_information: StringProperty(  # ty: ignore[invalid-type-form]
         name="Contact Information",
         description="Contact Information about the avatar",
     )
-    reference: StringProperty(  # type: ignore[valid-type]
+    reference: StringProperty(  # ty: ignore[invalid-type-form]
         name="Reference",
         description="Referenced works about the avatar",
     )
-    allowed_user_name: EnumProperty(  # type: ignore[valid-type]
+    allowed_user_name: EnumProperty(  # ty: ignore[invalid-type-form]
         items=allowed_user_name_enum.items(),
         name="Allowed User",
         description="Allowed user of the avatar",
     )
-    violent_ussage_name: EnumProperty(  # type: ignore[valid-type]
+    violent_ussage_name: EnumProperty(  # ty: ignore[invalid-type-form]
         items=violent_ussage_name_enum.items(),
         name="Violent Usage",
         description="Violent usage of the avatar",
     )
-    sexual_ussage_name: EnumProperty(  # type: ignore[valid-type]
+    sexual_ussage_name: EnumProperty(  # ty: ignore[invalid-type-form]
         items=sexual_ussage_name_enum.items(),
         name="Sexual Usage",
         description="Sexual Usage of the avatar",
     )
-    commercial_ussage_name: EnumProperty(  # type: ignore[valid-type]
+    commercial_ussage_name: EnumProperty(  # ty: ignore[invalid-type-form]
         items=commercial_ussage_name_enum.items(),
         name="Commercial Usage",
         description="Commercial Usage of the avatar",
     )
-    other_permission_url: StringProperty(  # type: ignore[valid-type]
+    other_permission_url: StringProperty(  # ty: ignore[invalid-type-form]
         name="Other Permission URL",
         description="URL about other permissions of the avatar",
     )
-    license_name: EnumProperty(  # type: ignore[valid-type]
+    license_name: EnumProperty(  # ty: ignore[invalid-type-form]
         items=license_name_enum.items(),
         name="License",
         description="License of the avatar",
     )
-    other_license_url: StringProperty(  # type: ignore[valid-type]
+    other_license_url: StringProperty(  # ty: ignore[invalid-type-form]
         name="Other License URL",
         description="URL about other License of the avatar",
     )
-    texture: PointerProperty(  # type: ignore[valid-type]
+    texture: PointerProperty(  # ty: ignore[invalid-type-form]
         name="Thumbnail",
         type=Image,
         description="Thumbnail of the avatar",
@@ -1735,24 +1717,24 @@ class Vrm0MetaPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        title: str  # type: ignore[no-redef]
-        version: str  # type: ignore[no-redef]
-        author: str  # type: ignore[no-redef]
-        contact_information: str  # type: ignore[no-redef]
-        reference: str  # type: ignore[no-redef]
-        allowed_user_name: str  # type: ignore[no-redef]
-        violent_ussage_name: str  # type: ignore[no-redef]
-        sexual_ussage_name: str  # type: ignore[no-redef]
-        commercial_ussage_name: str  # type: ignore[no-redef]
-        other_permission_url: str  # type: ignore[no-redef]
-        license_name: str  # type: ignore[no-redef]
-        other_license_url: str  # type: ignore[no-redef]
-        texture: Optional[Image]  # type: ignore[no-redef]
+        title: str
+        version: str
+        author: str
+        contact_information: str
+        reference: str
+        allowed_user_name: str
+        violent_ussage_name: str
+        sexual_ussage_name: str
+        commercial_ussage_name: str
+        other_permission_url: str
+        license_name: str
+        other_license_url: str
+        texture: Optional[Image]
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_BlendShape.cs#L101-L106
 class Vrm0BlendShapeMasterPropertyGroup(PropertyGroup):
-    blend_shape_groups: CollectionProperty(  # type: ignore[valid-type]
+    blend_shape_groups: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Blend Shape Group",
         type=Vrm0BlendShapeGroupPropertyGroup,
     )
@@ -1765,40 +1747,40 @@ class Vrm0BlendShapeMasterPropertyGroup(PropertyGroup):
                 bind.mesh.restore_object_assignment(context)
 
     # for UI
-    active_blend_shape_group_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_blend_shape_group_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def blend_shape_groups(  # type: ignore[no-redef]
+        def blend_shape_groups(
             self,
         ) -> CollectionPropertyProtocol[Vrm0BlendShapeGroupPropertyGroup]: ...
 
-        active_blend_shape_group_index: int  # type: ignore[no-redef]
+        active_blend_shape_group_index: int
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_SecondaryAnimation.cs#L69-L78
 class Vrm0SecondaryAnimationPropertyGroup(PropertyGroup):
-    bone_groups: CollectionProperty(  # type: ignore[valid-type]
+    bone_groups: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Secondary Animation Groups",
         type=Vrm0SecondaryAnimationGroupPropertyGroup,
     )
-    collider_groups: CollectionProperty(  # type: ignore[valid-type]
+    collider_groups: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Collider Groups",
         type=Vrm0SecondaryAnimationColliderGroupPropertyGroup,
     )
 
     # for UI
-    show_expanded_bone_groups: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_bone_groups: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Spring Bone Groups",
     )
-    show_expanded_collider_groups: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_collider_groups: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Collider Groups",
     )
 
-    active_bone_group_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_collider_group_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_bone_group_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_collider_group_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     def fixup(self, armature_object: Optional[Object]) -> None:
         found_uuids = set[str]()
@@ -1825,41 +1807,41 @@ class Vrm0SecondaryAnimationPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def bone_groups(  # type: ignore[no-redef]
+        def bone_groups(
             self,
         ) -> CollectionPropertyProtocol[Vrm0SecondaryAnimationGroupPropertyGroup]: ...
         @property
-        def collider_groups(  # type: ignore[no-redef]
+        def collider_groups(
             self,
         ) -> CollectionPropertyProtocol[
             Vrm0SecondaryAnimationColliderGroupPropertyGroup
         ]: ...
 
-        show_expanded_bone_groups: bool  # type: ignore[no-redef]
-        show_expanded_collider_groups: bool  # type: ignore[no-redef]
-        active_bone_group_index: int  # type: ignore[no-redef]
-        active_collider_group_index: int  # type: ignore[no-redef]
+        show_expanded_bone_groups: bool
+        show_expanded_collider_groups: bool
+        active_bone_group_index: int
+        active_collider_group_index: int
 
 
 # https://github.com/vrm-c/UniVRM/blob/v0.91.1/Assets/VRM/Runtime/Format/glTF_VRM_extensions.cs#L8-L48
 class Vrm0PropertyGroup(PropertyGroup):
-    meta: PointerProperty(  # type: ignore[valid-type]
+    meta: PointerProperty(  # ty: ignore[invalid-type-form]
         name="VRM Meta",
         type=Vrm0MetaPropertyGroup,
     )
-    humanoid: PointerProperty(  # type: ignore[valid-type]
+    humanoid: PointerProperty(  # ty: ignore[invalid-type-form]
         name="VRM Humanoid",
         type=Vrm0HumanoidPropertyGroup,
     )
-    first_person: PointerProperty(  # type: ignore[valid-type]
+    first_person: PointerProperty(  # ty: ignore[invalid-type-form]
         name="VRM First Person",
         type=Vrm0FirstPersonPropertyGroup,
     )
-    blend_shape_master: PointerProperty(  # type: ignore[valid-type]
+    blend_shape_master: PointerProperty(  # ty: ignore[invalid-type-form]
         name="VRM Blend Shape Master",
         type=Vrm0BlendShapeMasterPropertyGroup,
     )
-    secondary_animation: PointerProperty(  # type: ignore[valid-type]
+    secondary_animation: PointerProperty(  # ty: ignore[invalid-type-form]
         name="VRM Secondary Animation",
         type=Vrm0SecondaryAnimationPropertyGroup,
     )
@@ -1867,23 +1849,15 @@ class Vrm0PropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def meta(self) -> Vrm0MetaPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def meta(self) -> Vrm0MetaPropertyGroup: ...
         @property
-        def humanoid(self) -> Vrm0HumanoidPropertyGroup:  # type: ignore[no-redef]
-            ...
+        def humanoid(self) -> Vrm0HumanoidPropertyGroup: ...
         @property
-        def first_person(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm0FirstPersonPropertyGroup: ...
+        def first_person(self) -> Vrm0FirstPersonPropertyGroup: ...
         @property
-        def blend_shape_master(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm0BlendShapeMasterPropertyGroup: ...
+        def blend_shape_master(self) -> Vrm0BlendShapeMasterPropertyGroup: ...
         @property
-        def secondary_animation(  # type: ignore[no-redef]
-            self,
-        ) -> Vrm0SecondaryAnimationPropertyGroup: ...
+        def secondary_animation(self) -> Vrm0SecondaryAnimationPropertyGroup: ...
 
 
 def clear_global_variables() -> None:

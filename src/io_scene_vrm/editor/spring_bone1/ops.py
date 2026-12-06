@@ -26,7 +26,7 @@ class VRM_OT_add_spring_bone1_collider(Operator):
     bl_description = "Add VRM 1.0 Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -44,7 +44,7 @@ class VRM_OT_add_spring_bone1_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_spring_bone1_collider(Operator):
@@ -53,11 +53,11 @@ class VRM_OT_remove_spring_bone1_collider(Operator):
     bl_description = "Remove VRM 0.x Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -112,8 +112,8 @@ class VRM_OT_remove_spring_bone1_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_index: int
 
 
 class VRM_OT_move_up_spring_bone1_collider_group(Operator):
@@ -122,11 +122,11 @@ class VRM_OT_move_up_spring_bone1_collider_group(Operator):
     bl_description = "Move Up VRM 1.0 Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -149,8 +149,8 @@ class VRM_OT_move_up_spring_bone1_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
 
 
 class VRM_OT_move_down_spring_bone1_collider_group(Operator):
@@ -159,11 +159,11 @@ class VRM_OT_move_down_spring_bone1_collider_group(Operator):
     bl_description = "Move Down VRM 1.0 Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -186,8 +186,8 @@ class VRM_OT_move_down_spring_bone1_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
 
 
 class VRM_OT_add_spring_bone1_spring(Operator):
@@ -196,7 +196,7 @@ class VRM_OT_add_spring_bone1_spring(Operator):
     bl_description = "Add VRM 1.0 Spring"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -214,7 +214,7 @@ class VRM_OT_add_spring_bone1_spring(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_spring_bone1_spring(Operator):
@@ -223,11 +223,11 @@ class VRM_OT_remove_spring_bone1_spring(Operator):
     bl_description = "Remove VRM 1.0 Spring"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -252,8 +252,8 @@ class VRM_OT_remove_spring_bone1_spring(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
 
 
 class VRM_OT_move_up_spring_bone1_spring(Operator):
@@ -262,11 +262,11 @@ class VRM_OT_move_up_spring_bone1_spring(Operator):
     bl_description = "Move Up VRM 1.0 Spring"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -290,8 +290,8 @@ class VRM_OT_move_up_spring_bone1_spring(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
 
 
 class VRM_OT_move_down_spring_bone1_spring(Operator):
@@ -300,11 +300,11 @@ class VRM_OT_move_down_spring_bone1_spring(Operator):
     bl_description = "Move Down VRM 1.0 Spring"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -328,8 +328,8 @@ class VRM_OT_move_down_spring_bone1_spring(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
 
 
 class VRM_OT_add_spring_bone1_collider_group(Operator):
@@ -338,7 +338,7 @@ class VRM_OT_add_spring_bone1_collider_group(Operator):
     bl_description = "Add VRM 1.0 Spring Bone Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -356,7 +356,7 @@ class VRM_OT_add_spring_bone1_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_remove_spring_bone1_collider_group(Operator):
@@ -365,11 +365,11 @@ class VRM_OT_remove_spring_bone1_collider_group(Operator):
     bl_description = "Remove VRM 1.0 Spring Bone Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -411,8 +411,8 @@ class VRM_OT_remove_spring_bone1_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
 
 
 class VRM_OT_move_up_spring_bone1_collider(Operator):
@@ -421,11 +421,11 @@ class VRM_OT_move_up_spring_bone1_collider(Operator):
     bl_description = "Move Up VRM 1.0 Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -449,8 +449,8 @@ class VRM_OT_move_up_spring_bone1_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_index: int
 
 
 class VRM_OT_move_down_spring_bone1_collider(Operator):
@@ -459,11 +459,11 @@ class VRM_OT_move_down_spring_bone1_collider(Operator):
     bl_description = "Move Down VRM 1.0 Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -487,8 +487,8 @@ class VRM_OT_move_down_spring_bone1_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_index: int
 
 
 class VRM_OT_add_spring_bone1_collider_group_collider(Operator):
@@ -497,11 +497,11 @@ class VRM_OT_add_spring_bone1_collider_group_collider(Operator):
     bl_description = "Add VRM 1.0 Spring Bone Collider Group Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -525,8 +525,8 @@ class VRM_OT_add_spring_bone1_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
 
 
 class VRM_OT_assign_spring_bone1_collider_group_collider(Operator):
@@ -535,13 +535,13 @@ class VRM_OT_assign_spring_bone1_collider_group_collider(Operator):
     bl_description = "Assign VRM 1.0 Spring Bone Collider Group Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_reference_path: StringProperty(  # type: ignore[valid-type]
+    collider_reference_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_uuid: StringProperty(  # type: ignore[valid-type]
+    collider_uuid: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -575,9 +575,9 @@ class VRM_OT_assign_spring_bone1_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        collider_reference_path: str  # type: ignore[no-redef]
-        collider_uuid: str  # type: ignore[no-redef]
+        armature_data_name: str
+        collider_reference_path: str
+        collider_uuid: str
 
 
 class VRM_OT_unassign_spring_bone1_collider_group_collider(Operator):
@@ -586,10 +586,10 @@ class VRM_OT_unassign_spring_bone1_collider_group_collider(Operator):
     bl_description = "Unassign VRM 1.0 Spring Bone Collider Group Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_reference_path: StringProperty(  # type: ignore[valid-type]
+    collider_reference_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -613,8 +613,8 @@ class VRM_OT_unassign_spring_bone1_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        collider_reference_path: str  # type: ignore[no-redef]
+        armature_data_name: str
+        collider_reference_path: str
 
 
 class VRM_OT_remove_spring_bone1_collider_group_collider(Operator):
@@ -623,15 +623,15 @@ class VRM_OT_remove_spring_bone1_collider_group_collider(Operator):
     bl_description = "Remove VRM 1.0 Spring Bone Collider Group Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -661,9 +661,9 @@ class VRM_OT_remove_spring_bone1_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
+        collider_index: int
 
 
 class VRM_OT_move_up_spring_bone1_collider_group_collider(Operator):
@@ -672,15 +672,15 @@ class VRM_OT_move_up_spring_bone1_collider_group_collider(Operator):
     bl_description = "Move Up VRM 1.0 Collider Group Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -706,9 +706,9 @@ class VRM_OT_move_up_spring_bone1_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
+        collider_index: int
 
 
 class VRM_OT_move_down_spring_bone1_collider_group_collider(Operator):
@@ -717,15 +717,15 @@ class VRM_OT_move_down_spring_bone1_collider_group_collider(Operator):
     bl_description = "Move Down VRM 1.0 Collider Group Collider"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    collider_index: IntProperty(  # type: ignore[valid-type]
+    collider_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -751,9 +751,9 @@ class VRM_OT_move_down_spring_bone1_collider_group_collider(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
-        collider_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        collider_group_index: int
+        collider_index: int
 
 
 class VRM_OT_add_spring_bone1_spring_collider_group(Operator):
@@ -762,11 +762,11 @@ class VRM_OT_add_spring_bone1_spring_collider_group(Operator):
     bl_description = "Add VRM 1.0 Spring Bone Spring Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -788,8 +788,8 @@ class VRM_OT_add_spring_bone1_spring_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
 
 
 class VRM_OT_assign_spring_bone1_spring_collider_group(Operator):
@@ -798,13 +798,13 @@ class VRM_OT_assign_spring_bone1_spring_collider_group(Operator):
     bl_description = "Assign VRM 1.0 Spring Bone Spring Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_group_reference_path: StringProperty(  # type: ignore[valid-type]
+    collider_group_reference_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_group_uuid: StringProperty(  # type: ignore[valid-type]
+    collider_group_uuid: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -839,9 +839,9 @@ class VRM_OT_assign_spring_bone1_spring_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        collider_group_reference_path: str  # type: ignore[no-redef]
-        collider_group_uuid: str  # type: ignore[no-redef]
+        armature_data_name: str
+        collider_group_reference_path: str
+        collider_group_uuid: str
 
 
 class VRM_OT_unassign_spring_bone1_spring_collider_group(Operator):
@@ -850,10 +850,10 @@ class VRM_OT_unassign_spring_bone1_spring_collider_group(Operator):
     bl_description = "Unassign VRM 1.0 Spring Bone Spring Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    collider_group_reference_path: StringProperty(  # type: ignore[valid-type]
+    collider_group_reference_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -878,8 +878,8 @@ class VRM_OT_unassign_spring_bone1_spring_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        collider_group_reference_path: str  # type: ignore[no-redef]
+        armature_data_name: str
+        collider_group_reference_path: str
 
 
 class VRM_OT_remove_spring_bone1_spring_collider_group(Operator):
@@ -888,15 +888,15 @@ class VRM_OT_remove_spring_bone1_spring_collider_group(Operator):
     bl_description = "Remove VRM 1.0 Spring Bone Spring Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -923,9 +923,9 @@ class VRM_OT_remove_spring_bone1_spring_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
+        collider_group_index: int
 
 
 class VRM_OT_move_up_spring_bone1_spring_collider_group(Operator):
@@ -934,15 +934,15 @@ class VRM_OT_move_up_spring_bone1_spring_collider_group(Operator):
     bl_description = "Move Up VRM 1.0 Spring Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -971,9 +971,9 @@ class VRM_OT_move_up_spring_bone1_spring_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
+        collider_group_index: int
 
 
 class VRM_OT_move_down_spring_bone1_spring_collider_group(Operator):
@@ -982,15 +982,15 @@ class VRM_OT_move_down_spring_bone1_spring_collider_group(Operator):
     bl_description = "Move Down VRM 1.0 Spring Collider Group"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    collider_group_index: IntProperty(  # type: ignore[valid-type]
+    collider_group_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1019,9 +1019,9 @@ class VRM_OT_move_down_spring_bone1_spring_collider_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
-        collider_group_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
+        collider_group_index: int
 
 
 class VRM_OT_add_spring_bone1_joint(Operator):
@@ -1030,15 +1030,15 @@ class VRM_OT_add_spring_bone1_joint(Operator):
     bl_description = "Add VRM 1.0 Spring Bone Spring Joint"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    guess_properties: BoolProperty(  # type: ignore[valid-type]
+    guess_properties: BoolProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1073,9 +1073,9 @@ class VRM_OT_add_spring_bone1_joint(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
-        guess_properties: bool  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
+        guess_properties: bool
 
 
 class VRM_OT_remove_spring_bone1_joint(Operator):
@@ -1084,15 +1084,15 @@ class VRM_OT_remove_spring_bone1_joint(Operator):
     bl_description = "Remove VRM 1.0 Spring Bone Spring Joint"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    joint_index: IntProperty(  # type: ignore[valid-type]
+    joint_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1119,9 +1119,9 @@ class VRM_OT_remove_spring_bone1_joint(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
-        joint_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
+        joint_index: int
 
 
 class VRM_OT_move_up_spring_bone1_joint(Operator):
@@ -1130,15 +1130,15 @@ class VRM_OT_move_up_spring_bone1_joint(Operator):
     bl_description = "Move Up VRM 1.0 Joint"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    joint_index: IntProperty(  # type: ignore[valid-type]
+    joint_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1165,9 +1165,9 @@ class VRM_OT_move_up_spring_bone1_joint(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
-        joint_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
+        joint_index: int
 
 
 class VRM_OT_move_down_spring_bone1_joint(Operator):
@@ -1176,15 +1176,15 @@ class VRM_OT_move_down_spring_bone1_joint(Operator):
     bl_description = "Move Down VRM 1.0 Joint"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
-    spring_index: IntProperty(  # type: ignore[valid-type]
+    spring_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
-    joint_index: IntProperty(  # type: ignore[valid-type]
+    joint_index: IntProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
         min=0,
     )
@@ -1211,9 +1211,9 @@ class VRM_OT_move_down_spring_bone1_joint(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
-        spring_index: int  # type: ignore[no-redef]
-        joint_index: int  # type: ignore[no-redef]
+        armature_object_name: str
+        spring_index: int
+        joint_index: int
 
 
 class VRM_OT_reset_spring_bone1_animation_state(Operator):
@@ -1222,7 +1222,7 @@ class VRM_OT_reset_spring_bone1_animation_state(Operator):
     bl_description = "Reset SpringBone Animation State"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1242,7 +1242,7 @@ class VRM_OT_reset_spring_bone1_animation_state(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_update_spring_bone1_animation(Operator):
@@ -1251,7 +1251,7 @@ class VRM_OT_update_spring_bone1_animation(Operator):
     bl_description = "Update SpringBone Animation"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    delta_time: FloatProperty(  # type: ignore[valid-type]
+    delta_time: FloatProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1265,7 +1265,7 @@ class VRM_OT_update_spring_bone1_animation(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        delta_time: float  # type: ignore[no-redef]
+        delta_time: float
 
 
 def _assign_spring_bone1_from_vrm0(
@@ -1418,7 +1418,7 @@ class VRM_OT_assign_spring_bone1_from_vrm0(Operator):
     bl_description = "Copy VRM 0.0 Spring Bone data to VRM 1.0 Spring Bone"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1428,7 +1428,7 @@ class VRM_OT_assign_spring_bone1_from_vrm0(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 def _assign_spring_bone1_from_mmd(
@@ -1625,7 +1625,7 @@ class VRM_OT_assign_spring_bone1_from_mmd(Operator):
     bl_description = "Copy MMD spring bone data to VRM 1.0 Spring Bone"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1635,7 +1635,7 @@ class VRM_OT_assign_spring_bone1_from_mmd(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 def assign_spring_bone1_automatically(
@@ -1666,7 +1666,7 @@ class VRM_OT_assign_spring_bone1_automatically(Operator):
     bl_description = "Assign Spring Bones automatically"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -1676,4 +1676,4 @@ class VRM_OT_assign_spring_bone1_automatically(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str

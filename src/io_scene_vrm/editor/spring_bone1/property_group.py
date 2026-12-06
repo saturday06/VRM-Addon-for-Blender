@@ -139,7 +139,7 @@ class SpringBone1ColliderShapeSpherePropertyGroup(PropertyGroup):
     def _update_radius(self, _context: Context) -> None:
         self.fallback_radius = self.radius
 
-    offset: FloatVectorProperty(  # type: ignore[valid-type]
+    offset: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         subtype="TRANSLATION",
         unit="LENGTH",
@@ -149,7 +149,7 @@ class SpringBone1ColliderShapeSpherePropertyGroup(PropertyGroup):
         update=_update_offset,
     )
 
-    radius: FloatProperty(  # type: ignore[valid-type]
+    radius: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Radius",
         min=0.0,
         default=0.0,
@@ -160,7 +160,7 @@ class SpringBone1ColliderShapeSpherePropertyGroup(PropertyGroup):
         update=_update_radius,
     )
 
-    fallback_offset: FloatVectorProperty(  # type: ignore[valid-type]
+    fallback_offset: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Fallback Sphere Offset",
         size=3,
         subtype="TRANSLATION",
@@ -168,7 +168,7 @@ class SpringBone1ColliderShapeSpherePropertyGroup(PropertyGroup):
         default=(0, 0, 0),
     )
 
-    fallback_radius: FloatProperty(  # type: ignore[valid-type]
+    fallback_radius: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Fallback Sphere Radius",
         min=0.0,
         default=0.0,
@@ -179,10 +179,10 @@ class SpringBone1ColliderShapeSpherePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        offset: Sequence[float]  # type: ignore[no-redef]
-        radius: float  # type: ignore[no-redef]
-        fallback_offset: Sequence[float]  # type: ignore[no-redef]
-        fallback_radius: float  # type: ignore[no-redef]
+        offset: Sequence[float]
+        radius: float
+        fallback_offset: Sequence[float]
+        fallback_radius: float
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.shape.schema.json#L28-L58
@@ -336,7 +336,7 @@ class SpringBone1ColliderShapeCapsulePropertyGroup(PropertyGroup):
     def _update_radius(self, _context: Context) -> None:
         self.fallback_radius = self.radius
 
-    offset: FloatVectorProperty(  # type: ignore[valid-type]
+    offset: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         subtype="TRANSLATION",
         unit="LENGTH",
@@ -346,7 +346,7 @@ class SpringBone1ColliderShapeCapsulePropertyGroup(PropertyGroup):
         update=_update_offset,
     )
 
-    radius: FloatProperty(  # type: ignore[valid-type]
+    radius: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Radius",
         min=0.0,
         default=0.0,
@@ -357,7 +357,7 @@ class SpringBone1ColliderShapeCapsulePropertyGroup(PropertyGroup):
         update=_update_radius,
     )
 
-    tail: FloatVectorProperty(  # type: ignore[valid-type]
+    tail: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         subtype="TRANSLATION",
         unit="LENGTH",
@@ -367,7 +367,7 @@ class SpringBone1ColliderShapeCapsulePropertyGroup(PropertyGroup):
         update=_update_tail,
     )
 
-    fallback_offset: FloatVectorProperty(  # type: ignore[valid-type]
+    fallback_offset: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Fallback Capsule Head",
         size=3,
         subtype="TRANSLATION",
@@ -375,7 +375,7 @@ class SpringBone1ColliderShapeCapsulePropertyGroup(PropertyGroup):
         default=(0, 0, 0),
     )
 
-    fallback_radius: FloatProperty(  # type: ignore[valid-type]
+    fallback_radius: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Fallback Capsule Radius",
         min=0.0,
         default=0.0,
@@ -383,7 +383,7 @@ class SpringBone1ColliderShapeCapsulePropertyGroup(PropertyGroup):
         unit="LENGTH",
     )
 
-    fallback_tail: FloatVectorProperty(  # type: ignore[valid-type]
+    fallback_tail: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Fallback Capsule Tail",
         size=3,
         subtype="TRANSLATION",
@@ -394,12 +394,12 @@ class SpringBone1ColliderShapeCapsulePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        offset: Sequence[float]  # type: ignore[no-redef]
-        radius: float  # type: ignore[no-redef]
-        tail: Sequence[float]  # type: ignore[no-redef]
-        fallback_offset: Sequence[float]  # type: ignore[no-redef]
-        fallback_radius: float  # type: ignore[no-redef]
-        fallback_tail: Sequence[float]  # type: ignore[no-redef]
+        offset: Sequence[float]
+        radius: float
+        tail: Sequence[float]
+        fallback_offset: Sequence[float]
+        fallback_radius: float
+        fallback_tail: Sequence[float]
 
 
 # https://github.com/vrm-c/vrm-specification/blob/9e8c886a2043639a3c166eb7cc93526be6313147/specification/VRMC_springBone_extended_collider-1.0/schema/VRMC_springBone_extended_collider.shape.schema.json#L9
@@ -418,12 +418,12 @@ class SpringBone1ExtendedColliderShapeSpherePropertyGroup(
             ),
         )
 
-    inside: BoolProperty()  # type: ignore[valid-type]
+    inside: BoolProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        inside: bool  # type: ignore[no-redef]
+        inside: bool
 
 
 # https://github.com/vrm-c/vrm-specification/blob/9e8c886a2043639a3c166eb7cc93526be6313147/specification/VRMC_springBone_extended_collider-1.0/schema/VRMC_springBone_extended_collider.shape.schema.json#L36
@@ -442,12 +442,12 @@ class SpringBone1ExtendedColliderShapeCapsulePropertyGroup(
             ),
         )
 
-    inside: BoolProperty()  # type: ignore[valid-type]
+    inside: BoolProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        inside: bool  # type: ignore[no-redef]
+        inside: bool
 
 
 # https://github.com/vrm-c/vrm-specification/blob/9e8c886a2043639a3c166eb7cc93526be6313147/specification/VRMC_springBone_extended_collider-1.0/schema/VRMC_springBone_extended_collider.shape.schema.json#L73
@@ -537,7 +537,7 @@ class SpringBone1ExtendedColliderShapePlanePropertyGroup(PropertyGroup):
         if bpy_object:
             set_rotation_without_mode_change(bpy_object, rotation)
 
-    offset: FloatVectorProperty(  # type: ignore[valid-type]
+    offset: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         subtype="TRANSLATION",
         unit="LENGTH",
@@ -546,7 +546,7 @@ class SpringBone1ExtendedColliderShapePlanePropertyGroup(PropertyGroup):
         set=_set_offset,
     )
 
-    normal: FloatVectorProperty(  # type: ignore[valid-type]
+    normal: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         size=3,
         default=(0, 0, 1),
         get=_get_normal,
@@ -556,16 +556,16 @@ class SpringBone1ExtendedColliderShapePlanePropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        offset: Sequence[float]  # type: ignore[no-redef]
-        normal: Sequence[float]  # type: ignore[no-redef]
+        offset: Sequence[float]
+        normal: Sequence[float]
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.shape.schema.json
 class SpringBone1ColliderShapePropertyGroup(PropertyGroup):
-    sphere: PointerProperty(  # type: ignore[valid-type]
+    sphere: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ColliderShapeSpherePropertyGroup
     )
-    capsule: PointerProperty(  # type: ignore[valid-type]
+    capsule: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ColliderShapeCapsulePropertyGroup
     )
 
@@ -573,24 +573,20 @@ class SpringBone1ColliderShapePropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def sphere(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ColliderShapeSpherePropertyGroup: ...
+        def sphere(self) -> SpringBone1ColliderShapeSpherePropertyGroup: ...
         @property
-        def capsule(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ColliderShapeCapsulePropertyGroup: ...
+        def capsule(self) -> SpringBone1ColliderShapeCapsulePropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/9e8c886a2043639a3c166eb7cc93526be6313147/specification/VRMC_springBone_extended_collider-1.0/schema/VRMC_springBone_extended_collider.shape.schema.json
 class SpringBone1ExtendedColliderShapePropertyGroup(PropertyGroup):
-    sphere: PointerProperty(  # type: ignore[valid-type]
+    sphere: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ExtendedColliderShapeSpherePropertyGroup
     )
-    capsule: PointerProperty(  # type: ignore[valid-type]
+    capsule: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ExtendedColliderShapeCapsulePropertyGroup
     )
-    plane: PointerProperty(  # type: ignore[valid-type]
+    plane: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ExtendedColliderShapePlanePropertyGroup
     )
 
@@ -598,17 +594,11 @@ class SpringBone1ExtendedColliderShapePropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def sphere(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ExtendedColliderShapeSpherePropertyGroup: ...
+        def sphere(self) -> SpringBone1ExtendedColliderShapeSpherePropertyGroup: ...
         @property
-        def capsule(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ExtendedColliderShapeCapsulePropertyGroup: ...
+        def capsule(self) -> SpringBone1ExtendedColliderShapeCapsulePropertyGroup: ...
         @property
-        def plane(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ExtendedColliderShapePlanePropertyGroup: ...
+        def plane(self) -> SpringBone1ExtendedColliderShapePlanePropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/9e8c886a2043639a3c166eb7cc93526be6313147/specification/VRMC_springBone_extended_collider-1.0/schema/VRMC_springBone_extended_collider.schema.json
@@ -622,17 +612,17 @@ class SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup(PropertyGroup):
         )
         collider.reset_bpy_object(context, armature)
 
-    enabled: BoolProperty(  # type: ignore[valid-type]
+    enabled: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Extended Collider",
         update=_update_shape_type,
     )
 
-    automatic_fallback_generation: BoolProperty(  # type: ignore[valid-type]
+    automatic_fallback_generation: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Automatic Fallback Generation",
         default=True,
     )
 
-    shape: PointerProperty(  # type: ignore[valid-type]
+    shape: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ExtendedColliderShapePropertyGroup
     )
 
@@ -649,7 +639,7 @@ class SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup(PropertyGroup):
         ("extendedPlane", "Plane", "", "NONE", 2),
     )
 
-    shape_type: EnumProperty(  # type: ignore[valid-type]
+    shape_type: EnumProperty(  # ty: ignore[invalid-type-form]
         items=shape_type_enum.items(),
         name="Shape",
         update=_update_shape_type,
@@ -658,19 +648,17 @@ class SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        enabled: bool  # type: ignore[no-redef]
-        automatic_fallback_generation: bool  # type: ignore[no-redef]
+        enabled: bool
+        automatic_fallback_generation: bool
 
         @property
-        def shape(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ExtendedColliderShapePropertyGroup: ...
+        def shape(self) -> SpringBone1ExtendedColliderShapePropertyGroup: ...
 
-        shape_type: str  # type: ignore[no-redef]
+        shape_type: str
 
 
 class SpringBone1ColliderExtensionsPropertyGroup(PropertyGroup):
-    vrmc_spring_bone_extended_collider: PointerProperty(  # type: ignore[valid-type]
+    vrmc_spring_bone_extended_collider: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup
     )
 
@@ -678,7 +666,7 @@ class SpringBone1ColliderExtensionsPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def vrmc_spring_bone_extended_collider(  # type: ignore[no-redef]
+        def vrmc_spring_bone_extended_collider(
             self,
         ) -> SpringBone1VrmcSpringBoneExtendedColliderPropertyGroup: ...
 
@@ -692,15 +680,15 @@ class SpringBone1ColliderPropertyGroup(PropertyGroup):
             return ""
         return bpy_object.name
 
-    node: PointerProperty(  # type: ignore[valid-type]
+    node: PointerProperty(  # ty: ignore[invalid-type-form]
         type=BonePropertyGroup,
         name="Bone",
     )
-    shape: PointerProperty(type=SpringBone1ColliderShapePropertyGroup)  # type: ignore[valid-type]
-    extensions: PointerProperty(type=SpringBone1ColliderExtensionsPropertyGroup)  # type: ignore[valid-type]
+    shape: PointerProperty(type=SpringBone1ColliderShapePropertyGroup)  # ty: ignore[invalid-type-form]
+    extensions: PointerProperty(type=SpringBone1ColliderExtensionsPropertyGroup)  # ty: ignore[invalid-type-form]
 
     # for UI
-    show_expanded: BoolProperty()  # type: ignore[valid-type]
+    show_expanded: BoolProperty()  # ty: ignore[invalid-type-form]
 
     (
         shape_type_enum,
@@ -798,13 +786,13 @@ class SpringBone1ColliderPropertyGroup(PropertyGroup):
         ):
             self.reset_bpy_object(context, self.bpy_object.parent)
 
-    shape_type: EnumProperty(  # type: ignore[valid-type]
+    shape_type: EnumProperty(  # ty: ignore[invalid-type-form]
         items=shape_type_enum.items(),
         name="Shape",
         update=_update_shape_type,
     )
 
-    ui_collider_type: EnumProperty(  # type: ignore[valid-type]
+    ui_collider_type: EnumProperty(  # ty: ignore[invalid-type-form]
         items=ui_collider_type_enum.items(),
         name="Collider Type",
         get=_get_ui_collider_type,
@@ -812,12 +800,12 @@ class SpringBone1ColliderPropertyGroup(PropertyGroup):
     )
 
     # for View3D
-    bpy_object: PointerProperty(  # type: ignore[valid-type]
+    bpy_object: PointerProperty(  # ty: ignore[invalid-type-form]
         type=Object
     )
 
     # for references
-    uuid: StringProperty()  # type: ignore[valid-type]
+    uuid: StringProperty()  # ty: ignore[invalid-type-form]
 
     def reset_bpy_object(self, context: Context, armature: Object) -> None:
         armature_data = armature.data
@@ -906,22 +894,17 @@ class SpringBone1ColliderPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def node(self) -> BonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def node(self) -> BonePropertyGroup: ...
         @property
-        def shape(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ColliderShapePropertyGroup: ...
+        def shape(self) -> SpringBone1ColliderShapePropertyGroup: ...
         @property
-        def extensions(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1ColliderExtensionsPropertyGroup: ...
+        def extensions(self) -> SpringBone1ColliderExtensionsPropertyGroup: ...
 
-        show_expanded: bool  # type: ignore[no-redef]
-        shape_type: str  # type: ignore[no-redef]
-        ui_collider_type: str  # type: ignore[no-redef]
-        bpy_object: Optional[Object]  # type: ignore[no-redef]
-        uuid: str  # type: ignore[no-redef]
+        show_expanded: bool
+        shape_type: str
+        ui_collider_type: str
+        bpy_object: Optional[Object]
+        uuid: str
 
 
 class SpringBone1ColliderReferencePropertyGroup(PropertyGroup):
@@ -951,12 +934,12 @@ class SpringBone1ColliderReferencePropertyGroup(PropertyGroup):
                 return
         self.collider_uuid = ""
 
-    collider_uuid: StringProperty(update=_update_collider_uuid)  # type: ignore[valid-type]
+    collider_uuid: StringProperty(update=_update_collider_uuid)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        collider_uuid: str  # type: ignore[no-redef]
+        collider_uuid: str
 
 
 # https://github.com/vrm-c/vrm-specification/blob/f2d8f158297fc883aef9c3071ca68fbe46b03f45/specification/0.0/schema/vrm.secondaryanimation.collidergroup.schema.json
@@ -975,13 +958,13 @@ class SpringBone1ColliderGroupPropertyGroup(PropertyGroup):
             vrm_name = str(vrm_name)
         self["vrm_name"] = vrm_name
 
-    vrm_name: StringProperty(  # type: ignore[valid-type]
+    vrm_name: StringProperty(  # ty: ignore[invalid-type-form]
         name="Name",
         get=_get_vrm_name,
         set=_set_vrm_name,
     )
 
-    colliders: CollectionProperty(  # type: ignore[valid-type]
+    colliders: CollectionProperty(  # ty: ignore[invalid-type-form]
         name="Colliders",
         type=SpringBone1ColliderReferencePropertyGroup,
     )
@@ -1009,41 +992,41 @@ class SpringBone1ColliderGroupPropertyGroup(PropertyGroup):
             collider_reference.collider_uuid = ""
 
     # for UI
-    show_expanded: BoolProperty()  # type: ignore[valid-type]
-    active_collider_index: IntProperty(min=0)  # type: ignore[valid-type]
+    show_expanded: BoolProperty()  # ty: ignore[invalid-type-form]
+    active_collider_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     # for reference
     # When copying objects, there may be multiple objects with the same uuid
-    uuid: StringProperty()  # type: ignore[valid-type]
+    uuid: StringProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        vrm_name: str  # type: ignore[no-redef]
+        vrm_name: str
 
         @property
-        def colliders(  # type: ignore[no-redef]
+        def colliders(
             self,
         ) -> CollectionPropertyProtocol[SpringBone1ColliderReferencePropertyGroup]: ...
 
-        show_expanded: bool  # type: ignore[no-redef]
-        active_collider_index: int  # type: ignore[no-redef]
-        uuid: str  # type: ignore[no-redef]
+        show_expanded: bool
+        active_collider_index: int
+        uuid: str
 
 
 # https://github.com/vrm-c/vrm-specification/tree/993a90a5bda9025f3d9e2923ad6dea7506f88553/specification/VRMC_springBone-1.0#initialization
 class SpringBone1JointAnimationStatePropertyGroup(PropertyGroup):
-    initialized_as_tail: BoolProperty()  # type: ignore[valid-type]
+    initialized_as_tail: BoolProperty()  # ty: ignore[invalid-type-form]
 
-    previous_world_translation: FloatVectorProperty(size=3)  # type: ignore[valid-type]
-    current_world_translation: FloatVectorProperty(size=3)  # type: ignore[valid-type]
+    previous_world_translation: FloatVectorProperty(size=3)  # ty: ignore[invalid-type-form]
+    current_world_translation: FloatVectorProperty(size=3)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        initialized_as_tail: bool  # type: ignore[no-redef]
-        previous_world_translation: Sequence[float]  # type: ignore[no-redef]
-        current_world_translation: Sequence[float]  # type: ignore[no-redef]
+        initialized_as_tail: bool
+        previous_world_translation: Sequence[float]
+        current_world_translation: Sequence[float]
 
 
 class SpringBone1VrmcSpringBoneLimitPropertyGroup(PropertyGroup):
@@ -1074,39 +1057,39 @@ class SpringBone1VrmcSpringBoneLimitPropertyGroup(PropertyGroup):
         ),
     )
 
-    limit_type: EnumProperty(  # type: ignore[valid-type]
+    limit_type: EnumProperty(  # ty: ignore[invalid-type-form]
         items=limit_type_enum.items(),
         name="Limit Type",
     )
-    cone_angle: FloatProperty(  # type: ignore[valid-type]
+    cone_angle: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Angle",
         subtype="ANGLE",
         min=0.0,
         max=math.pi,
         default=math.pi,
     )
-    hinge_angle: FloatProperty(  # type: ignore[valid-type]
+    hinge_angle: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Angle",
         subtype="ANGLE",
         min=0.0,
         max=math.pi,
         default=math.pi,
     )
-    spherical_pitch: FloatProperty(  # type: ignore[valid-type]
+    spherical_pitch: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Pitch",
         subtype="ANGLE",
         min=0.0,
         max=math.pi,
         default=math.pi,
     )
-    spherical_yaw: FloatProperty(  # type: ignore[valid-type]
+    spherical_yaw: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Yaw",
         subtype="ANGLE",
         min=0.0,
         max=math.pi / 2.0,
         default=math.pi / 2.0,
     )
-    rotation: FloatVectorProperty(  # type: ignore[valid-type]
+    rotation: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Rotation",
         description="Relative rotation as a W, X, Y, Z quaternion",
         size=4,
@@ -1134,36 +1117,36 @@ class SpringBone1VrmcSpringBoneLimitPropertyGroup(PropertyGroup):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        limit_type: str  # type: ignore[no-redef]
-        cone_angle: float  # type: ignore[no-redef]
-        hinge_angle: float  # type: ignore[no-redef]
-        spherical_pitch: float  # type: ignore[no-redef]
-        spherical_yaw: float  # type: ignore[no-redef]
-        rotation: Sequence[float]  # type: ignore[no-redef]
+        limit_type: str
+        cone_angle: float
+        hinge_angle: float
+        spherical_pitch: float
+        spherical_yaw: float
+        rotation: Sequence[float]
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.joint.schema.json
 class SpringBone1JointPropertyGroup(PropertyGroup):
-    node: PointerProperty(  # type: ignore[valid-type]
+    node: PointerProperty(  # ty: ignore[invalid-type-form]
         type=BonePropertyGroup,
         name="Bone",
     )
 
-    hit_radius: FloatProperty(  # type: ignore[valid-type]
+    hit_radius: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Joint Radius",
         min=0.0,
         default=0.0,
         soft_max=0.5,
     )
 
-    stiffness: FloatProperty(  # type: ignore[valid-type]
+    stiffness: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Stiffness Force",
         min=0.0,
         default=1.0,
         soft_max=4.0,
     )
 
-    gravity_power: FloatProperty(  # type: ignore[valid-type]
+    gravity_power: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Gravity Power",
         min=0.0,
         default=0.0,
@@ -1178,7 +1161,7 @@ class SpringBone1JointPropertyGroup(PropertyGroup):
         elif (gravity_dir - normalized_gravity_dir).length > 0.0001:
             self.gravity_dir = normalized_gravity_dir
 
-    gravity_dir: FloatVectorProperty(  # type: ignore[valid-type]
+    gravity_dir: FloatVectorProperty(  # ty: ignore[invalid-type-form]
         name="Gravity Dir",
         size=3,
         min=-1,
@@ -1188,47 +1171,44 @@ class SpringBone1JointPropertyGroup(PropertyGroup):
         update=_update_gravity_dir,
     )
 
-    drag_force: FloatProperty(  # type: ignore[valid-type]
+    drag_force: FloatProperty(  # ty: ignore[invalid-type-form]
         name="Drag Force",
         default=0.5,
         min=0,
         max=1.0,
     )
 
-    animation_state: PointerProperty(  # type: ignore[valid-type]
+    animation_state: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1JointAnimationStatePropertyGroup,
     )
 
-    vrmc_spring_bone_limit: PointerProperty(  # type: ignore[valid-type]
+    vrmc_spring_bone_limit: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1VrmcSpringBoneLimitPropertyGroup,
     )
 
     # for UI
-    show_expanded: BoolProperty()  # type: ignore[valid-type]
+    show_expanded: BoolProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def node(self) -> BonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def node(self) -> BonePropertyGroup: ...
 
-        hit_radius: float  # type: ignore[no-redef]
-        stiffness: float  # type: ignore[no-redef]
-        gravity_power: float  # type: ignore[no-redef]
-        gravity_dir: Sequence[float]  # type: ignore[no-redef]
-        drag_force: float  # type: ignore[no-redef]
+        hit_radius: float
+        stiffness: float
+        gravity_power: float
+        gravity_dir: Sequence[float]
+        drag_force: float
 
         @property
-        def animation_state(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1JointAnimationStatePropertyGroup: ...
+        def animation_state(self) -> SpringBone1JointAnimationStatePropertyGroup: ...
         @property
-        def vrmc_spring_bone_limit(  # type: ignore[no-redef]
+        def vrmc_spring_bone_limit(
             self,
         ) -> SpringBone1VrmcSpringBoneLimitPropertyGroup: ...
 
-        show_expanded: bool  # type: ignore[no-redef]
+        show_expanded: bool
 
 
 class SpringBone1ColliderGroupReferencePropertyGroup(PropertyGroup):
@@ -1260,24 +1240,24 @@ class SpringBone1ColliderGroupReferencePropertyGroup(PropertyGroup):
 
         self.collider_group_uuid = ""
 
-    collider_group_uuid: StringProperty(update=_update_collider_group_uuid)  # type: ignore[valid-type]
+    collider_group_uuid: StringProperty(update=_update_collider_group_uuid)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        collider_group_uuid: str  # type: ignore[no-redef]
+        collider_group_uuid: str
 
 
 class SpringBone1SpringAnimationStatePropertyGroup(PropertyGroup):
-    use_center_space: BoolProperty()  # type: ignore[valid-type]
+    use_center_space: BoolProperty()  # ty: ignore[invalid-type-form]
 
-    previous_center_world_translation: FloatVectorProperty(size=3)  # type: ignore[valid-type]
+    previous_center_world_translation: FloatVectorProperty(size=3)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        use_center_space: bool  # type: ignore[no-redef]
-        previous_center_world_translation: Sequence[float]  # type: ignore[no-redef]
+        use_center_space: bool
+        previous_center_world_translation: Sequence[float]
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.spring.schema.json
@@ -1292,16 +1272,16 @@ class SpringBone1SpringPropertyGroup(PropertyGroup):
         self.active_collider_group_index = len(self.collider_groups) - 1
         return collider_group
 
-    vrm_name: StringProperty(  # type: ignore[valid-type]
+    vrm_name: StringProperty(  # ty: ignore[invalid-type-form]
         name="Name"
     )
-    joints: CollectionProperty(  # type: ignore[valid-type]
+    joints: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1JointPropertyGroup
     )
-    collider_groups: CollectionProperty(  # type: ignore[valid-type]
+    collider_groups: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ColliderGroupReferencePropertyGroup,
     )
-    center: PointerProperty(  # type: ignore[valid-type]
+    center: PointerProperty(  # ty: ignore[invalid-type-form]
         type=BonePropertyGroup,
     )
 
@@ -1330,50 +1310,47 @@ class SpringBone1SpringPropertyGroup(PropertyGroup):
             collider_group_reference.collider_group_uuid = ""
 
     # for UI
-    show_expanded: BoolProperty()  # type: ignore[valid-type]
-    show_expanded_bones: BoolProperty(  # type: ignore[valid-type]
+    show_expanded: BoolProperty()  # ty: ignore[invalid-type-form]
+    show_expanded_bones: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Bones"
     )
-    show_expanded_collider_groups: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_collider_groups: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Collider Groups"
     )
 
-    active_joint_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_collider_group_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_joint_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_collider_group_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
-    animation_state: PointerProperty(  # type: ignore[valid-type]
+    animation_state: PointerProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1SpringAnimationStatePropertyGroup
     )
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        vrm_name: str  # type: ignore[no-redef]
+        vrm_name: str
 
         @property
-        def joints(  # type: ignore[no-redef]
+        def joints(
             self,
         ) -> CollectionPropertyProtocol[SpringBone1JointPropertyGroup]: ...
         @property
-        def collider_groups(  # type: ignore[no-redef]
+        def collider_groups(
             self,
         ) -> CollectionPropertyProtocol[
             SpringBone1ColliderGroupReferencePropertyGroup
         ]: ...
         @property
-        def center(self) -> BonePropertyGroup:  # type: ignore[no-redef]
-            ...
+        def center(self) -> BonePropertyGroup: ...
 
-        show_expanded: bool  # type: ignore[no-redef]
-        show_expanded_bones: bool  # type: ignore[no-redef]
-        show_expanded_collider_groups: bool  # type: ignore[no-redef]
-        active_joint_index: int  # type: ignore[no-redef]
-        active_collider_group_index: int  # type: ignore[no-redef]
+        show_expanded: bool
+        show_expanded_bones: bool
+        show_expanded_collider_groups: bool
+        active_joint_index: int
+        active_collider_group_index: int
 
         @property
-        def animation_state(  # type: ignore[no-redef]
-            self,
-        ) -> SpringBone1SpringAnimationStatePropertyGroup: ...
+        def animation_state(self) -> SpringBone1SpringAnimationStatePropertyGroup: ...
 
 
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.schema.json
@@ -1401,13 +1378,13 @@ class SpringBone1SpringBonePropertyGroup(PropertyGroup):
         self.active_spring_index = len(self.springs) - 1
         return spring
 
-    colliders: CollectionProperty(  # type: ignore[valid-type]
+    colliders: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ColliderPropertyGroup,
     )
-    collider_groups: CollectionProperty(  # type: ignore[valid-type]
+    collider_groups: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1ColliderGroupPropertyGroup,
     )
-    springs: CollectionProperty(  # type: ignore[valid-type]
+    springs: CollectionProperty(  # ty: ignore[invalid-type-form]
         type=SpringBone1SpringPropertyGroup,
     )
 
@@ -1416,7 +1393,7 @@ class SpringBone1SpringBonePropertyGroup(PropertyGroup):
             for joint in spring.joints:
                 joint.animation_state.initialized_as_tail = False
 
-    enable_animation: BoolProperty(  # type: ignore[valid-type]
+    enable_animation: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Enable Animation",
         update=_update_enable_animation,
     )
@@ -1462,46 +1439,46 @@ class SpringBone1SpringBonePropertyGroup(PropertyGroup):
         for spring in self.springs:
             spring.fixup()
 
-    initial_automatic_spring_bone_assignment: BoolProperty(  # type: ignore[valid-type]
+    initial_automatic_spring_bone_assignment: BoolProperty(  # ty: ignore[invalid-type-form]
         default=True,
     )
 
     # for UI
-    show_expanded_colliders: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_colliders: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Spring Bone Colliders"
     )
-    show_expanded_collider_groups: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_collider_groups: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Spring Bone Collider Groups"
     )
-    show_expanded_springs: BoolProperty(  # type: ignore[valid-type]
+    show_expanded_springs: BoolProperty(  # ty: ignore[invalid-type-form]
         name="Spring Bone Springs"
     )
 
-    active_collider_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_collider_group_index: IntProperty(min=0)  # type: ignore[valid-type]
-    active_spring_index: IntProperty(min=0)  # type: ignore[valid-type]
+    active_collider_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_collider_group_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
+    active_spring_index: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def colliders(  # type: ignore[no-redef]
+        def colliders(
             self,
         ) -> CollectionPropertyProtocol[SpringBone1ColliderPropertyGroup]: ...
         @property
-        def collider_groups(  # type: ignore[no-redef]
+        def collider_groups(
             self,
         ) -> CollectionPropertyProtocol[SpringBone1ColliderGroupPropertyGroup]: ...
         @property
-        def springs(  # type: ignore[no-redef]
+        def springs(
             self,
         ) -> CollectionPropertyProtocol[SpringBone1SpringPropertyGroup]: ...
 
-        enable_animation: bool  # type: ignore[no-redef]
-        initial_automatic_spring_bone_assignment: bool  # type: ignore[no-redef]
-        show_expanded_colliders: bool  # type: ignore[no-redef]
-        show_expanded_collider_groups: bool  # type: ignore[no-redef]
-        show_expanded_springs: bool  # type: ignore[no-redef]
-        active_collider_index: int  # type: ignore[no-redef]
-        active_collider_group_index: int  # type: ignore[no-redef]
-        active_spring_index: int  # type: ignore[no-redef]
+        enable_animation: bool
+        initial_automatic_spring_bone_assignment: bool
+        show_expanded_colliders: bool
+        show_expanded_collider_groups: bool
+        show_expanded_springs: bool
+        active_collider_index: int
+        active_collider_group_index: int
+        active_spring_index: int

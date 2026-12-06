@@ -63,10 +63,10 @@ uv run python -c "import io_scene_vrm; io_scene_vrm.register(); io_scene_vrm.unr
 git ls-files -z "*.sh" | xargs -0 shellcheck
 git ls-files -z "*.py" "*.pyi" | xargs -0 uv run ruff check
 uv run codespell
+uv run ty check
 git ls-files -z "*.sh" | xargs -0 shfmt -d
 vp install
 vp lint --deny-warnings
-vp run pyright
 vp run vrm-validator
 validate_vrm_validator_works_correctly
 : ----- OK ----- : +

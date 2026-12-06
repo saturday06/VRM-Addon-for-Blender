@@ -40,7 +40,7 @@ class VRM_OT_simplify_vroid_bones(Operator):
     bl_description = "Make VRoid bone names editable for X-axis mirroring."
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -65,7 +65,7 @@ class VRM_OT_simplify_vroid_bones(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_save_human_bone_mappings(Operator, ExportHelper):
@@ -75,7 +75,7 @@ class VRM_OT_save_human_bone_mappings(Operator, ExportHelper):
     bl_options: ClassVar = {"REGISTER"}
 
     filename_ext = ".json"
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         default="*.json",
         options={"HIDDEN"},
     )
@@ -115,7 +115,7 @@ class VRM_OT_save_human_bone_mappings(Operator, ExportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filter_glob: str  # type: ignore[no-redef]
+        filter_glob: str
 
 
 class VRM_OT_load_human_bone_mappings(Operator, ImportHelper):
@@ -125,7 +125,7 @@ class VRM_OT_load_human_bone_mappings(Operator, ImportHelper):
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
     filename_ext = ".json"
-    filter_glob: StringProperty(  # type: ignore[valid-type]
+    filter_glob: StringProperty(  # ty: ignore[invalid-type-form]
         default="*.json",
         options={"HIDDEN"},
     )
@@ -172,7 +172,7 @@ class VRM_OT_load_human_bone_mappings(Operator, ImportHelper):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        filter_glob: str  # type: ignore[no-redef]
+        filter_glob: str
 
 
 class VRM_OT_open_url_in_web_browser(Operator):
@@ -181,7 +181,7 @@ class VRM_OT_open_url_in_web_browser(Operator):
     bl_description = "Open the URL in the default web browser."
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    url: StringProperty(  # type: ignore[valid-type]
+    url: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -208,7 +208,7 @@ class VRM_OT_open_url_in_web_browser(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        url: str  # type: ignore[no-redef]
+        url: str
 
 
 class VRM_OT_show_blend_file_compatibility_warning(Operator):
@@ -217,8 +217,8 @@ class VRM_OT_show_blend_file_compatibility_warning(Operator):
     bl_description = "Show blend file compatibility warning."
     bl_options: ClassVar = {"REGISTER"}
 
-    file_version: StringProperty(options={"HIDDEN"})  # type: ignore[valid-type]
-    app_version: StringProperty(options={"HIDDEN"})  # type: ignore[valid-type]
+    file_version: StringProperty(options={"HIDDEN"})  # ty: ignore[invalid-type-form]
+    app_version: StringProperty(options={"HIDDEN"})  # ty: ignore[invalid-type-form]
 
     def execute(self, _context: Context) -> set[str]:
         return {"FINISHED"}
@@ -254,8 +254,8 @@ class VRM_OT_show_blend_file_compatibility_warning(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        file_version: str  # type: ignore[no-redef]
-        app_version: str  # type: ignore[no-redef]
+        file_version: str
+        app_version: str
 
 
 class VRM_OT_show_blend_file_addon_compatibility_warning(Operator):
@@ -264,8 +264,8 @@ class VRM_OT_show_blend_file_addon_compatibility_warning(Operator):
     bl_description = "Show blend file and VRM add-on compatibility warning."
     bl_options: ClassVar = {"REGISTER"}
 
-    file_addon_version: StringProperty(options={"HIDDEN"})  # type: ignore[valid-type]
-    installed_addon_version: StringProperty(options={"HIDDEN"})  # type: ignore[valid-type]
+    file_addon_version: StringProperty(options={"HIDDEN"})  # ty: ignore[invalid-type-form]
+    installed_addon_version: StringProperty(options={"HIDDEN"})  # ty: ignore[invalid-type-form]
 
     def execute(self, _context: Context) -> set[str]:
         return {"FINISHED"}
@@ -295,8 +295,8 @@ class VRM_OT_show_blend_file_addon_compatibility_warning(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        file_addon_version: str  # type: ignore[no-redef]
-        installed_addon_version: str  # type: ignore[no-redef]
+        file_addon_version: str
+        installed_addon_version: str
 
 
 __Operator = TypeVar("__Operator", bound=Operator)
@@ -346,7 +346,7 @@ class VRM_OT_apply_humanoid_t_pose(Operator):
     bl_description = "Apply the selected VRM T-Pose"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -372,7 +372,7 @@ class VRM_OT_apply_humanoid_t_pose(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_make_estimated_humanoid_t_pose(Operator):
@@ -381,7 +381,7 @@ class VRM_OT_make_estimated_humanoid_t_pose(Operator):
     bl_description = "Create VRM estimated humanoid T-pose."
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_object_name: StringProperty(  # type: ignore[valid-type]
+    armature_object_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -396,7 +396,7 @@ class VRM_OT_make_estimated_humanoid_t_pose(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 class VRM_OT_assign_bone_to_bone_property_group(Operator):
@@ -405,13 +405,13 @@ class VRM_OT_assign_bone_to_bone_property_group(Operator):
     bl_description = "Assign selected bone to the bone property group."
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    bone_property_group_path: StringProperty(  # type: ignore[valid-type]
+    bone_property_group_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    bone_name: StringProperty(  # type: ignore[valid-type]
+    bone_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -432,9 +432,9 @@ class VRM_OT_assign_bone_to_bone_property_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        bone_property_group_path: str  # type: ignore[no-redef]
-        bone_name: str  # type: ignore[no-redef]
+        armature_data_name: str
+        bone_property_group_path: str
+        bone_name: str
 
 
 class VRM_OT_unassign_bone_to_bone_property_group(Operator):
@@ -443,10 +443,10 @@ class VRM_OT_unassign_bone_to_bone_property_group(Operator):
     bl_description = "Unassign selected bone."
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    armature_data_name: StringProperty(  # type: ignore[valid-type]
+    armature_data_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
-    bone_property_group_path: StringProperty(  # type: ignore[valid-type]
+    bone_property_group_path: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"},
     )
 
@@ -467,5 +467,5 @@ class VRM_OT_unassign_bone_to_bone_property_group(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        armature_data_name: str  # type: ignore[no-redef]
-        bone_property_group_path: str  # type: ignore[no-redef]
+        armature_data_name: str
+        bone_property_group_path: str

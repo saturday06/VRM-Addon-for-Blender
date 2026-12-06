@@ -27,17 +27,17 @@ class ICYP_OT_make_armature(Operator):
     bl_description = "make armature and simple setup for VRM export"
     bl_options: ClassVar = {"REGISTER", "UNDO"}
 
-    skip_heavy_armature_setup: BoolProperty(  # type: ignore[valid-type]
+    skip_heavy_armature_setup: BoolProperty(  # ty: ignore[invalid-type-form]
         default=False,
         options={"HIDDEN"},
     )
 
-    wip_with_template_mesh: BoolProperty(  # type: ignore[valid-type]
+    wip_with_template_mesh: BoolProperty(  # ty: ignore[invalid-type-form]
         default=False
     )
 
     # Height in meters
-    tall: FloatProperty(  # type: ignore[valid-type]
+    tall: FloatProperty(  # ty: ignore[invalid-type-form]
         default=1.70,
         min=0.3,
         step=1,
@@ -45,14 +45,14 @@ class ICYP_OT_make_armature(Operator):
     )
 
     # Head-to-body ratio
-    head_ratio: FloatProperty(  # type: ignore[valid-type]
+    head_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=8.0,
         min=4,
         step=5,
         description="height per heads",
     )
 
-    head_width_ratio: FloatProperty(  # type: ignore[valid-type]
+    head_width_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=2 / 3,
         min=0.3,
         max=1.2,
@@ -61,24 +61,24 @@ class ICYP_OT_make_armature(Operator):
     )
 
     # Leg-to-torso ratio: 0: child-like, 1: adult-like (effective for low head count)
-    aging_ratio: FloatProperty(  # type: ignore[valid-type]
+    aging_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=0.5, min=0, max=1, step=10
     )
 
     # Eye depth
-    eye_depth: FloatProperty(  # type: ignore[valid-type]
+    eye_depth: FloatProperty(  # ty: ignore[invalid-type-form]
         default=-0.03, min=-0.1, max=0, step=1
     )
 
     # Shoulder width
-    shoulder_in_width: FloatProperty(  # type: ignore[valid-type]
+    shoulder_in_width: FloatProperty(  # ty: ignore[invalid-type-form]
         default=0.05,
         min=0.01,
         step=1,
         description="Inner shoulder position",
     )
 
-    shoulder_width: FloatProperty(  # type: ignore[valid-type]
+    shoulder_width: FloatProperty(  # ty: ignore[invalid-type-form]
         default=0.08,
         min=0.01,
         step=1,
@@ -86,16 +86,16 @@ class ICYP_OT_make_armature(Operator):
     )
 
     # Arm length ratio
-    arm_length_ratio: FloatProperty(  # type: ignore[valid-type]
+    arm_length_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=1, min=0.5, step=1
     )
 
     # Hand
-    hand_ratio: FloatProperty(  # type: ignore[valid-type]
+    hand_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=1, min=0.5, max=2.0, step=5
     )
 
-    finger_1_2_ratio: FloatProperty(  # type: ignore[valid-type]
+    finger_1_2_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=0.75,
         min=0.5,
         max=1,
@@ -103,7 +103,7 @@ class ICYP_OT_make_armature(Operator):
         description="proximal / intermediate",
     )
 
-    finger_2_3_ratio: FloatProperty(  # type: ignore[valid-type]
+    finger_2_3_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=0.75,
         min=0.5,
         max=1,
@@ -111,13 +111,13 @@ class ICYP_OT_make_armature(Operator):
         description="intermediate / distal",
     )
 
-    nail_bone: BoolProperty(  # type: ignore[valid-type]
+    nail_bone: BoolProperty(  # ty: ignore[invalid-type-form]
         default=False,
         description="may need for finger collider",
     )  # Needed for fingertip collision detection
 
     # Foot
-    leg_length_ratio: FloatProperty(  # type: ignore[valid-type]
+    leg_length_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=0.5,
         min=0.3,
         max=0.6,
@@ -125,15 +125,15 @@ class ICYP_OT_make_armature(Operator):
         description="upper body/lower body",
     )
 
-    leg_width_ratio: FloatProperty(  # type: ignore[valid-type]
+    leg_width_ratio: FloatProperty(  # ty: ignore[invalid-type-form]
         default=1, min=0.01, step=1
     )
 
-    leg_size: FloatProperty(  # type: ignore[valid-type]
+    leg_size: FloatProperty(  # ty: ignore[invalid-type-form]
         default=0.26, min=0.05, step=1
     )
 
-    custom_property_name: StringProperty(  # type: ignore[valid-type]
+    custom_property_name: StringProperty(  # ty: ignore[invalid-type-form]
         options={"HIDDEN"}
     )
 
@@ -658,24 +658,24 @@ class ICYP_OT_make_armature(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        skip_heavy_armature_setup: bool  # type: ignore[no-redef]
-        wip_with_template_mesh: bool  # type: ignore[no-redef]
-        tall: float  # type: ignore[no-redef]
-        head_ratio: float  # type: ignore[no-redef]
-        head_width_ratio: float  # type: ignore[no-redef]
-        aging_ratio: float  # type: ignore[no-redef]
-        eye_depth: float  # type: ignore[no-redef]
-        shoulder_in_width: float  # type: ignore[no-redef]
-        shoulder_width: float  # type: ignore[no-redef]
-        arm_length_ratio: float  # type: ignore[no-redef]
-        hand_ratio: float  # type: ignore[no-redef]
-        finger_1_2_ratio: float  # type: ignore[no-redef]
-        finger_2_3_ratio: float  # type: ignore[no-redef]
-        nail_bone: bool  # type: ignore[no-redef]
-        leg_length_ratio: float  # type: ignore[no-redef]
-        leg_width_ratio: float  # type: ignore[no-redef]
-        leg_size: float  # type: ignore[no-redef]
-        custom_property_name: str  # type: ignore[no-redef]
+        skip_heavy_armature_setup: bool
+        wip_with_template_mesh: bool
+        tall: float
+        head_ratio: float
+        head_width_ratio: float
+        aging_ratio: float
+        eye_depth: float
+        shoulder_in_width: float
+        shoulder_width: float
+        arm_length_ratio: float
+        hand_ratio: float
+        finger_1_2_ratio: float
+        finger_2_3_ratio: float
+        nail_bone: bool
+        leg_length_ratio: float
+        leg_width_ratio: float
+        leg_size: float
+        custom_property_name: str
 
 
 def connect_parent_tail_and_child_head_if_very_close_position(

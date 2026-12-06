@@ -28,14 +28,6 @@ extend-ignore = [
   "S603", # `subprocess` call: check for execution of untrusted input
 ]
 
-[tool.pyright]
-pythonVersion = "3.9" # It overrides 'requires-python = ">=3.10"'
-pythonPlatform = "All"
-typeCheckingMode = "strict"
-
-reportMissingModuleSource = false
-reportCallInDefaultInitializer = true
-
 [tool.pytest]
 testpaths = ["src"]
 

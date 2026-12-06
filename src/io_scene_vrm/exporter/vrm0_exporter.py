@@ -2485,7 +2485,7 @@ class Vrm0Exporter(AbstractBaseVrmExporter):
                     "name": self._armature.name,
                 }
             )
-            return [root_node_index], {}, []
+            return [root_node_index], dict[str, Json](), list[int]()
 
         bone_name_to_inverse_bind_matrix: dict[str, Matrix] = {}
         humanoid_root_bone_index: Optional[int] = None
@@ -2536,7 +2536,7 @@ class Vrm0Exporter(AbstractBaseVrmExporter):
 
         if humanoid_root_bone is None or humanoid_root_bone_index is None:
             _logger.error("No human bone")
-            return [root_node_index], {}, []
+            return [root_node_index], dict[str, Json](), list[int]()
 
         while len(buffer0) % 4:
             buffer0.append(0)

@@ -3,6 +3,7 @@ from typing import Optional
 from unittest import main
 
 import bpy
+from bpy.types import Context
 
 from io_scene_vrm.editor.search import (
     active_object_is_vrm0_armature,
@@ -42,12 +43,18 @@ class TestSearch(AddonTestCase):
 
         class MockContext:
             @property
+            def __class__(self) -> type[Context]:
+                return Context
+
+            @property
             def active_object(self) -> MockActiveObject:
                 return MockActiveObject()
 
-        mock_context = MockContext()
-        self.assertFalse(active_object_is_vrm0_armature(mock_context))  # type: ignore[arg-type]
-        self.assertFalse(active_object_is_vrm1_armature(mock_context))  # type: ignore[arg-type]
+        mock_context: object = MockContext()
+        if not isinstance(mock_context, Context):
+            self.fail("Mock context does not match the Context spec")
+        self.assertFalse(active_object_is_vrm0_armature(mock_context))
+        self.assertFalse(active_object_is_vrm1_armature(mock_context))
 
         # Active object is an armature with data
         armature_data = bpy.data.armatures.new("Armature")

@@ -15,7 +15,7 @@ _logger = get_logger(__name__)
 
 
 class KhrCharacterPropertyGroup(PropertyGroup):
-    khr_xmp_json_ld_packet: PointerProperty(  # type: ignore[valid-type]
+    khr_xmp_json_ld_packet: PointerProperty(  # ty: ignore[invalid-type-form]
         type=KhrXmpJsonLdKhrCharacterPacketPropertyGroup
     )
 
@@ -23,6 +23,6 @@ class KhrCharacterPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def khr_xmp_json_ld_packet(  # type: ignore[no-redef]
+        def khr_xmp_json_ld_packet(
             self,
         ) -> KhrXmpJsonLdKhrCharacterPacketPropertyGroup: ...

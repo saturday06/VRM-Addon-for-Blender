@@ -110,6 +110,6 @@ def create_config(
     name = "MikuMikuDance"
     for specification in HumanBoneSpecifications.all_human_bones:
         if specification.requirement and specification not in mapping.values():
-            return (name, {})
+            return (name, dict[str, HumanBoneSpecification]())
 
     return (name, mapping)

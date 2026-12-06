@@ -16,12 +16,12 @@ MMD_RIGID_PROPERTY_NAME: Final = "mmd_rigid"
 
 
 class TestMmdRigidPropertyGroup(PropertyGroup):
-    type: StringProperty()  # type: ignore[valid-type]
-    shape: StringProperty()  # type: ignore[valid-type]
+    type: StringProperty()  # ty: ignore[invalid-type-form]
+    shape: StringProperty()  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
-        type: str  # type: ignore[no-redef]
-        shape: str  # type: ignore[no-redef]
+        type: str
+        shape: str
 
 
 class TestMmdAssignment(AddonTestCase):

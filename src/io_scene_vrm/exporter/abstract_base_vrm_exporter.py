@@ -360,7 +360,7 @@ class AbstractBaseVrmExporter(ABC):
         child_bone_name_to_parent_bone_name: Mapping[str, str],
     ) -> Mapping[str, tuple[Optional[str], bool]]:
         if not isinstance(armature_data := armature_object.data, Armature):
-            return {}
+            return dict[str, tuple[Optional[str], bool]]()
         original_bone_settings: dict[str, tuple[Optional[str], bool]] = {}
         with save_workspace(context, armature_object, mode="EDIT"):
             for bone_name in assigned_bone_names.values():

@@ -55,14 +55,14 @@ class ValidationState:
 
 
 class VrmValidationError(PropertyGroup):
-    message: StringProperty()  # type: ignore[valid-type]
-    severity: IntProperty(min=0)  # type: ignore[valid-type]
+    message: StringProperty()  # ty: ignore[invalid-type-form]
+    severity: IntProperty(min=0)  # ty: ignore[invalid-type-form]
 
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        message: str  # type: ignore[no-redef]
-        severity: int  # type: ignore[no-redef]
+        message: str
+        severity: int
 
 
 class WM_OT_vrm_validator(Operator):
@@ -70,11 +70,11 @@ class WM_OT_vrm_validator(Operator):
     bl_label = "Check VRM Model"
     bl_description = "NO Quad_Poly & N_GON, NO unSkined Mesh etc..."
 
-    show_successful_message: BoolProperty(  # type: ignore[valid-type]
+    show_successful_message: BoolProperty(  # ty: ignore[invalid-type-form]
         default=True
     )
-    errors: CollectionProperty(type=VrmValidationError)  # type: ignore[valid-type]
-    armature_object_name: StringProperty()  # type: ignore[valid-type]
+    errors: CollectionProperty(type=VrmValidationError)  # ty: ignore[invalid-type-form]
+    armature_object_name: StringProperty()  # ty: ignore[invalid-type-form]
 
     def execute(self, context: Context) -> set[str]:
         has_error = self.detect_errors(
@@ -1206,14 +1206,12 @@ class WM_OT_vrm_validator(Operator):
     if TYPE_CHECKING:
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
-        show_successful_message: bool  # type: ignore[no-redef]
+        show_successful_message: bool
 
         @property
-        def errors(  # type: ignore[no-redef]
-            self,
-        ) -> CollectionPropertyProtocol[VrmValidationError]: ...
+        def errors(self) -> CollectionPropertyProtocol[VrmValidationError]: ...
 
-        armature_object_name: str  # type: ignore[no-redef]
+        armature_object_name: str
 
 
 def _node_material_input_check(
