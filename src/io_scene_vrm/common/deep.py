@@ -129,6 +129,9 @@ def diff(
             return [f'{path}: left is "{left}" but right is "{right}"']
         return []
 
+    if isinstance(left, (int, float)) and isinstance(right, bool):
+        return [f"{path}: left is {type(left).__name__} but right is {type(right)}"]
+
     if isinstance(left, int) and isinstance(right, int):
         if left != right:
             return [f"{path}: left is {left} but right is {right}"]

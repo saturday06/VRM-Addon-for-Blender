@@ -83,6 +83,15 @@ class TestDeep(TestCase):
             deep.diff(True, 1), [": left is bool but right is <class 'int'>"]
         )
         self.assertEqual(
+            deep.diff(1, True), [": left is int but right is <class 'bool'>"]
+        )
+        self.assertEqual(
+            deep.diff(0, False), [": left is int but right is <class 'bool'>"]
+        )
+        self.assertEqual(
+            deep.diff(1.0, True), [": left is float but right is <class 'bool'>"]
+        )
+        self.assertEqual(
             deep.diff("foo", 1), [": left is str but right is <class 'int'>"]
         )
         self.assertEqual(
