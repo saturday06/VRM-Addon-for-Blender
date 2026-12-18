@@ -4,7 +4,7 @@
 set -eux -o pipefail
 
 install_ubuntu_packages() (
-  DEBIAN_FRONTEND=noninteractive timeout 15m apt-get install \
+  DEBIAN_FRONTEND=noninteractive timeout --foreground 15m apt-get install \
     advancecomp \
     curl \
     diffutils \
