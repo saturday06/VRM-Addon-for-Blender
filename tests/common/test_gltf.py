@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: MIT OR GPL-3.0-or-later
 import base64
+import math
 import struct
 from unittest import TestCase
 
@@ -76,6 +77,23 @@ def _read_accessor_buffer_bytes(
 
 
 class TestGltf(TestCase):
+    def test_non_finite_animation_timestamps(self) -> None:
+        for timestamp in (math.nan, math.inf, -math.inf):
+            with self.subTest(timestamp=timestamp):
+                self.assertIsNone(
+                    gltf.read_accessor_as_animation_sampler_input(
+                        {
+                            "type": "SCALAR",
+                            "count": 2,
+                            "componentType": 5126,
+                            "bufferView": 0,
+                        },
+                        [{"buffer": 0, "byteLength": 8}],
+                        [{"byteLength": 8}],
+                        struct.pack("<2f", 0.0, timestamp),
+                    )
+                )
+
     def test_remove_empty_root_arrays(self) -> None:
         json_dict: dict[str, Json] = {
             "accessors": [],

@@ -1091,6 +1091,8 @@ def read_accessor_as_animation_sampler_input(
     )
     if scalar_accessor is None:
         return None
+    if not all(math.isfinite(v) for v in scalar_accessor):
+        return None
     return [float(v) for v in scalar_accessor]
 
 

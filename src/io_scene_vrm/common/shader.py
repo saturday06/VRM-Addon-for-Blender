@@ -1373,6 +1373,11 @@ def copy_node_tree_inputs_outputs(
         copy_socket_interface(from_output, to_output)
 
 
+def _float_to_int_socket_value(value: float) -> int:
+    finite_value = convert.float_or(value, 0.0, -1_000_000_000, 1_000_000_000)
+    return math.floor(finite_value)
+
+
 def copy_node_tree_interface_socket(
     from_socket: "bpy.types.NodeTreeInterfaceSocket",
     to_socket: "bpy.types.NodeTreeInterfaceSocket",
@@ -1438,17 +1443,9 @@ def copy_node_tree_interface_socket(
         to_socket.min_value = from_socket.min_value
         to_socket.max_value = from_socket.max_value
     elif isinstance(from_socket, float_classes) and isinstance(to_socket, int_classes):
-        max_int = 1_000_000_000
-        min_int = -1_000_000_000
-        to_socket.default_value = min(
-            max(min_int, math.floor(from_socket.default_value)), max_int
-        )
-        to_socket.min_value = min(
-            max(min_int, math.floor(from_socket.min_value)), max_int
-        )
-        to_socket.max_value = min(
-            max(min_int, math.floor(from_socket.max_value)), max_int
-        )
+        to_socket.default_value = _float_to_int_socket_value(from_socket.default_value)
+        to_socket.min_value = _float_to_int_socket_value(from_socket.min_value)
+        to_socket.max_value = _float_to_int_socket_value(from_socket.max_value)
     elif isinstance(from_socket, color_classes) and isinstance(
         to_socket, color_classes
     ):

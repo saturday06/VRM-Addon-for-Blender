@@ -267,15 +267,25 @@ def linear_to_srgb(
     non_color: Sequence[float],
 ) -> Sequence[float]:
     return [
-        math.pow(channel_value, 1.0 / 2.2) if channel_index < 3 else channel_value
+        math.pow(float_or(channel_value, 0.0, min_value=0.0), 1.0 / 2.2)
+        if channel_index < 3
+        else channel_value
         for channel_index, channel_value in enumerate(non_color)
     ]
+
+
+def _srgb_channel_to_linear(value: float) -> float:
+    finite_value = float_or(value, 0.0, min_value=0.0)
+    try:
+        return math.pow(finite_value, 2.2)
+    except OverflowError:
+        return float_info.max
 
 
 def srgb_to_linear(
     srgb_color: Sequence[float],
 ) -> Sequence[float]:
     return [
-        math.pow(channel_value, 2.2) if channel_index < 3 else channel_value
+        _srgb_channel_to_linear(channel_value) if channel_index < 3 else channel_value
         for channel_index, channel_value in enumerate(srgb_color)
     ]

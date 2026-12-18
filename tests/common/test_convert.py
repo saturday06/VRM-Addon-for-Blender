@@ -285,6 +285,13 @@ class TestConvert(TestCase):
 
     def test_linear_to_srgb(self) -> None:
         self.assertEqual(convert.linear_to_srgb([]), [])
+        self.assertEqual(
+            convert.linear_to_srgb([1.0, -0.1, -0.2, 0.5]), [1.0, 0.0, 0.0, 0.5]
+        )
+
+        srgb_extreme = convert.linear_to_srgb([math.nan, -math.inf, math.inf])
+        self.assertEqual(srgb_extreme[:2], [0.0, 0.0])
+        self.assertTrue(math.isfinite(srgb_extreme[2]))
 
         srgb_short = convert.linear_to_srgb([0.5])
         self.assertAlmostEqual(srgb_short[0], 0.72974005, places=5)
@@ -315,6 +322,15 @@ class TestConvert(TestCase):
 
     def test_srgb_to_linear(self) -> None:
         self.assertEqual(convert.srgb_to_linear([]), [])
+        self.assertEqual(
+            convert.srgb_to_linear([-0.1, 0.5, 0.5, 1.0]),
+            convert.srgb_to_linear([0.0, 0.5, 0.5, 1.0]),
+        )
+
+        self.assertEqual(
+            convert.srgb_to_linear([sys.float_info.max, math.inf, math.nan]),
+            [sys.float_info.max, sys.float_info.max, 0.0],
+        )
 
         linear_short = convert.srgb_to_linear([0.5])
         self.assertAlmostEqual(linear_short[0], 0.21763764, places=5)
