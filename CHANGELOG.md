@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.10.6](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.5...v4.10.6) (2026-12-18)
+
+
+### 🐛 Bug Fixes
+
+* handle invalid floats in colors, shader sockets, and animation times ([50bda07](https://github.com/saturday06/VRM-Addon-for-Blender/commit/50bda07dc317921540f26bc07e43bca257fe4852))
+
 ## [4.10.5](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.4...v4.10.5) (2026-11-11)
 
 
