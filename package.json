@@ -17,7 +17,7 @@
     "@octokit/types": "19.0.0",
     "@types/node": "26.6.12",
     "gltf-validator": "2.0.0-dev.3.10",
-    "isomorphic-git": "1.45.11",
+    "isomorphic-git": "1.45.12",
     "vite-plus": "catalog:",
     "vitepress": "2.0.0-alpha.21"
   },
