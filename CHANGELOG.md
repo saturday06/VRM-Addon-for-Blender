@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.10.7](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.6...v4.10.7) (2026-12-19)
+
+
+### 🐛 Bug Fixes
+
+* report bool versus number difference in deep.diff in both orders ([03297b7](https://github.com/saturday06/VRM-Addon-for-Blender/commit/03297b7eb443d4765fcbaaecf7a4dc02d5593e82))
+* report bool versus number difference in deep.diff in both orders ([0400f59](https://github.com/saturday06/VRM-Addon-for-Blender/commit/0400f59970d0a8705fef564f8eb8e562ad6e691f))
+
 ## [4.10.6](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.5...v4.10.6) (2026-12-18)
 
 
