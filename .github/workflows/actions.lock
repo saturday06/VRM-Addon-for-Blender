@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/benchmark.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
-        - 'astral-sh/setup-uv@v10.4.1'
+        - 'astral-sh/setup-uv@v10.4.2'
         - 'codspeedhq/action@v5.8.1'
     '.github/workflows/close-resolved-stale-issues.yml':
         - 'actions/stale@v11.0.0'
@@ -19,12 +19,12 @@ workflows:
     '.github/workflows/lint.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.4.1'
+        - 'astral-sh/setup-uv@v10.4.2'
         - 'docker/setup-buildx-action@v4.4.1'
         - 'voidzero-dev/setup-vp@v1.22.0'
     '.github/workflows/release-please.yml':
         - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.4.1'
+        - 'astral-sh/setup-uv@v10.4.2'
         - 'googleapis/release-please-action@v5.0.0'
         - 'pypa/gh-action-pypi-publish@v1.14.3'
         - 'voidzero-dev/setup-vp@v1.22.0'
@@ -95,9 +95,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
-    'astral-sh/setup-uv@v10.4.1':
-        ref: 'v10.4.1'
-        commit: 'sha1-2a39bcff78b189a5800d31cfcf0205c7a3e8381e'
+    'astral-sh/setup-uv@v10.4.2':
+        ref: 'v10.4.2'
+        commit: 'sha1-36300bab3f61b84e19f32b6bd26b7897f3c7e951'
         owner_id: 115962839
         repo_id: 846733598
     'codspeedhq/action@v5.8.1':
