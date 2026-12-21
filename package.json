@@ -17,14 +17,14 @@
     "@octokit/types": "19.0.0",
     "@types/node": "26.6.12",
     "gltf-validator": "2.0.0-dev.3.10",
-    "isomorphic-git": "1.45.13",
+    "isomorphic-git": "1.45.14",
     "vite-plus": "catalog:",
     "vitepress": "2.0.0-alpha.21"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.14.0"
+      "version": "26.15.0"
     }
   },
   "packageManager": "pnpm@12.30.1"
