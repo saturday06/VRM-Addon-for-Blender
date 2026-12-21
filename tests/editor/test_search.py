@@ -1,14 +1,17 @@
 # SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+from cProfile import Profile
 from typing import Optional
 from unittest import main
 
 import bpy
 from bpy.types import Context
 
+from io_scene_vrm.editor.extension_accessor import get_armature_extension
 from io_scene_vrm.editor.search import (
     active_object_is_vrm0_armature,
     active_object_is_vrm1_armature,
     current_armature,
+    export_objects,
     object_distance,
 )
 from tests.util import AddonTestCase
@@ -64,8 +67,6 @@ class TestSearch(AddonTestCase):
 
         # `AddonTestCase` enables the add-on for this test, so the armature
         # extension property group is available and can be accessed directly.
-        from io_scene_vrm.editor.extension_accessor import get_armature_extension
-
         ext = get_armature_extension(armature_data)
 
         # VRM 0.0
@@ -82,6 +83,53 @@ class TestSearch(AddonTestCase):
         ext.spec_version = ext.SPEC_VERSION_KHR_CHARACTER
         self.assertFalse(active_object_is_vrm0_armature(context))
         self.assertFalse(active_object_is_vrm1_armature(context))
+
+    def test_export_objects_filters_colliders_without_child_scans(self) -> None:
+        context = bpy.context
+        data = bpy.data.armatures.new("Rig")
+        rig = bpy.data.objects.new("Rig", data)
+        ext = get_armature_extension(data)
+        root = bpy.data.objects.new("Capsule", None)
+        tip = bpy.data.objects.new("Tip", None)
+        nested = bpy.data.objects.new("Nested", None)
+        legacy = bpy.data.objects.new("Legacy", None)
+        child = bpy.data.objects.new("Child", None)
+        for obj in (rig, root, tip, nested, legacy, child):
+            context.scene.collection.objects.link(obj)
+        bpy.data.objects.new("OutsideViewLayer", None)
+        tip.parent = root
+        nested.parent = tip
+        child.parent = legacy
+        ext.spring_bone1.colliders.add().bpy_object = root
+        ext.spring_bone1.colliders.add()
+        group = ext.vrm0.secondary_animation.collider_groups.add()
+        group.colliders.add().bpy_object = legacy
+
+        def collect() -> list[bpy.types.Object]:
+            return export_objects(
+                context,
+                rig.name,
+                export_invisibles=True,
+                export_only_selections=False,
+                export_lights=False,
+            )
+
+        context.view_layer.update()
+        profile = Profile()
+        with profile:
+            result = collect()
+        self.assertEqual(result[0], rig)
+        self.assertCountEqual(result, [rig, nested, child])
+        self.assertFalse(
+            any(
+                getattr(entry.code, "co_name", None) == "children"
+                for entry in profile.getstats()
+            )
+        )
+        tip.parent = rig
+        self.assertCountEqual(collect(), [rig, nested, child, tip])
+        ext.spring_bone1.colliders.clear()
+        self.assertCountEqual(collect(), [rig, root, nested, child, tip])
 
     def test_object_distance(self) -> None:
         context = bpy.context
@@ -242,6 +290,16 @@ class TestSearch(AddonTestCase):
         armature_object_2.hide_set(True)
         armature_object_2.hide_render = True
 
+        self.assertEqual(current_armature(context), armature_object_1)
+
+        armature_object_2.hide_set(False)
+        context.view_layer.objects.active = armature_object_2
+        with Profile() as profile:
+            self.assertEqual(current_armature(context), armature_object_2)
+        self.assertFalse(
+            any(entry.code == object_distance.__code__ for entry in profile.getstats())
+        )
+        context.view_layer.objects.active = active
         self.assertEqual(current_armature(context), armature_object_1)
 
 
