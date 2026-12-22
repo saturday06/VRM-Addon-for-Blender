@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "vrm"
-version = "4.10.6"
+version = "4.10.7"
 name = "VRM format"
 tagline = "VRM import, export and editing capabilities"
 maintainer = "Isamu Mogi <dyob@lunaport.net>"

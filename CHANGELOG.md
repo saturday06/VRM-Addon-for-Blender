@@ -1,5 +1,19 @@
 # Changelog
 
+## [4.10.7](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.6...v4.10.7) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* report bool versus number difference in deep.diff in both orders ([03297b7](https://github.com/saturday06/VRM-Addon-for-Blender/commit/03297b7eb443d4765fcbaaecf7a4dc02d5593e82))
+* report bool versus number difference in deep.diff in both orders ([0400f59](https://github.com/saturday06/VRM-Addon-for-Blender/commit/0400f59970d0a8705fef564f8eb8e562ad6e691f))
+
+
+### 📈 Performance Improvements
+
+* avoid repeated scene scans in the Node Constraint sidebar ([e064078](https://github.com/saturday06/VRM-Addon-for-Blender/commit/e064078452f6e88fe570fa78fe3d112a3b693e74))
+* avoid repeated scene scans in the Node Constraint sidebar ([e5897c7](https://github.com/saturday06/VRM-Addon-for-Blender/commit/e5897c7b3f9a2ff709558b3e5aebc76b7c71dc7c))
+
 ## [4.10.6](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.5...v4.10.6) (2026-12-18)
 
 
