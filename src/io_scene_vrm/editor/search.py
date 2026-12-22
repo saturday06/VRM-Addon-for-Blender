@@ -208,6 +208,16 @@ def multiple_armatures_exist(context: Context) -> bool:
 
 
 def current_armature(context: Context) -> Optional[Object]:
+    active_object = getattr(context, "active_object", None)
+    if not isinstance(active_object, Object):
+        active_object = context.view_layer.objects.active
+    if (
+        active_object
+        and active_object.type == "ARMATURE"
+        and context.blend_data.objects.get(active_object.name) == active_object
+    ):
+        return active_object
+
     objects = [obj for obj in context.blend_data.objects if obj.type == "ARMATURE"]
     if not objects:
         return None
@@ -215,9 +225,6 @@ def current_armature(context: Context) -> Optional[Object]:
     if len(objects) == 1:
         return objects[0]
 
-    active_object = getattr(context, "active_object", None)
-    if not isinstance(active_object, Object):
-        active_object = context.view_layer.objects.active
     if not active_object:
         return objects[0]
 
@@ -264,10 +271,15 @@ def export_objects(
     # https://projects.blender.org/blender/blender/issues/113378
     context.view_layer.update()
 
+    layer_names = (
+        {obj.name for obj in context.view_layer.objects}
+        if export_invisibles and not export_only_selections
+        else context.view_layer.objects
+    )
     armature_object = None
     if armature_object_name:
         armature_object = context.blend_data.objects.get(armature_object_name)
-        if armature_object and armature_object.name in context.view_layer.objects:
+        if armature_object and armature_object.name in layer_names:
             objects.append(armature_object)
         else:
             armature_object = None
@@ -275,20 +287,18 @@ def export_objects(
         objects.extend(
             obj
             for obj in context.blend_data.objects
-            if obj.type == "ARMATURE" and obj.name in context.view_layer.objects
+            if obj.type == "ARMATURE" and obj.name in layer_names
         )
 
-    collider_bpy_objects: list[Optional[Object]] = []
+    vrm0_colliders: set[Optional[Object]] = set()
+    vrm1_colliders: set[Object] = set()
     for armature_data in context.blend_data.armatures:
         ext = get_armature_extension(armature_data)
-        for spring_bone1_collider in ext.spring_bone1.colliders:
-            spring_bone1_collider_bpy_object = spring_bone1_collider.bpy_object
-            if not spring_bone1_collider_bpy_object:
-                continue
-            collider_bpy_objects.append(spring_bone1_collider_bpy_object)
-            collider_bpy_objects.extend(spring_bone1_collider_bpy_object.children)
+        for collider in ext.spring_bone1.colliders:
+            if collider_object := collider.bpy_object:
+                vrm1_colliders.add(collider_object)
         for collider_group in ext.vrm0.secondary_animation.collider_groups:
-            collider_bpy_objects.extend(
+            vrm0_colliders.update(
                 collider.bpy_object for collider in collider_group.colliders
             )
 
@@ -297,7 +307,7 @@ def export_objects(
             continue
         if obj.type == "LIGHT" and not export_lights:
             continue
-        if obj.name not in context.view_layer.objects:
+        if obj.name not in layer_names:
             continue
         if not export_invisibles and not obj.visible_get():
             continue
@@ -307,7 +317,9 @@ def export_objects(
         # Remove colliders and duplicates
         obj
         for obj in dict.fromkeys(objects)
-        if obj not in collider_bpy_objects
+        if obj not in vrm0_colliders
+        and obj not in vrm1_colliders
+        and obj.parent not in vrm1_colliders
     ]
 
 
