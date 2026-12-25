@@ -551,7 +551,7 @@ def register() -> None:
     bpy.app.handlers.depsgraph_update_pre.append(
         spring_bone1_handler.depsgraph_update_pre
     )
-    if bpy.app.version >= (3, 6) and bpy.app.binary_path:
+    if bpy.app.version >= (3, 6, 1):
         bpy.app.handlers.animation_playback_pre.append(animation.animation_playback_pre)
         bpy.app.handlers.animation_playback_post.append(
             animation.animation_playback_post
@@ -577,7 +577,7 @@ def unregister() -> None:
     if bpy.app.timers.is_registered(scene_watcher.process_scene_watcher_scheduler):
         bpy.app.timers.unregister(scene_watcher.process_scene_watcher_scheduler)
     writable_context.clear_writable_context_becomes_available_once_handlers()
-    if bpy.app.version >= (3, 6) and bpy.app.binary_path:
+    if bpy.app.version >= (3, 6, 1):
         bpy.app.handlers.animation_playback_post.remove(
             animation.animation_playback_post
         )
