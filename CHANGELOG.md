@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.10.8](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.7...v4.10.8) (2026-12-25)
+
+
+### 🐛 Bug Fixes
+
+* fixed a bug in Blender 5.2.3 and later where VRM0 textures were not exported ([850272a](https://github.com/saturday06/VRM-Addon-for-Blender/commit/850272a07f597a3ea3ddc329f27197a97708014f))
+* fixed a registration error in Blender 3.6.0 ([62a2cfa](https://github.com/saturday06/VRM-Addon-for-Blender/commit/62a2cfa61e0a18b010a40ab346d707ae92c16e44))
+
 ## [4.10.7](https://github.com/saturday06/VRM-Addon-for-Blender/compare/v4.10.6...v4.10.7) (2026-12-22)
 
 

@@ -11,7 +11,7 @@ bl_info = {
     "version": (
         4,  # x-release-please-major
         10,  # x-release-please-minor
-        7,  # x-release-please-patch
+        8,  # x-release-please-patch
     ),
     "location": "File > Import-Export",
     "description": "Import-Edit-Export VRM",
