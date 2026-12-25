@@ -11,6 +11,7 @@ from typing import ClassVar, Optional
 import bpy
 from bpy.types import Context, Event, Image, Material, Operator
 from io_scene_gltf2.io.com import gltf2_io
+from mathutils import Vector
 
 from ..common.logger import get_logger
 
@@ -93,70 +94,204 @@ def init_extras_export() -> None:
 
 
 def create_export_settings() -> dict[str, object]:
-    # https://github.com/KhronosGroup/glTF-Blender-IO/blob/b9bdc358ebf41e5f14be397d0d612cc8d645a09e/addons/io_scene_gltf2/__init__.py#L1054
+    # We call the image and material helpers directly, bypassing the glTF
+    # export operator and scene gatherer. Mirror their GLB settings and
+    # initialize fresh caches for each export. Versions below mark the first
+    # appearance in the supported Blender releases (starting at 2.93.0).
+    # io_scene_gltf2/__init__.py: ExportGLTF2_Base.execute()
+    # io_scene_gltf2/blender/exp/gather.py: __gather_scene()
+    # Leave meshopt_encoder (5.2.0) and ktx_encoder (5.3.0) to glTF.
+    # Their presence signals that the native libraries are already loaded.
     loglevel = logging.INFO
-
     export_settings: dict[str, object] = {
-        "loglevel": loglevel,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L522
+        # Blender 2.93.0
         "timestamp": dt.datetime.now(dt.timezone.utc),
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L258-L268
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L552
-        "gltf_materials": True,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L120-L137
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L532
-        "gltf_format": "GLB",
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L154-L168
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L533
-        "gltf_image_format": "AUTO",
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L329-L333
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L569
-        "gltf_extras": True,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L611-L633
-        "gltf_user_extensions": [],
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L606
+        # VRM builds the GLB in memory, with no external files.
+        "gltf_filepath": "",
+        "gltf_filedirectory": "",
+        "gltf_texturedirectory": "",
+        "gltf_binaryfilename": "",
         "gltf_binary": bytearray(),
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L176-L184
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/67b2ed150b0eba08129b970dbe1116c633a77d24/addons/io_scene_gltf2/__init__.py#L530
+        "gltf_embed_buffers": True,
+        "gltf_format": "GLB",
+        "gltf_image_format": "AUTO",
+        "gltf_copyright": "",
+        "gltf_texcoords": True,
+        "gltf_normals": True,
+        "gltf_tangents": False,
+        "gltf_loose_edges": False,
+        "gltf_loose_points": False,
+        "gltf_draco_mesh_compression": False,
+        "gltf_draco_mesh_compression_level": 6,
+        "gltf_draco_position_quantization": 14,
+        "gltf_draco_normal_quantization": 10,
+        "gltf_draco_texcoord_quantization": 12,
+        "gltf_draco_color_quantization": 10,
+        "gltf_draco_generic_quantization": 12,
+        "gltf_materials": "EXPORT",
+        "gltf_colors": True,
+        "gltf_cameras": False,
+        "gltf_selected": False,
+        "gltf_visible": False,
+        "gltf_renderable": False,
+        "gltf_active_collection": False,
+        "gltf_layers": True,
+        "gltf_extras": True,
+        "gltf_yup": True,
+        "gltf_apply": False,
+        "gltf_current_frame": False,
+        "gltf_animations": True,
+        # gltf_frame_range was True in 2.93.0 and became False in 3.6.0.
+        "gltf_frame_range": bpy.app.version < (3, 6),
+        "gltf_move_keyframes": False,
+        "gltf_force_sampling": True,
+        "gltf_def_bones": False,
+        "gltf_nla_strips": True,
+        "gltf_skins": True,
+        "gltf_all_vertex_influences": False,
+        "gltf_frame_step": 1,
+        "gltf_morph": True,
+        "gltf_morph_normal": True,
+        "gltf_morph_tangent": False,
+        "gltf_lights": False,
+        "gltf_displacement": False,
+        "gltf_user_extensions": [],
+        "pre_export_callbacks": [],
+        "post_export_callbacks": [],
+        # Blender 3.0.0
         "gltf_keep_original_textures": False,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/bfe4ff8b1b5c26ba17b0531b67798376147d9fa7/addons/io_scene_gltf2/__init__.py#L273-L279
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/bfe4ff8b1b5c26ba17b0531b67798376147d9fa7/addons/io_scene_gltf2/__init__.py#L579
+        # Blender 3.1.0 (disabled by default from 3.2.0 until 3.6.0)
+        "gltf_optimize_animation": not (3, 2) <= bpy.app.version < (3, 6),
+        # Blender 3.2.0
+        "gltf_active_scene": False,
+        "vtree": None,  # No scene tree during standalone material export.
+        # Blender 3.3.0
         "gltf_original_specular": False,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/e662c281fc830d7ad3ea918d38c6a1881ee143c5/addons/io_scene_gltf2/__init__.py#L208-L214
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/e662c281fc830d7ad3ea918d38c6a1881ee143c5/addons/io_scene_gltf2/__init__.py#L617
+        "gltf_nla_strips_merged_animation_name": "Animation",
+        "gltf_export_anim_single_armature": True,
+        # Blender 3.4.0
+        "gltf_attributes": False,
+        "gltf_active_collection_with_nested": False,
+        "gltf_export_reset_pose_bones": True,
+        "gltf_lighting_mode": "SPEC",
+        # Blender 3.5.0
+        "gltf_export_id": "",
         "gltf_jpeg_quality": 75,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/a2eac6c4b4ef957b654b61970dc554e3803a642e/addons/io_scene_gltf2/__init__.py#L233-L240
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/a2eac6c4b4ef957b654b61970dc554e3803a642e/addons/io_scene_gltf2/__init__.py#L787
-        "gltf_image_quality": 75,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/765c1bd8f59ce34d6e346147f379af191969777f/addons/io_scene_gltf2/__init__.py#L785
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/765c1bd8f59ce34d6e346147f379af191969777f/addons/io_scene_gltf2/__init__.py#L201-L208
-        "gltf_add_webp": False,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/765c1bd8f59ce34d6e346147f379af191969777f/addons/io_scene_gltf2/__init__.py#L786
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/765c1bd8f59ce34d6e346147f379af191969777f/addons/io_scene_gltf2/__init__.py#L210-L216
-        "gltf_webp_fallback": True,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/2debd75ace303f3a3b00a43e9d7a9507af32f194/addons/io_scene_gltf2/__init__.py#L941
-        "exported_images": {},
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/2debd75ace303f3a3b00a43e9d7a9507af32f194/addons/io_scene_gltf2/__init__.py#L942
-        "exported_texture_nodes": [],
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/2debd75ace303f3a3b00a43e9d7a9507af32f194/addons/io_scene_gltf2/__init__.py#L943
-        "additional_texture_export": [],
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/2debd75ace303f3a3b00a43e9d7a9507af32f194/addons/io_scene_gltf2/__init__.py#L944
-        "additional_texture_export_current_idx": 0,
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/2debd75ace303f3a3b00a43e9d7a9507af32f194/addons/io_scene_gltf2/__init__.py#L985-L986
-        "gltf_unused_textures": False,
-        "gltf_unused_images": False,
-        # for https://github.com/KhronosGroup/glTF-Blender-IO/blob/06f0f908e883add2767fde828f52a013086a17c3/addons/io_scene_gltf2/blender/exp/material/extensions/gltf2_blender_gather_materials_emission.py#L72
-        "current_paths": {},
-        # for https://github.com/KhronosGroup/glTF-Blender-IO/blob/06f0f908e883add2767fde828f52a013086a17c3/addons/io_scene_gltf2/blender/exp/material/gltf2_blender_gather_materials.py#L171
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/06f0f908e883add2767fde828f52a013086a17c3/addons/io_scene_gltf2/blender/exp/gltf2_blender_gather.py#L62-L66
-        "KHR_animation_pointer": {"materials": {}, "lights": {}, "cameras": {}},
-        # https://github.com/KhronosGroup/glTF-Blender-IO/blob/53959a0f2b83c8090cb4ff2b2815417d38cfe2b2/addons/io_scene_gltf2/__init__.py#L1257-L1273
+        # Blender 3.6.0
+        "gltf_flatten_bones_hierarchy": False,
         "gltf_animation_mode": "ACTIONS",
         "gltf_anim_scene_split_object": False,
+        "gltf_optimize_animation_keep_armature": True,
+        "gltf_optimize_animation_keep_object": False,
+        "gltf_export_reset_sk_data": True,
+        "gltf_bake_animation": False,
+        "gltf_negative_frames": "SLIDE",
+        "gltf_anim_slide_to_zero": False,
+        "gltf_rest_position_armature": True,
+        "gltf_morph_anim": True,
+        "ranges": {},
+        "slide": {},
+        # Blender 4.0.0
+        "gltf_add_webp": False,
+        "gltf_webp_fallback": True,  # Keep a PNG source for VRM.
+        "gltf_image_quality": 75,
+        "gltf_vertex_influences_nb": 4,
+        "gltf_gpu_instances": False,
+        "gltf_try_sparse_sk": True,
+        "gltf_try_omit_sparse_sk": False,
+        # Blender 4.1.0
+        "exported_images": {},
+        "exported_texture_nodes": [],
+        "additional_texture_export": [],
+        # The single index from 4.1.0 became a per-material map in 5.2.0.
+        "additional_texture_export_current_idx": {} if bpy.app.version >= (5, 2) else 0,
+        "current_udim_info": {},
+        "gltf_gn_mesh": False,
+        "gltf_unused_textures": False,
+        "gltf_unused_images": False,
+        "gltf_shared_accessors": False,
+        "gltf_flatten_obj_hierarchy": False,
+        "gltf_armature_object_remove": False,
+        "gltf_hierarchy_full_collections": False,
+        "gltf_use_gltfpack": False,
+        "gltf_gltfpack_tc": True,
+        "gltf_gltfpack_tq": 8,
+        "gltf_gltfpack_si": 1.0,
+        "gltf_gltfpack_sa": False,
+        "gltf_gltfpack_slb": False,
+        "gltf_gltfpack_vp": 14,
+        "gltf_gltfpack_vt": 12,
+        "gltf_gltfpack_vn": 8,
+        "gltf_gltfpack_vc": 8,
+        "gltf_gltfpack_vpi": "Integer",
+        "gltf_gltfpack_noq": True,
+        # Blender 4.2.0
+        "loglevel": loglevel,
+        "gltf_vertex_color": "MATERIAL",
+        "gltf_all_vertex_colors": True,
+        "gltf_active_vertex_color_when_no_material": True,
+        "gltf_collection": "",
+        "gltf_at_collection_center": False,
+        "gltf_collection_center": Vector((0.0, 0.0, 0.0)),
+        "gltf_leaf_bone": False,
         "gltf_trs_w_animation_pointer": False,
         "gltf_export_anim_pointer": False,
+        "gltf_optimize_disable_viewport": False,
+        "gltf_export_extra_animations": False,
+        "warning_joint_weight_exceed_already_displayed": False,
+        "gltf_animated_extensions": [],
+        "gltf_need_to_keep_extension_declaration": [],
+        "current_paths": {},
+        "current_normal_scale": {},
+        "current_occlusion_strength": {},
+        "current_texture_transform": {},
+        "KHR_animation_pointer": {"materials": {}, "lights": {}, "cameras": {}},
+        # Blender 4.3.0 (also present in 4.2.23 LTS, absent in 4.2.0)
+        "gltf_loglevel": -1,
+        # Blender 4.4.0
+        "gltf_sampling_interpolation_fallback": "LINEAR",
+        "gltf_merge_animation": "ACTION",
+        "gltf_gltfpack_kn": False,
+        # Blender 4.5.0
+        "gltf_vertex_color_name": "",
+        "image_names": [],
+        "material_identifiers": {},
+        # Blender 5.0.0
+        "nodes_used": {},
+        # Blender 5.2.0
+        "gltf_meshopt_compression": False,
+        "gltf_meshopt_extension": "EXT_meshopt_compression",
+        # Blender 5.3.0
+        "mesh_identifiers": {},
+        "camera_identifiers": {},
+        "lamp_identifiers": {},
+        "gltf_add_compressed_images": False,
+        "gltf_compressed_images_fallback": True,  # Replaces gltf_webp_fallback.
+        "gltf_compressed_images_type": "WEBP",
+        "gltf_use_zstd": False,
+        "gltf_ktx_zstd_level": 1,
+        "gltf_pointclouds": True,
+        "gltf_collection_center_mode": "WORLD_ORIGIN",
+        "gltf_collection_center_object": None,
     }
 
+    # Blender 5.3.0 separates regular animation paths from custom properties.
+    if bpy.app.version >= (5, 3):
+        export_settings["KHR_animation_pointer"] = {
+            None: export_settings["KHR_animation_pointer"],
+            "extras": {
+                "objects": {},
+                "bones": {},
+                "materials": {},
+                "lights": {},
+                "cameras": {},
+                "scenes": {},
+                "animations": {},
+                "meshes": {},
+            },
+        }
+
+    # Blender 4.2.0 introduced Log and 4.3.0 moved it to debug.py.
     if bpy.app.version < (4, 2):
         return export_settings
 
@@ -380,9 +515,27 @@ def gather_gltf2_io_material(
         gltf2_io_material, _ = gather_material_before_4_3(material, export_settings)
         return gltf2_io_material
 
+    if bpy.app.version < (5, 2, 3):
+        from io_scene_gltf2.blender.exp.material.materials import (
+            gather_material as gather_material_before_5_2_3,
+        )
+
+        gltf2_io_material, *_ = gather_material_before_5_2_3(material, export_settings)
+        if gltf2_io_material is None:
+            return None
+        if not isinstance(gltf2_io_material, gltf2_io.Material):
+            message = f"Unexpected glTF material type: {type(gltf2_io_material)}"
+            raise TypeError(message)
+        return gltf2_io_material
+
     from io_scene_gltf2.blender.exp.material.materials import gather_material
 
-    gltf2_io_material, _ = gather_material(material, export_settings)
+    _, gltf2_io_material, *_ = gather_material(material, export_settings)
+    if gltf2_io_material is None:
+        return None
+    if not isinstance(gltf2_io_material, gltf2_io.Material):
+        message = f"Unexpected glTF material type: {type(gltf2_io_material)}"
+        raise TypeError(message)
     return gltf2_io_material
 
 
