@@ -12,15 +12,21 @@ on:
   workflow_call:
 
 jobs:
+  prerequisites:
+    runs-on: ubuntu-26.04
+    if: ${{ vars.ENABLE_VRM_GH_PAGES_WORKFLOW_DEPLOY_JOB == 'true' }}
+    steps:
+      - run: echo OK
+
   deploy:
     environment:
       name: github-pages
     runs-on: ubuntu-26.04
+    needs: prerequisites
     permissions:
       contents: read
       pages: write
       id-token: write
-    if: ${{ vars.ENABLE_VRM_GH_PAGES_WORKFLOW_DEPLOY_JOB == 'true' }}
     steps:
       - uses: actions/checkout@v7.0.1
         with:

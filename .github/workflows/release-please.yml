@@ -9,8 +9,15 @@ on:
   workflow_dispatch:
 
 jobs:
+  prerequisites:
+    runs-on: ubuntu-26.04
+    if: ${{ vars.ENABLE_VRM_RELEASE_PLEASE_WORKFLOW_RELEASE_PLEASE_JOB == 'true' }}
+    steps:
+      - run: echo OK
+
   release-please:
     runs-on: ubuntu-26.04
+    needs: prerequisites
     outputs:
       release_release_created: ${{ steps.release.outputs.release_created }}
       release_sha: ${{ steps.release.outputs.sha }}
@@ -18,7 +25,6 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    if: ${{ vars.ENABLE_VRM_RELEASE_PLEASE_WORKFLOW_RELEASE_PLEASE_JOB == 'true' }}
     steps:
       - uses: actions/checkout@v7.0.1
         with:

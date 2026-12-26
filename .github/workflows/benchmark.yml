@@ -10,11 +10,17 @@ on:
   workflow_dispatch:
 
 jobs:
+  prerequisites:
+    runs-on: ubuntu-26.04
+    if: ${{ vars.ENABLE_VRM_BENCHMARK_WORKFLOW_BENCHMARK_JOB == 'true' }}
+    steps:
+      - run: echo OK
+
   benchmark:
     runs-on: ubuntu-26.04
+    needs: prerequisites
     permissions:
       contents: read
-    if: ${{ vars.ENABLE_VRM_BENCHMARK_WORKFLOW_BENCHMARK_JOB == 'true' }}
     timeout-minutes: 720
     steps:
       - uses: actions/checkout@v7.0.1
