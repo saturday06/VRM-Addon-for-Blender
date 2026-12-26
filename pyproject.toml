@@ -195,13 +195,7 @@ dev = { requires-python = ">=3.10" }
 members = ["benchmarks", "typings"]
 
 [tool.uv.sources]
-bpy = [
-  # Dev uses an older bpy; benchmarks use a newer one.
-  # Default to download.blender.org (hosts older bpy), but use PyPI for newer
-  # versions since download.blender.org blocks Renovate.
-  { index = "download.blender.org", marker = "python_version < '3.13'" },
-  { index = "pypi", marker = "python_version >= '3.13'" },
-]
+bpy = { index = "download.blender.org" }
 bpy-vrm-format-benchmarks = { workspace = true }
 starry-bpy-typings = { workspace = true }
 
@@ -214,8 +208,3 @@ wheel-exclude = [".local/**"]
 name = "download.blender.org"
 url = "https://download.blender.org/pypi/"
 explicit = true
-
-[[tool.uv.index]]
-name = "pypi"
-url = "https://pypi.org/simple"
-default = true
