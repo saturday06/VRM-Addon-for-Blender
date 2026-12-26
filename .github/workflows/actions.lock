@@ -15,19 +15,19 @@ workflows:
         - 'actions/configure-pages@v6.0.0'
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
-        - 'voidzero-dev/setup-vp@v1.22.0'
+        - 'voidzero-dev/setup-vp@v1.22.1'
     '.github/workflows/lint.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.2'
         - 'docker/setup-buildx-action@v4.4.1'
-        - 'voidzero-dev/setup-vp@v1.22.0'
+        - 'voidzero-dev/setup-vp@v1.22.1'
     '.github/workflows/release-please.yml':
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.2'
-        - 'googleapis/release-please-action@v5.0.0'
+        - 'googleapis/release-please-action@v5.0.2'
         - 'pypa/gh-action-pypi-publish@v1.14.3'
-        - 'voidzero-dev/setup-vp@v1.22.0'
+        - 'voidzero-dev/setup-vp@v1.22.1'
     '.github/workflows/test.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -113,9 +113,9 @@ dependencies:
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'googleapis/release-please-action@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-45996ed1f6d02564a971a2fa1b5860e934307cf7'
+    'googleapis/release-please-action@v5.0.2':
+        ref: 'v5.0.2'
+        commit: 'sha1-668c1de704f17c706ec89857d41bc761a4835d9a'
         owner_id: 16785467
         repo_id: 262236530
     'pypa/gh-action-pypi-publish@v1.14.3':
@@ -125,8 +125,8 @@ dependencies:
         repo_id: 178055147
         uses:
             - 'actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405'
-    'voidzero-dev/setup-vp@v1.22.0':
-        ref: 'v1.22.0'
-        commit: 'sha1-cab1ab9eaff52d4857875f4f2c016e36af8f2c76'
+    'voidzero-dev/setup-vp@v1.22.1':
+        ref: 'v1.22.1'
+        commit: 'sha1-12ac3887d08942687c0a9b09c59b320aacd7bf11'
         owner_id: 149750581
         repo_id: 1133264797
