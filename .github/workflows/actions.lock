@@ -10,6 +10,7 @@ workflows:
         - 'codspeedhq/action@v5.8.1'
     '.github/workflows/close-resolved-stale-issues.yml':
         - 'actions/stale@v11.0.0'
+    '.github/workflows/dependabot-auto-merge.yml': []
     '.github/workflows/gh-pages.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'

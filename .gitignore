@@ -60,12 +60,14 @@ __pycache__/
 /.local/tmp/**
 !/.local/tmp/.gitkeep
 
-# commit /.local/var/cache/.gitkeep
+# commit /.local/var/cache/xdg/.gitkeep
 !/.local/var/
 /.local/var/**
 !/.local/var/cache
 /.local/var/cache/**
-!/.local/var/cache/.gitkeep
+!/.local/var/cache/xdg
+/.local/var/cache/xdg/**
+!/.local/var/cache/xdg/.gitkeep
 
 /tests/resources/blend/*_animation/*/*_blender.png
 /tests/resources/blend/*_animation/*/*_blender_roundtrip.png

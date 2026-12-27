@@ -1,0 +1,53 @@
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+version: 2
+
+multi-ecosystem-groups:
+  all-dependencies:
+    schedule:
+      interval: weekly
+      day: saturday
+      time: "09:00"
+      timezone: Asia/Tokyo
+    commit-message:
+      prefix: chore
+      include: scope
+
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    multi-ecosystem-group: all-dependencies
+    patterns: ["*"]
+    cooldown:
+      default-days: 14
+
+  - package-ecosystem: npm
+    directory: /
+    multi-ecosystem-group: all-dependencies
+    patterns: ["*"]
+    cooldown:
+      default-days: 14
+
+  - package-ecosystem: uv
+    directory: /
+    multi-ecosystem-group: all-dependencies
+    patterns: ["*"]
+    cooldown:
+      default-days: 14
+    # Keep the Python and bpy constraints for development and benchmarks intact.
+    versioning-strategy: lockfile-only
+    allow:
+      - dependency-type: all
+
+  - package-ecosystem: docker
+    directory: /.devcontainer
+    multi-ecosystem-group: all-dependencies
+    patterns: ["*"]
+    cooldown:
+      default-days: 14
+
+  - package-ecosystem: devcontainers
+    directory: /
+    multi-ecosystem-group: all-dependencies
+    patterns: ["*"]
+    cooldown:
+      default-days: 14

@@ -38,6 +38,7 @@ RUN <<'SETUP_USER_DEVELOPER_LOCAL_ENVIRONMENT'
 export BLENDER_VRM_LOGGING_LEVEL_DEBUG=yes
 export DISPLAY=:0
 export UV_LINK_MODE=copy
+export XDG_CACHE_HOME=/workspace/.local/var/cache/xdg
 SHELL_PROFILE_SCRIPT
 
   mkdir -p ~/.config/tigervnc
