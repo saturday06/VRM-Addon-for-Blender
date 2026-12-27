@@ -30,4 +30,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR_URL: ${{ github.event.pull_request.html_url }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: gh pr merge "$PR_URL" --auto --merge --match-head-commit "$HEAD_SHA"
+        run: gh pr merge "$PR_URL" --auto --merge --delete-branch --match-head-commit "$HEAD_SHA"
