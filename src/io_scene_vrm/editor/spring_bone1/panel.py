@@ -420,7 +420,9 @@ def _draw_spring_bone1_springs_layout(
     add_joint_op.guess_properties = True
 
     if isinstance(joint, SpringBone1JointPropertyGroup):
-        VRM_MT_bone_assignment.draw_input_layout(joints_column, joint.node, simple=True)
+        VRM_MT_bone_assignment.draw_input_layout(
+            joints_column, joint.node, simple=True, search_edit_bones=True
+        )
         joints_column.prop(joint, "stiffness", slider=True)
         joints_column.prop(joint, "gravity_power", slider=True)
         joints_column.prop(joint, "gravity_dir")

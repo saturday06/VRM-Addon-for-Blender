@@ -27,7 +27,11 @@ from ...common.rotation import (
     set_rotation_without_mode_change,
 )
 from ..extension_accessor import get_armature_extension
-from ..property_group import BonePropertyGroup, property_group_enum
+from ..property_group import (
+    BonePropertyGroup,
+    SpringBone1JointNodePropertyGroup,
+    property_group_enum,
+)
 
 if TYPE_CHECKING:
     from ..property_group import CollectionPropertyProtocol
@@ -1128,7 +1132,7 @@ class SpringBone1VrmcSpringBoneLimitPropertyGroup(PropertyGroup):
 # https://github.com/vrm-c/vrm-specification/blob/6fb6baaf9b9095a84fb82c8384db36e1afeb3558/specification/VRMC_springBone-1.0-beta/schema/VRMC_springBone.joint.schema.json
 class SpringBone1JointPropertyGroup(PropertyGroup):
     node: PointerProperty(  # ty: ignore[invalid-type-form]
-        type=BonePropertyGroup,
+        type=SpringBone1JointNodePropertyGroup,
         name="Bone",
     )
 
@@ -1193,7 +1197,7 @@ class SpringBone1JointPropertyGroup(PropertyGroup):
         # This code is auto generated.
         # To regenerate, run the `uv run tools/property_typing.py` command.
         @property
-        def node(self) -> BonePropertyGroup: ...
+        def node(self) -> SpringBone1JointNodePropertyGroup: ...
 
         hit_radius: float
         stiffness: float

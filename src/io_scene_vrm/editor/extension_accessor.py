@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT OR GPL-3.0-or-later
-from typing import TYPE_CHECKING, Final, TypeVar
+from typing import TYPE_CHECKING, Final, TypeVar, Union
 
-from bpy.types import Armature, Bone, Material, NodeTree, Object, Scene
+from bpy.types import Armature, Bone, EditBone, Material, NodeTree, Object, Scene
 
 if TYPE_CHECKING:
     from .extension import (
@@ -65,7 +65,9 @@ def get_scene_extension(scene: Scene) -> "VrmAddonSceneExtensionPropertyGroup":
     return _get_vrm_addon_extension_or_raise(scene, VrmAddonSceneExtensionPropertyGroup)
 
 
-def get_bone_extension(bone: Bone) -> "VrmAddonBoneExtensionPropertyGroup":
+def get_bone_extension(
+    bone: Union[Bone, EditBone],
+) -> "VrmAddonBoneExtensionPropertyGroup":
     from .extension import VrmAddonBoneExtensionPropertyGroup
 
     return _get_vrm_addon_extension_or_raise(bone, VrmAddonBoneExtensionPropertyGroup)

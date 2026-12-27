@@ -31,6 +31,7 @@ class VRM_MT_bone_assignment(Menu):
         text: Optional[str] = None,
         icon: str = "BONE_DATA",
         simple: bool = False,
+        search_edit_bones: bool = False,
     ) -> UILayout:
         bone_name = bone_property_group.bone_name
         if (
@@ -50,11 +51,14 @@ class VRM_MT_bone_assignment(Menu):
         if simple:
             label = pgettext(text) if text is not None else ""
             row = layout.row(align=True)
+            armature_data = bone_property_group.find_armature()
             row.prop_search(
                 bone_property_group,
                 "bone_name",
-                bone_property_group.find_armature(),
-                "bones",
+                armature_data,
+                "edit_bones"
+                if search_edit_bones and armature_data.is_editmode
+                else "bones",
                 text=label,
                 icon=icon,
                 translate=False,

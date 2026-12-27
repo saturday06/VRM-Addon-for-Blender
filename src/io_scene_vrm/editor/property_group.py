@@ -317,7 +317,7 @@ class BonePropertyGroup(PropertyGroup):
                 yield joint.node, BonePropertyGroupType.SPRING_BONE1_SPRING_JOINT
 
     armature_data_name_and_bone_uuid_to_bone_name_cache: ClassVar[
-        dict[tuple[str, str], str]
+        dict[tuple[str, str, bool], str]
     ] = {}
 
     def _get_bone_name(self) -> str:
@@ -326,20 +326,40 @@ class BonePropertyGroup(PropertyGroup):
 
         armature_data = self.find_armature()
 
-        # Use cache to speed up this function since profiling showed it was slow
-        cache_key = (armature_data.name, self.bone_uuid)
+        # Spring joint assignments made in Edit Mode refer to the editable copy.
+        use_edit_bones = armature_data.is_editmode and isinstance(
+            self, SpringBone1JointNodePropertyGroup
+        )
+        bones = armature_data.edit_bones if use_edit_bones else armature_data.bones
+
+        # Validate cached names against the appropriate collection, including after
+        # renames and deletions. Keep Edit Mode entries distinct from object bones.
+        cache_key = (armature_data.name, self.bone_uuid, use_edit_bones)
         cached_bone_name = self.armature_data_name_and_bone_uuid_to_bone_name_cache.get(
             cache_key
         )
         if cached_bone_name is not None:
-            if (
-                cached_bone := armature_data.bones.get(cached_bone_name)
-            ) and get_bone_extension(cached_bone).uuid == self.bone_uuid:
+            if (cached_bone := bones.get(cached_bone_name)) and get_bone_extension(
+                cached_bone
+            ).uuid == self.bone_uuid:
                 return cached_bone_name
             # If there's even one old value in the cache, clear everything for safety
             self.armature_data_name_and_bone_uuid_to_bone_name_cache.clear()
 
-        for bone in armature_data.bones:
+        if use_edit_bones:
+            # Fill the cache in one pass so a newly entered Edit Mode does not
+            # require a separate scan for every spring joint.
+            for bone in bones:
+                bone_uuid = get_bone_extension(bone).uuid
+                if bone_uuid:
+                    self.armature_data_name_and_bone_uuid_to_bone_name_cache.setdefault(
+                        (armature_data.name, bone_uuid, True), bone.name
+                    )
+            return self.armature_data_name_and_bone_uuid_to_bone_name_cache.get(
+                cache_key, ""
+            )
+
+        for bone in bones:
             if get_bone_extension(bone).uuid == self.bone_uuid:
                 self.armature_data_name_and_bone_uuid_to_bone_name_cache[cache_key] = (
                     bone.name
@@ -383,9 +403,21 @@ class BonePropertyGroup(PropertyGroup):
         ]
         bone_property_group_type = self.get_bone_property_group_type()
 
+        # Changes to Bone ID properties while editing are overwritten when the
+        # armature is updated from its EditBone data. Assign spring joints directly
+        # against the editable copy, whose UUIDs are committed on leaving Edit Mode.
+        if (
+            armature_data.is_editmode
+            and bone_property_group_type
+            == BonePropertyGroupType.SPRING_BONE1_SPRING_JOINT
+        ):
+            bones = armature_data.edit_bones
+        else:
+            bones = armature_data.bones
+
         # Assign UUIDs and regenerate it if duplication exist
         found_uuids: set[str] = set()
-        for bone in armature_data.bones:
+        for bone in bones:
             bone_extension = get_bone_extension(bone)
             found_uuid = bone_extension.uuid
             if not found_uuid or found_uuid in found_uuids:
@@ -393,7 +425,7 @@ class BonePropertyGroup(PropertyGroup):
                 self.armature_data_name_and_bone_uuid_to_bone_name_cache.clear()
             found_uuids.add(bone_extension.uuid)
 
-        if not value or not (bone := armature_data.bones.get(value)):
+        if not value or not (bone := bones.get(value)):
             if not self.bone_uuid:
                 # Not changed
                 return
@@ -444,6 +476,10 @@ class BonePropertyGroup(PropertyGroup):
         # To regenerate, run the `uv run tools/property_typing.py` command.
         bone_name: str
         bone_uuid: str
+
+
+class SpringBone1JointNodePropertyGroup(BonePropertyGroup):
+    """Bone reference owned by a spring joint."""
 
 
 class HumanoidStructureBonePropertyGroup(BonePropertyGroup):
