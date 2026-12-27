@@ -39,7 +39,9 @@ updates:
       - dependency-type: all
 
   - package-ecosystem: docker
-    directory: /.devcontainer
+    directories:
+      - "/.devcontainer"
+      - "/tools"
     multi-ecosystem-group: all-dependencies
     patterns: ["*"]
     cooldown:
