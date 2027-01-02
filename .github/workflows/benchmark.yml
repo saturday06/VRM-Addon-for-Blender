@@ -41,7 +41,7 @@ jobs:
             sleep 300
           done
       - run: git diff
-      - uses: CodSpeedHQ/action@v5.8.1
+      - uses: CodSpeedHQ/action@v5.8.3
         with:
           mode: simulation
           run: uv run pytest src/ --codspeed

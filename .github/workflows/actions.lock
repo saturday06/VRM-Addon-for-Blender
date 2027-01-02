@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
         - 'astral-sh/setup-uv@v10.4.2'
-        - 'codspeedhq/action@v5.8.1'
+        - 'codspeedhq/action@v5.8.3'
     '.github/workflows/close-resolved-stale-issues.yml':
         - 'actions/stale@v11.0.0'
     '.github/workflows/dependabot-auto-merge.yml': []
@@ -15,20 +15,20 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
         - 'actions/deploy-pages@v5.0.1'
-        - 'actions/upload-pages-artifact@v5.0.0'
-        - 'voidzero-dev/setup-vp@v1.23.0'
+        - 'actions/upload-pages-artifact@v5.0.1'
+        - 'voidzero-dev/setup-vp@v1.23.1'
     '.github/workflows/lint.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.2'
         - 'docker/setup-buildx-action@v4.4.1'
-        - 'voidzero-dev/setup-vp@v1.23.0'
+        - 'voidzero-dev/setup-vp@v1.23.1'
     '.github/workflows/release-please.yml':
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.2'
-        - 'googleapis/release-please-action@v5.0.3'
+        - 'googleapis/release-please-action@v5.0.4'
         - 'pypa/gh-action-pypi-publish@v1.14.3'
-        - 'voidzero-dev/setup-vp@v1.23.0'
+        - 'voidzero-dev/setup-vp@v1.23.1'
     '.github/workflows/test.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -79,9 +79,9 @@ dependencies:
         commit: 'sha1-4391f3da665fdf50b6810c1a66712fb9ba21aa93'
         owner_id: 44036562
         repo_id: 200437066
-    'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f':
-        ref: 'v7.0.0'
-        commit: 'sha1-bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
+    'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a':
+        ref: 'v7.0.1'
+        commit: 'sha1-043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
         owner_id: 44036562
         repo_id: 192625955
     'actions/upload-artifact@v7.0.2':
@@ -89,21 +89,21 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'actions/upload-pages-artifact@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-fc324d3547104276b827a68afc52ff2a11cc49c9'
+    'actions/upload-pages-artifact@v5.0.1':
+        ref: 'v5.0.1'
+        commit: 'sha1-184611a949513b20f61dfa428290541c8711cfdf'
         owner_id: 44036562
         repo_id: 496012378
         uses:
-            - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
+            - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
     'astral-sh/setup-uv@v10.4.2':
         ref: 'v10.4.2'
         commit: 'sha1-36300bab3f61b84e19f32b6bd26b7897f3c7e951'
         owner_id: 115962839
         repo_id: 846733598
-    'codspeedhq/action@v5.8.1':
-        ref: 'v5.8.1'
-        commit: 'sha1-ca909ca8b60401c041f627a1d9117aa90dce9524'
+    'codspeedhq/action@v5.8.3':
+        ref: 'v5.8.3'
+        commit: 'sha1-01e9a8a1ba73bc29137fe35fcee980e6c565fe16'
         owner_id: 116658140
         repo_id: 561699778
         uses:
@@ -114,9 +114,9 @@ dependencies:
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'googleapis/release-please-action@v5.0.3':
-        ref: 'v5.0.3'
-        commit: 'sha1-551209b7dd10cb61b2fbcdce28aa097d1e689759'
+    'googleapis/release-please-action@v5.0.4':
+        ref: 'v5.0.4'
+        commit: 'sha1-27f1e904f8f8f51ba798e71484ab92895a74d0dc'
         owner_id: 16785467
         repo_id: 262236530
     'pypa/gh-action-pypi-publish@v1.14.3':
@@ -126,8 +126,8 @@ dependencies:
         repo_id: 178055147
         uses:
             - 'actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405'
-    'voidzero-dev/setup-vp@v1.23.0':
-        ref: 'v1.23.0'
-        commit: 'sha1-3496cbd4e491436c9ab28d631857a07692cf5a74'
+    'voidzero-dev/setup-vp@v1.23.1':
+        ref: 'v1.23.1'
+        commit: 'sha1-18364cd6654b7cbd8e66ce9e864c858e19681f28'
         owner_id: 149750581
         repo_id: 1133264797
