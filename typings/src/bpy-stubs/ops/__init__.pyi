@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+from bpy.ops import armature as armature
 from bpy.ops import ed as ed
 from bpy.ops import export_scene as export_scene
 from bpy.ops import file as file

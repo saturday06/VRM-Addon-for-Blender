@@ -11,6 +11,7 @@ from bpy.types import (
     Armature,
     Bone,
     Context,
+    EditBone,
     Header,
     KeyingSetInfo,
     Material,
@@ -112,6 +113,7 @@ CLASSES: Final[
     vrm0_property_group.Vrm0HumanoidBoneNodePropertyGroup,
     vrm1_property_group.Vrm1HumanBoneNodePropertyGroup,
     property_group.HumanoidStructureBonePropertyGroup,
+    property_group.SpringBone1JointNodePropertyGroup,
     property_group.BonePropertyGroup,
     vrm0_property_group.Vrm0MaterialValueBindPropertyGroup,
     vrm0_property_group.Vrm0BlendShapeBindPropertyGroup,
@@ -516,6 +518,12 @@ def register() -> None:
     )
 
     setattr(
+        EditBone,
+        VRM_ADDON_EXTENSION_PROPERTY_NAME,
+        PointerProperty(type=extension.VrmAddonBoneExtensionPropertyGroup),
+    )
+
+    setattr(
         Armature,
         VRM_ADDON_EXTENSION_PROPERTY_NAME,
         PointerProperty(type=extension.VrmAddonArmatureExtensionPropertyGroup),
@@ -615,6 +623,9 @@ def unregister() -> None:
 
     if hasattr(Bone, VRM_ADDON_EXTENSION_PROPERTY_NAME):
         delattr(Bone, VRM_ADDON_EXTENSION_PROPERTY_NAME)
+
+    if hasattr(EditBone, VRM_ADDON_EXTENSION_PROPERTY_NAME):
+        delattr(EditBone, VRM_ADDON_EXTENSION_PROPERTY_NAME)
 
     if hasattr(Scene, VRM_ADDON_EXTENSION_PROPERTY_NAME):
         delattr(Scene, VRM_ADDON_EXTENSION_PROPERTY_NAME)

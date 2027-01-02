@@ -509,6 +509,9 @@ class Bone(bpy_struct, __CustomProperty):
 
 class EditBone(bpy_struct):
     name: str
+    select: bool
+    select_head: bool
+    select_tail: bool
     @property
     def head(
         self,
@@ -919,12 +922,16 @@ class AnimData(bpy_struct):
     ) -> float: ...
 
 class ArmatureEditBones(bpy_prop_collection[EditBone]):
+    active: EditBone | None
+
     def new(self, name: str) -> EditBone: ...
     def remove(self, bone: EditBone) -> None: ...
 
 class Armature(ID):
     pose_position: str
 
+    @property
+    def is_editmode(self) -> bool: ...
     @property
     def animation_data(
         self,

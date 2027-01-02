@@ -2,6 +2,8 @@
 import math
 import uuid
 from collections.abc import Sequence
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest import main
 
 import bpy
@@ -54,6 +56,126 @@ def assert_vector3_equals(
 
 
 class TestSpringBone1(AddonTestCase):
+    def test_joint_assignment_in_edit_mode_survives_save(self) -> None:
+        bpy.ops.object.armature_add(enter_editmode=True)
+        armature = bpy.context.object
+        if not armature or not isinstance(armature.data, Armature):
+            raise AssertionError
+        armature_name = armature.name
+        existing_bone = armature.data.edit_bones.new("ExistingJoint")
+        existing_bone.head = Vector((0, 0, 0))
+        existing_bone.tail = Vector((0, 1, 0))
+        bpy.ops.object.mode_set(mode="OBJECT")
+        spring = get_armature_extension(armature.data).spring_bone1.add_spring()
+        existing_joint = spring.add_joint()
+        new_joint = spring.add_joint()
+
+        bpy.ops.object.mode_set(mode="EDIT")
+        existing_joint.node.bone_name = "ExistingJoint"
+        new_bone = armature.data.edit_bones.new("NewJoint")
+        new_bone.head = Vector((0, 1, 0))
+        new_bone.tail = Vector((0, 2, 0))
+        new_joint.node.bone_name = "NewJoint"
+        new_bone.name = "RenamedJoint"
+        self.assertEqual(existing_joint.node.bone_name, "ExistingJoint")
+        self.assertEqual(new_joint.node.bone_name, "RenamedJoint")
+        expected_uuids = [existing_joint.node.bone_uuid, new_joint.node.bone_uuid]
+        self.assertTrue(all(expected_uuids))
+        self.assertNotEqual(expected_uuids[0], expected_uuids[1])
+
+        bpy.ops.object.mode_set(mode="OBJECT")
+        self.assertEqual(existing_joint.node.bone_name, "ExistingJoint")
+        self.assertEqual(new_joint.node.bone_name, "RenamedJoint")
+        with TemporaryDirectory() as temp_dir:
+            blend_path = str(Path(temp_dir) / "spring_joints.blend")
+            bpy.ops.wm.save_as_mainfile(filepath=blend_path)
+            bpy.ops.wm.open_mainfile(filepath=blend_path)
+            reopened_armature = bpy.data.objects[armature_name]
+            if not isinstance(reopened_armature.data, Armature):
+                raise TypeError
+            reopened_spring = get_armature_extension(
+                reopened_armature.data
+            ).spring_bone1.springs[0]
+            self.assertEqual(
+                [joint.node.bone_name for joint in reopened_spring.joints],
+                ["ExistingJoint", "RenamedJoint"],
+            )
+            self.assertEqual(
+                [joint.node.bone_uuid for joint in reopened_spring.joints],
+                expected_uuids,
+            )
+
+    def test_edit_joint_cache_validates_renamed_and_replaced_bone(self) -> None:
+        bpy.ops.object.armature_add(enter_editmode=True)
+        armature = bpy.context.object
+        if not armature or not isinstance(armature.data, Armature):
+            raise AssertionError
+        bone = armature.data.edit_bones.new("Joint")
+        bone.head = Vector((0, 0, 0))
+        bone.tail = Vector((0, 1, 0))
+        bpy.ops.object.mode_set(mode="OBJECT")
+        spring = get_armature_extension(armature.data).spring_bone1.add_spring()
+        joint = spring.add_joint().node
+        joint.bone_name = "Joint"
+        spring.center.bone_name = "Joint"
+        previous_uuid = joint.bone_uuid
+        self.assertEqual(joint.bone_name, "Joint")
+
+        bpy.ops.object.mode_set(mode="EDIT")
+        self.assertEqual(joint.bone_name, "Joint")
+        bone = armature.data.edit_bones["Joint"]
+        bone.name = "Renamed"
+        self.assertEqual(joint.bone_name, "Renamed")
+        self.assertEqual(spring.center.bone_name, "Joint")
+        armature.data.edit_bones.remove(bone)
+        self.assertEqual(joint.bone_name, "")
+        replacement = armature.data.edit_bones.new("Renamed")
+        replacement.head = Vector((0, 0, 0))
+        replacement.tail = Vector((0, 1, 0))
+        self.assertEqual(joint.bone_name, "")
+        joint.bone_name = "Renamed"
+        self.assertNotEqual(joint.bone_uuid, previous_uuid)
+        bpy.ops.object.mode_set(mode="OBJECT")
+        self.assertEqual(joint.bone_name, "Renamed")
+        self.assertEqual(spring.center.bone_name, "")
+
+    def test_duplicate_edit_bone_has_distinct_joint_uuid(self) -> None:
+        bpy.ops.object.armature_add(enter_editmode=True)
+        armature = bpy.context.object
+        if not armature or not isinstance(armature.data, Armature):
+            raise AssertionError
+        bone = armature.data.edit_bones.new("Joint")
+        bone.head = Vector((0, 0, 0))
+        bone.tail = Vector((0, 1, 0))
+        bpy.ops.object.mode_set(mode="OBJECT")
+        extension = get_armature_extension(armature.data)
+        spring = extension.spring_bone1.add_spring()
+        original = spring.add_joint().node
+        duplicate = spring.add_joint().node
+        original.bone_name = "Joint"
+        hips = extension.vrm1.humanoid.human_bones.hips.node
+        hips.bone_name = "Joint"
+        original_uuid = original.bone_uuid
+
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.armature.select_all(action="DESELECT")
+        bone = armature.data.edit_bones["Joint"]
+        bone.select = True
+        bone.select_head = True
+        bone.select_tail = True
+        armature.data.edit_bones.active = bone
+        before = set(armature.data.edit_bones.keys())
+        bpy.ops.armature.duplicate()
+        duplicate_name = next(iter(set(armature.data.edit_bones.keys()) - before))
+        duplicate.bone_name = duplicate_name
+        bpy.ops.object.mode_set(mode="OBJECT")
+        self.assertEqual(original.bone_name, "Joint")
+        self.assertEqual(original.bone_uuid, original_uuid)
+        self.assertEqual(hips.bone_name, "Joint")
+        self.assertEqual(duplicate.bone_name, duplicate_name)
+        self.assertTrue(duplicate.bone_uuid)
+        self.assertNotEqual(duplicate.bone_uuid, original_uuid)
+
     def test_spring_bone_simulation_applies_cone_limit(self) -> None:
         context = bpy.context
 
